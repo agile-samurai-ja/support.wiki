@@ -34,12 +34,12 @@ Lead Translatorは Kenji Hiranabe
 ## 謝辞、日本の読者の皆さんへ、お目にかかれて光栄です
 
 * アジャイルサムライは、アジャイルマニフェストを書いた人(Ron Jefferies)が推薦文を書いているよ
-** http://xprogramming.com/index.php
+  * http://xprogramming.com/index.php
 
 * 「学ぶこと」と「ソフトウェアのことを大切に思うこと」は、どちらかではなくふたつとも大事
 
 * 『人月の神話』は読むべき。すでに学生の頃に読んだとしたら、プロフェッショナルになってから読み直してみるといい
-** http://www.amazon.co.jp/o/ASIN/4864010056/
+  * http://www.amazon.co.jp/o/ASIN/4864010056/
 
 * 特定の開発プロセス、方法論に寄らず、中立に立った書かれ方がされている
 
@@ -59,7 +59,7 @@ Lead Translatorは Kenji Hiranabe
 * 期待していることを実施できれば良いと分かっていることと、実際に実施できることは別
 
 * nawoto がレッツゴーデベロッパー2011で話した「アジャイル開発の中心にあるもの」はこの話
-** http://d.hatena.ne.jp/nawoto/20110530/1306777040
+  * http://d.hatena.ne.jp/nawoto/20110530/1306777040
 
 # 次回
 * 2011年6月15日(水) 10:30 から 11:30。続きは 1.2 。
