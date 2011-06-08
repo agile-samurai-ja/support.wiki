@@ -3,3 +3,4 @@
 凡例:"ReadingAgileSamuraiInESM2011MMDD"みたいな感じで開催ごとにページをつくっていきましょう
 
 * 第1回: [[ReadingAgileSamuraiInESM20110607]]
+* 第2回: [[ReadingAgileSamuraiInESM20110615]]
