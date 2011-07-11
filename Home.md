@@ -1,6 +1,6 @@
 Here's the wiki dedicated to support "The Agile Samurai" Japanese Edition readers.
 
-* [[AgileSoftwareDevelopmentCommunitiesInJapan]] ... アジャイルソフトウェア開発に関連する日本のソフトウェア開発者コミュニティ
+* [[Community]] ... アジャイルソフトウェア開発に関連する日本のソフトウェア開発者コミュニティ
 
 * [[ReadingAgileSamuraiInESM]] ... 永和システムマネジメントでの読書会
 
