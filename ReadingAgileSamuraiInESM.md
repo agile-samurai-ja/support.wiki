@@ -7,3 +7,4 @@
 * 第3回: [[ReadingAgileSamuraiInESM20110622]]
 * 第4回: [[ReadingAgileSamuraiInESM20110629]]
 * 第5回: [[ReadingAgileSamuraiInESM20110706]]
+* 第6回: [[ReadingAgileSamuraiInESM20110713]]
