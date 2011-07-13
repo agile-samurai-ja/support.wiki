@@ -1,5 +1,6 @@
 ## アジャイルサムライ道場
 
+* [[ReadingAgileSamuraiInShibuya]] ... 渋谷道場での読書会
 * [[ReadingAgileSamuraiInYushima]] ... 湯島道場での読書会
 * [[ReadingAgileSamuraiInESM]] ... 永和システムマネジメント(ESM)での読書会
 
