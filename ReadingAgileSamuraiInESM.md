@@ -9,3 +9,9 @@
 * 第5回: [[ReadingAgileSamuraiInESM20110706]]
 * 第6回: [[ReadingAgileSamuraiInESM20110713]]
 (ここまで草稿。以下出版物で)
+
+## FAQ
+
+Q.社外の人間なのですが、参加できますか?
+
+A.http://www.esm.co.jp/recruit/career/guidelines.html に目を通していただいたうえで、履歴書、職務経歴書、採用における個人情報の取扱いについての同意書の3点を送付ください。折り返しこちらからご連絡さしあげます。
