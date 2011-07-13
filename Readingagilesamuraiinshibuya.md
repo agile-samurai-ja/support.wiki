@@ -4,6 +4,6 @@
 
 ※ 開催ごとにサブタイトルを考える
 
-# 参加者
+## 参加者
 
 * HIROCASTER … [Blog](http://hiroki.jp) [Twitter](http://twitter.com/hirocast) [FaceBook](http://facebook.com/hirocaster)
