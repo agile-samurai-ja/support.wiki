@@ -1,4 +1,4 @@
-## 『アジャイルサムライ』の草稿で読書会をするよ(永和システムマネジメント)
+## 『アジャイルサムライ』の読書会をするよ(永和システムマネジメント)
 
 凡例:"ReadingAgileSamuraiInESM2011MMDD"みたいな感じで開催ごとにページをつくっていきましょう
 
@@ -8,3 +8,4 @@
 * 第4回: [[ReadingAgileSamuraiInESM20110629]]
 * 第5回: [[ReadingAgileSamuraiInESM20110706]]
 * 第6回: [[ReadingAgileSamuraiInESM20110713]]
+(ここまで草稿。以下出版物で)
