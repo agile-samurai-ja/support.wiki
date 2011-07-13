@@ -2,9 +2,8 @@ Here's the wiki dedicated to support "The Agile Samurai" Japanese Edition reader
 
 * [[Community]] ... アジャイルソフトウェア開発に関連する日本のソフトウェア開発者コミュニティ
 
-* [[ReadingAgileSamuraiInESM]] ... 永和システムマネジメントでの読書会
+* [[AgileSamuraiDojo]] ... 各地で開催される『アジャイルサムライ』読書会
 
-* [[ReadingAgileSamuraiInYushima]] ... 湯島道場での読書会
 
 TODOs
 
