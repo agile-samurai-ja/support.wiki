@@ -4,6 +4,8 @@ Here's the wiki dedicated to support "The Agile Samurai" Japanese Edition reader
 
 * [[ReadingAgileSamuraiInESM]] ... 永和システムマネジメントでの読書会
 
+* [[ReadingAgileSamuraiInYushima]] ... 湯島道場での読書会
+
 TODOs
 
 * ドラッカー風エクササイズの記事の訳出
