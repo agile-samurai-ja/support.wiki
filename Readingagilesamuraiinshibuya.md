@@ -1,1 +1,7 @@
-# 渋谷道場読書会
+# アジャイルサムライ読書会（渋谷道場）
+
+* 第1回7月27日(水) 19:30〜21:00 [参加申込受付中](http://www.zusaar.com/event/agZ6dXNhYXJyDQsSBUV2ZW50GPvcAww)
+
+# 参加者
+
+* HIROCASTER … [Blog](http://hiroki.jp) [Twitter](http://twitter.com/hirocast) [FaceBook](http://facebook.com/hirocaster)
