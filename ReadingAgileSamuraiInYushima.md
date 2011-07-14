@@ -20,3 +20,49 @@
 
 ### 湯島道場に関するお問い合わせ
 @ShiroKappaまで
+
+***
+# 門人札  
+　  
+## 師範  
+（空籍）  
+
+## 用心棒  
+（近日発表）  
+（近日発表）  
+
+## 伍段  
+（空籍）  
+※1回参加するごとに段位が上がります  
+
+## 四段  
+（空籍）  
+
+## 参段  
+（空籍）  
+
+## 弐段  
+（空籍）  
+
+## 初段  
+（空籍）  
+
+## 訓練生  
+
+### 梶浦毅一
+![ShiroKappa](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
+SIとデータセンターやってる会社でPG兼社長をしています。  
+アジャイルソフトウェア開発は2か月ほど前からコーチの力を借りながらScrum + XPしています。  
+ソフトウェア開発を通じて一人でも多くの人を幸せにしたい！  
+Twitter : [http://twitter.com/#!/ShiroKappa](@ShiroKappa)  
+Blog : [http://d.hatena.ne.jp/ShiroKappa+_tech/](ShiroKappa Blog)  
+FaceBook , google+とは Kiichi Kajiuraで探してください！  
+　  
+
+### テンプレートとして利用してください（お名前）  
+![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
+簡単な自己紹介と参加背景についてお書き添えください。  
+Twitter : [http://twitter.com/#!/ShiroKappa](@ShiroKappa)  
+Blog : [http://d.hatena.ne.jp/ShiroKappa+_tech/](ShiroKappa Blog)  
+次の方のためにこのブロックは残してあげてください！  
+
