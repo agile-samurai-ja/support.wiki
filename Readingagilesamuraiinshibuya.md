@@ -4,6 +4,14 @@
 
 ※ 開催ごとにサブタイトルを考える
 
-## 参加者
+## 参加者のポジションペーパー
+参加者は下記をポジションペーパーとして、自己紹介や参加の目的など、ポジョンペーパーを記載してください。
 
-* HIROCASTER … [Blog](http://hiroki.jp) [Twitter](http://twitter.com/hirocast) [FaceBook](http://facebook.com/hirocaster)
+### おおつか　ひろき a.k.a. HIROCASTER
+![HIROCASTER](http://a2.twimg.com/profile_images/717573958/face_small_reasonably_small.jpg)
+
+* [Blog - Act as Professional ](http://hiroki.jp) 
+* [Twitter @HIROCAST](http://twitter.com/hirocast) 
+* [FaceBook hirocaster](http://facebook.com/hirocaster)
+
+渋谷道場の主催をつとめる。[日本Symfonyユーザー会](http://www.symfony.gr.jp/)、[ZyngaJapan](http://www.zynga.co.jp/)、主にScrumを中心としたアジャイル開発手法を実践中かつ、コーチなどをする。[アジャイルな見積もりと計画づくり](http://www.amazon.co.jp/exec/obidos/ASIN/4839924023/hirocaster-22/)をバイブルとして、アジャイルチームと現実を生き続ける中、さらなる向上のきっかけをつかむために、渋谷道場を開催する。
