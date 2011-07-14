@@ -18,10 +18,10 @@
 渋谷道場の主催をつとめる。[日本Symfonyユーザー会](http://www.symfony.gr.jp/)、[ZyngaJapan](http://www.zynga.co.jp/)、主にScrumを中心としたアジャイル開発手法を実践中かつ、コーチなどをする。[アジャイルな見積もりと計画づくり](http://www.amazon.co.jp/exec/obidos/ASIN/4839924023/hirocaster-22/)をバイブルとして、アジャイルチームと現実を生き続ける中、さらなる向上のきっかけをつかむために、渋谷道場を開催する。
 
 ### 福盛 秀雄 a.k.a. RogueEngineer
-![hideo_fukumori](http://a3.twimg.com/profile_images/588982891/fukumori_reasonably_small.jpg)
+![hideo_fukumori](http://a3.twimg.com/profile_images/588982891/fukumori_s_reasonably_small.jpg)
 
 * [fukumori.org](http://fukumori.org)
 * [Twitter @hideo_fukumori](http://twitter.com/hideo_fukumori)
 * [FaceBook hfukumori](http://facebook.com/hfukumori)
 
-[ZyngaJapan](http://www.zynga.co.jp/)にて[@HIROCAST](http://twitter.com/hirocast)とともにソーシャルゲームのアジャイル開発に従事。好きな言語はStandard ML。
+[ZyngaJapan](http://www.zynga.co.jp/)にて[@HIROCAST](http://twitter.com/hirocast)とともにソーシャルゲームのアジャイル開発に従事。密かに関数型言語(Standard ML)を愛する。
