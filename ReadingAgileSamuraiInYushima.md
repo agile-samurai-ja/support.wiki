@@ -56,7 +56,7 @@ SIとデータセンターやってる会社でPG兼社長をしています。
 ソフトウェア開発を通じて一人でも多くの人を幸せにしたい！  
 Twitter : [http://twitter.com/#!/ShiroKappa](@ShiroKappa)  
 Blog : [http://d.hatena.ne.jp/ShiroKappa+_tech/](ShiroKappa Blog)  
-FaceBook , google+とは Kiichi Kajiuraで探してください！  
+FaceBook , google+等は Kiichi Kajiuraで探してください！  
 　  
 
 ### テンプレートとして利用してください（お名前）  
