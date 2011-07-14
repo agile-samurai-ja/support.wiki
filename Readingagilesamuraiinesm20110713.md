@@ -1,4 +1,4 @@
-←[[Readingagilesamuraiinesm201100706]]
+←[[ReadingAgileSamuraiInESM20110706]]
 
 ## 第6回: 『アジャイルサムライ』プレビュー読書会
 
