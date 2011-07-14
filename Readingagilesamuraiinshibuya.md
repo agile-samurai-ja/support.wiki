@@ -24,4 +24,4 @@
 * [Twitter @hideo_fukumori](http://twitter.com/hideo_fukumori)
 * [FaceBook hfukumori](http://facebook.com/hfukumori)
 
-[ZyngaJapan](http://www.zynga.co.jp/)にて[@HIROCAST](http://twitter.com/hirocast)とともにソーシャルゲームのアジャイル開発に従事。密かに関数型言語(Standard ML)を愛する。
+[ZyngaJapan](http://www.zynga.co.jp/)にて[@HIROCAST](http://twitter.com/hirocast)とともにソーシャルゲームのアジャイル開発に従事。さらなる刺激を求めて今回参加予定。密かに関数型言語(Standard ML)を愛する。
