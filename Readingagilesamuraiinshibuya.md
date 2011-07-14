@@ -25,3 +25,15 @@
 * [FaceBook hfukumori](http://facebook.com/hfukumori)
 
 [ZyngaJapan](http://www.zynga.co.jp/)にて[@HIROCAST](http://twitter.com/hirocast)とともにソーシャルゲームのアジャイル開発に従事。さらなる刺激を求めて今回参加予定。密かに関数型言語(Standard ML)を愛する。
+
+### Shigenobu Nishikawa a.k.a **shishi**
+
+<img src="http://a1.twimg.com/profile_images/1026366872/glass-boal_deep_icon.png" width="200px" />
+
+* [It's just same as dust ahead of a wind](http://shishithefool.blogspot.com/) 
+* [Twitter @shishi4tw](http://twitter.com/shishi4tw) 
+* [FaceBook](http://www.facebook.com/shigenobu.nishikawa)
+
+[日本Symfonyユーザー会](http://www.symfony.gr.jp/)<br />
+レガシーコード改善ガイドを聖書としてあがめているので、テストはすごく大事なものだと考えており、TDDは実践するも、アジャイル的教養はなし。折角の機会なので一緒に勉強することに。<br />
+Symfony1,2やStagehand_TestRunnerなど、いくつかのOSSに関わっていたり、いくつかのソフトウェアのローカライズとか、英語得意なわけでもないのにそっち方面の実績が多いです。<br />
