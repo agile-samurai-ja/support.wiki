@@ -6,7 +6,7 @@
 ※ 開催ごとにサブタイトルを考える
 
 ## 参加者のポジションペーパー
-参加者は下記をポジションペーパーとして、自己紹介や参加の目的など、ポジョンペーパーを記載してください。
+参加者は下記をポジションペーパーとして、自己紹介や参加の目的など、ポジションペーパーを記載してください。
 
 ### おおつか　ひろき a.k.a. HIROCASTER
 ![HIROCASTER](http://a2.twimg.com/profile_images/717573958/face_small_reasonably_small.jpg)
@@ -16,3 +16,12 @@
 * [FaceBook hirocaster](http://facebook.com/hirocaster)
 
 渋谷道場の主催をつとめる。[日本Symfonyユーザー会](http://www.symfony.gr.jp/)、[ZyngaJapan](http://www.zynga.co.jp/)、主にScrumを中心としたアジャイル開発手法を実践中かつ、コーチなどをする。[アジャイルな見積もりと計画づくり](http://www.amazon.co.jp/exec/obidos/ASIN/4839924023/hirocaster-22/)をバイブルとして、アジャイルチームと現実を生き続ける中、さらなる向上のきっかけをつかむために、渋谷道場を開催する。
+
+### 福盛 秀雄 a.k.a. RogueEngineer
+![hideo_fukumori](http://a3.twimg.com/profile_images/588982891/fukumori_reasonably_small.jpg)
+
+* [fukumori.org](http://fukumori.org)
+* [Twitter @hideo_fukumori](http://twitter.com/hideo_fukumori)
+* [FaceBook hfukumori](http://facebook.com/hfukumori)
+
+[ZyngaJapan](http://www.zynga.co.jp/)にて[@HIROCAST](http://twitter.com/hirocast)とともにソーシャルゲームのアジャイル開発に従事。好きな言語はStandard ML。
