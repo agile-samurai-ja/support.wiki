@@ -63,3 +63,19 @@ Symfony1,2やStagehand_TestRunnerなど、いくつかのOSSに関わってい�
 
 [チームラボ株式会社](http://team-lab.com/)勤務。アジャイルな開発がしたい！！！とかつぶやきながらあまりアジャイルでない開発をしているのでどうにかしたいですね。
 JavaやRubyを使う。xUTP読書会/GOOS読書会/さくさくテキストマイニングあたりによくいます。
+
+
+
+### 中村 慎吾 n416 @n416
+
+![n416](http://a0.twimg.com/profile_images/739879280/twitterProfilePhoto_bigger.jpg)
+
+* [Blog - n416の日記 ](http://d.hatena.ne.jp/n416/) 
+* [Twitter @n416](http://twitter.com/n416) 
+* [FaceBook nakamurashingo](http://www.facebook.com/nakamurashingo)
+
+数ヶ月に一度symfony1.4勉強会を主催しています。
+[日本Symfonyユーザー会](http://www.symfony.gr.jp/)の立ち上げにも参加
+[タイレルシステムズ](http://www.tyrellsys.com/)に最近転職したばかり。
+OSCなんかで喋ったりもしてます。会社にTDDを導入すべく、奮闘中。
+Illustratorを業務レベルで使えるので、何かつくってほしい小物とかあれば作ります。
