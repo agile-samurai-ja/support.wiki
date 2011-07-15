@@ -79,3 +79,12 @@ JavaやRubyを使う。xUTP読書会/GOOS読書会/さくさくテキストマ�
 [タイレルシステムズ](http://www.tyrellsys.com/)に最近転職したばかり。
 OSCなんかで喋ったりもしてます。会社にTDDを導入すべく、奮闘中。
 Illustratorを業務レベルで使えるので、何かつくってほしい小物とかあれば作ります。
+
+### 天野@ダジャレクラウド amapetas @amapetas
+
+* [Blog - プログラマ―ズログ ](http://d.hatena.ne.jp/amapetas) 
+* [Twitter @amapetas ](http://twitter.com/amapetas)
+
+Java プログラマ。Hack For Japan & オールナイトニッポンapp10 が組んだ夢のコラボ「ダジャレクラウド」(笑) を製作中 
+この世の中をなめたプロジェクトでおもしろ企画をたくさん実現しようと思っています(笑)
+興味があるもの /Scala/JAX-RS/jQuery/GAE/Groovy/Clojure/Android /Titanum/XP/Scrum/DDD etc...
