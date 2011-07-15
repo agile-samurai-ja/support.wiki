@@ -37,3 +37,19 @@
 [日本Symfonyユーザー会](http://www.symfony.gr.jp/)<br />
 レガシーコード改善ガイドを聖書としてあがめているので、テストはすごく大事なものだと考えており、TDDは実践するも、アジャイル的教養はなし。折角の機会なので一緒に勉強することに。<br />
 Symfony1,2やStagehand_TestRunnerなど、いくつかのOSSに関わっていたり、いくつかのソフトウェアのローカライズとか、英語得意なわけでもないのにそっち方面の実績が多いです。<br />
+
+
+### 小林 俊仁 (toshi_k)
+
+![toshi_k](http://a1.twimg.com/profile_images/1301932179/toshi-3-dark_bigger.jpg)
+
+* 2003〜2007.2 コミュニティーエンジン中国CEO
+* 2007.2〜2010.5 コミュニティーエンジン テクニカルディレクター
+* 2010.6〜2011.5 ONE-UP 株式会社 東京開発グループマネージャ / テクニカルディレクター
+* 2011.6〜 [株式会社 Aiming](http://aiming-inc.com/) 東京開発グループマネージャ / テクニカルディレクター
+
+オンラインゲームの縁の下にいます。
+
+* Twitter: http://twitter.com/toshi_k
+* Flickr: http://www.flickr.com/photos/toshi_k/
+* Facebook: http://fb.me/toshi.k
