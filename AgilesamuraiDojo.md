@@ -2,7 +2,7 @@
 
 * [[ReadingAgileSamuraiInShibuya]] ... 渋谷道場での読書会
 * [[ReadingAgileSamuraiInYushima]] ... 湯島道場での読書会
-* [[ReadingAgileSamuraiInSapporo]] ... 札幌道場での読書会予定地
+* [[ReadingAgileSamuraiInSapporo]] ... 札幌道場での読書会
 * [[ReadingAgileSamuraiInESM]] ... 永和システムマネジメント(ESM)での読書会
 
 ### 読書会の記録に何を残すか
