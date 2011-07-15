@@ -53,3 +53,13 @@ Symfony1,2やStagehand_TestRunnerなど、いくつかのOSSに関わってい�
 * Twitter: http://twitter.com/toshi_k
 * Flickr: http://www.flickr.com/photos/toshi_k/
 * Facebook: http://fb.me/toshi.k
+
+### todesking(Ariya Mizutani)
+
+![@todesking](https://si0.twimg.com/profile_images/1222786737/icon_blood_bigger.jpg)
+
+* [Twitter: @todesking](http://twitter.com/todesking)
+* [todesking.com](http://www.todesking.com)
+
+[チームラボ株式会社](http://team-lab.com/)勤務。アジャイルな開発がしたい！！！とかつぶやきながらあまりアジャイルでない開発をしているのでどうにかしたいですね。
+JavaやRubyを使う。xUTP読書会/GOOS読書会/さくさくテキストマイニングあたりによくいます。
