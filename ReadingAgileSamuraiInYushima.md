@@ -71,6 +71,13 @@ Twitter : [http://twitter.com/#!/ShiroKappa](@ShiroKappa)
 Blog : [http://d.hatena.ne.jp/ShiroKappa+_tech/](ShiroKappa Blog)  
 FaceBook , google+等は Kiichi Kajiuraで探してください！  
 　  
+### heroween(ひろうぃん)
+某SIerで働くBarと勉強会巡りが趣味なエンジニアです。
+これまで滝壺で4年、段瀑で4年と長い間WaterFall開発を経験してきました。
+今年6月の転職を契機に達人への弟子入りが叶い、Agile開発(XP＆Scrum)を始める事に。  
+人間望んで動けば自ずと環境も変わるものです。  
+Agile見習いですが参加者の皆さん、宜しくお願いします！
+Twitter : [http://twitter.com/#!/heroween](@heroween)  
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
