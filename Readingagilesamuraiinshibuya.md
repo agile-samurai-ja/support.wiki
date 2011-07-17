@@ -88,3 +88,16 @@ Illustratorを業務レベルで使えるので、何かつくってほしい小
 Java プログラマ。Hack For Japan & オールナイトニッポンapp10 が組んだ夢のコラボ「ダジャレクラウド」(笑) を製作中 
 この世の中をなめたプロジェクトでおもしろ企画をたくさん実現しようと思っています(笑)
 興味があるもの /Scala/JAX-RS/jQuery/GAE/Groovy/Clojure/Android /Titanum/XP/Scrum/DDD etc...
+
+### 井出 典洋(のりーご) @norry_gogo
+
+![norry_gogo](http://si0.twimg.com/profile_images/1116504857/logo_bigger.jpg)
+
+* [Blog - のりーごのアミーゴ日記 ](http://d.hatena.ne.jp/norry_gogo/) 
+* [Twitter @norry_gogo](http://twitter.com/norry_gogo) 
+* [FaceBook norihiro.ide](http://www.facebook.com/norihiro.ide)
+
+PHP歴5年?位のレガシープログラマー
+業務ではPHPですが、Perlのコミュニティ(Hachioji.pm)に参加させて頂いてます
+レガシーコードを引き継ぐ機会が多かった為、TDDを勉強中です
+アジャイル全般となると今の自分には若干広範囲なのかも知れませんが、一人で学ぶよりも良い機会と思い参加希望しました！
