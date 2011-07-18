@@ -79,6 +79,14 @@ FaceBook , google+等は Kiichi Kajiuraで探してください！
 Agile見習いですが参加者の皆さん、宜しくお願いします！  
 Twitter : [http://twitter.com/#!/heroween](@heroween)  
 
+### おかざわ_ゆうじ  
+![yujiorama](https://si0.twimg.com/profile_images/1417520877/029_bigger.png)  
+一人でコードを書き始めて、一人だけがプログラムを書く仕事について、今は複数人でシステムの受託開発をする仕事をしてます。  
+参加の動機は、[gothedistance](http://twitter.com/#!/gothedistance)さんの「自重はダークサイド」の意味が今さら分かってきた気がするからです。  
+じたばたしてますが、よろしくおねがいします。  
+Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
+Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
