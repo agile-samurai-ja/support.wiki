@@ -68,8 +68,8 @@
 SIとデータセンターやってる会社でPG兼社長をしています。  
 アジャイルソフトウェア開発は2か月ほど前からコーチの力を借りながらScrum + XPしています。  
 ソフトウェア開発を通じて一人でも多くの人を幸せにしたい！  
-Twitter : [http://twitter.com/#!/ShiroKappa](@ShiroKappa)  
-Blog : [http://d.hatena.ne.jp/ShiroKappa+_tech/](ShiroKappa Blog)  
+Twitter : [@ShiroKappa](http://twitter.com/#!/ShiroKappa)  
+Blog : [ShiroKappa Blog](http://d.hatena.ne.jp/ShiroKappa+_tech/)  
 FaceBook , google+等は Kiichi Kajiuraで探してください！  
 　  
 ### heroween(ひろうぃん)  
@@ -78,7 +78,7 @@ FaceBook , google+等は Kiichi Kajiuraで探してください！
 今年6月の転職を契機に達人への弟子入りが叶い、Agile開発(XP＆Scrum)を始める事に。  
 人間望んで動けば自ずと環境も変わるものです。  
 Agile見習いですが参加者の皆さん、宜しくお願いします！  
-Twitter : [http://twitter.com/#!/heroween](@heroween)  
+Twitter : [@heroween](http://twitter.com/#!/heroween)  
 
 ### おかざわ_ゆうじ  
 ![yujiorama](https://si0.twimg.com/profile_images/1417520877/029_bigger.png)  
