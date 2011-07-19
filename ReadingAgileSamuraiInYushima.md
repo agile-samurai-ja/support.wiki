@@ -41,8 +41,9 @@
 （空籍）  
 
 ## 用心棒  
-（調整中近日発表予定）  
-（調整中近日発表予定）  
+### 吉羽　龍太郎　[@ryuzee](http://twitter.com/#!/ryuzee)
+### 和田　卓人　　[@t_wada](http://twitter.com/#!/t_wada)
+### 小泉　守義　　[@moriyoshi](http://twitter.com/#!/moriyoshi)
 
 ## 伍段  
 （空籍）  
