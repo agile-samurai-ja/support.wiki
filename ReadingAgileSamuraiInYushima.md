@@ -88,6 +88,17 @@ Twitter : [@heroween](http://twitter.com/#!/heroween)
 Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
 Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
 
+### 岡本　健  
+別業界からシステム屋に転職してきました。  
+5年間くらいはCOBOLでレガシーコード書いたり、突発的にテスターやったりしてました。  
+ここ数年は.NETでの業務アプリケーション開発がメインです。  
+典型的なWFしか経験がありません。  
+参加プロジェクトが毎回のようにデスマーチ化するので、  
+自分のためにも、仲間のためにも改善が必要と思い、  
+今さらですがOO、TDD、Agileなどの勉強を始めました。  
+まだまだ知識が浅く狭いですが、よろしくお願いします！  
+Twitter : [http://twitter.com/#!/kokmt](@kokmt)  
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
