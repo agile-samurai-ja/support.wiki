@@ -61,4 +61,4 @@
 
 # 次回
 * 2011年7月27日(水) 10:30から11:30まで。続きは4.4やらないことリストを作るから
-* [[Readingagilesamuraiinesm20110727]]
+* [[ReadingAgileSamuraiinEsm20110727]]
