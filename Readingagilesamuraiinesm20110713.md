@@ -58,3 +58,4 @@ fkino, kakutani, nawoto, hsbt, koic, emeitch, dot_, hide_nba, moro, m_pixy, bekk
     * 技術を使ってお客さんに喜んでもらう → お客さんって誰？
 
 ## 次回 7/20 水曜日 10:30～
+* [[ReadingAgileSamuraiInESM20110720]]
