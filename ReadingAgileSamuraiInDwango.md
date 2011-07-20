@@ -1,7 +1,10 @@
 「アジャイルサムライ」読書会 in ドワンゴ
 ======================================
 
-ドワンゴで開催するアジャイルサムライの読書会です。
+ドワンゴで開催するアジャイルサムライの読書会です。お買いまとめは以下のところがおすすめ：
+
+* リアル店舗なら[ジュンク堂池袋店](http://www.junkudo.co.jp/tenpo/shop-ikebukuro.html)
+* [電子版（PDF）もあります](http://estore.ohmsha.co.jp/titles/978427406856P)
 
 凡例： `ReadingAgileSamuraiInDwangoYYYYMMDD` のように開催ページを切る。
 
