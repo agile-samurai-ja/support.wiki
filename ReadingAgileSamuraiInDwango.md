@@ -9,7 +9,7 @@
 
 凡例： `ReadingAgileSamuraiInDwangoYYYYMMDD` のように開催ページを切る。
 
-* 第１回（2011/7/25の週に開催予定）
+* ReadingAgileSamuraiInDwango20110727
 
 FAQ
 ----
