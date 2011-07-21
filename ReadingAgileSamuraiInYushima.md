@@ -99,6 +99,15 @@ Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)
 まだまだ知識が浅く狭いですが、よろしくお願いします！  
 Twitter : [http://twitter.com/#!/kokmt](@kokmt)  
 
+### 伊藤　邦彦
+![kunitoo](http://a2.twimg.com/profile_images/1196291151/image_bigger.jpg)  
+受託開発のお仕事をしてるプログラマです。  
+アジャイル開発っぽいことをしていますが、実際にはよく分かっていないので、  
+早く今やっていることと知識が結びつくように勉強中です。  
+会社での読書会も参加できるときはしていますが、見聞を広めるためこちらにも参加させていただきます。  
+Twitter : [http://twitter.com/#!/kunitoo](@kunitoo)  
+Blog : [http://d.hatena.ne.jp/kunitoo/](kunitooの日記)  
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
