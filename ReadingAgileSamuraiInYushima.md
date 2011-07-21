@@ -97,7 +97,7 @@ Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)
 自分のためにも、仲間のためにも改善が必要と思い、  
 今さらですがOO、TDD、Agileなどの勉強を始めました。  
 まだまだ知識が浅く狭いですが、よろしくお願いします！  
-Twitter : [http://twitter.com/#!/kokmt](@kokmt)  
+Twitter : [@kokmt](http://twitter.com/#!/kokmt)  
 
 ### 伊藤　邦彦
 ![kunitoo](http://a2.twimg.com/profile_images/1196291151/image_bigger.jpg)  
