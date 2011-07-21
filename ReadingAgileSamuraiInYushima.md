@@ -105,8 +105,8 @@ Twitter : [http://twitter.com/#!/kokmt](@kokmt)
 アジャイル開発っぽいことをしていますが、実際にはよく分かっていないので、  
 早く今やっていることと知識が結びつくように勉強中です。  
 会社での読書会も参加できるときはしていますが、見聞を広めるためこちらにも参加させていただきます。  
-Twitter : [http://twitter.com/#!/kunitoo](@kunitoo)  
-Blog : [http://d.hatena.ne.jp/kunitoo/](kunitooの日記)  
+Twitter : [@kunitoo](http://twitter.com/#!/kunitoo)  
+Blog : [kunitooの日記](http://d.hatena.ne.jp/kunitoo/)  
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
