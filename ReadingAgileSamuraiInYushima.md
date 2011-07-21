@@ -108,6 +108,15 @@ Twitter : [@kokmt](http://twitter.com/#!/kokmt)
 Twitter : [@kunitoo](http://twitter.com/#!/kunitoo)  
 Blog : [kunitooの日記](http://d.hatena.ne.jp/kunitoo/)  
 
+### 山崎　尚子  
+![ywindish](https://si0.twimg.com/profile_images/1295831410/44609677_bigger.jpg)  
+SIな会社ではたらくゲームと猫と珈琲が大好きなエンジニアです。  
+最近のお仕事はどんどん短納期になってきており、アジャイル開発は時代の必然だと思っています。  
+思っているだけで実践できていないので、積極的に学んでいこうとしています。  
+よろしくお願いいたします。  
+Twitter : [http://twitter.com/#!/ywindish](@ywindish)  
+Blog : [http://d.hatena.ne.jp/windish/](いつでも発展途上な windish 日記)  
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
