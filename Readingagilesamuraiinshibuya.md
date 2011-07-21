@@ -137,3 +137,10 @@ PS2でゲーム作ってましたが一身上の都合により退職、<BR>
 アジャイルは今の会社の業務とまったく関係ないですが、個人的な活動で参加させていただきます。<BR>
 開発者が活き活きと働けて、顧客と開発者がwin-winな関係になれる環境作りを模索しています。<BR>
 
+### 當間 竜也 (@kei_q)
+![kei_q](http://a0.twimg.com/profile_images/1014024752/kecR8_bigger.jpg)
+
+* [blog](http://d.hatena.ne.jp/kei_q/)
+* [github](https://github.com/keqh)
+
+CoffeeScript, Ruby, Haskellが好きな3年目webエンジニア。アジャイルに興味があっていくつか本を買って読んでいましたが、第23回すくすくスクラムに参加したときにもっとアジャイルに興味を持つ人と交流したいと思い、今回の読書会に参加登録しました。
