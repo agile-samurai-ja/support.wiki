@@ -5,6 +5,7 @@
 * [[ReadingAgileSamuraiInSapporo]] ... 札幌道場での読書会
 * [[ReadingAgileSamuraiInESM]] ... 永和システムマネジメント(ESM)での読書会
 * [[ReadingAgileSamuraiInDwango]] ... ドワンゴでの読書会
+* [[ReadingAgileSamuraiInECNavi]] ... ECナビでの読書会
 
 ### 読書会の記録に何を残すか
 
