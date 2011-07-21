@@ -2,16 +2,19 @@
 ======================================
 
 [ECナビ（2011年10月VOYAGE GROUPに社名変更します）](http://ecnavi.co.jp/)で開催するアジャイルサムライの読書会です。
+
 プロジェクト計画&運営勉強会とも題して、エンジニアに閉じずに、プロジェクトやスタートアップに携わる人たちを広く参加対象にしています。
-
-凡例： `ReadingAgileSamuraiInECNaviYYYYMMDD` のように開催ページを切る。
-
-* 第一回： ReadingAgileSamuraiInECNavi20110802
 
 進め方
 ----
 * 毎回、[アジャイルサムライ](http://estore.ohmsha.co.jp/titles/978427406856P)のどの章を扱うかを決めて、予め下読みしてくる
 * 自分の仕事や事業でどのように活かすことができるかを議論し、ノウハウを共有する。
+
+ログ
+----
+凡例： `ReadingAgileSamuraiInECNaviYYYYMMDD` のように開催ページを切る。
+
+* 第一回： ReadingAgileSamuraiInECNavi20110802
 
 FAQ
 ----
