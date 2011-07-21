@@ -114,13 +114,13 @@ SIな会社ではたらくゲームと猫と珈琲が大好きなエンジニア
 最近のお仕事はどんどん短納期になってきており、アジャイル開発は時代の必然だと思っています。  
 思っているだけで実践できていないので、積極的に学んでいこうとしています。  
 よろしくお願いいたします。  
-Twitter : [http://twitter.com/#!/ywindish](@ywindish)  
-Blog : [http://d.hatena.ne.jp/windish/](いつでも発展途上な windish 日記)  
+Twitter : [@ywindish](http://twitter.com/#!/ywindish)  
+Blog : [いつでも発展途上な windish 日記](http://d.hatena.ne.jp/windish/)  
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
-Twitter : [http://twitter.com/#!/ShiroKappa](@ShiroKappa)  
-Blog : [http://d.hatena.ne.jp/ShiroKappa+_tech/](ShiroKappa Blog)  
+Twitter : [@ShiroKappa](http://twitter.com/#!/ShiroKappa)  
+Blog : [ShiroKappa Blog](http://d.hatena.ne.jp/ShiroKappa+_tech/)  
 次の方のためにこのブロックは残してあげてください！  
 
