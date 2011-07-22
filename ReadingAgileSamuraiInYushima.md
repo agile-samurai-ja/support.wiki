@@ -117,6 +117,16 @@ SIな会社ではたらくゲームと猫と珈琲が大好きなエンジニア
 Twitter : [@ywindish](http://twitter.com/#!/ywindish)  
 Blog : [いつでも発展途上な windish 日記](http://d.hatena.ne.jp/windish/)  
 
+### 山口　泰宏  
+独立系ソフトウェア開発会社に勤務しています。  
+「開発はうまい(高品質)、はやい(短納期)、やすい(低価格)だ！」とうそぶいていますが  
+良くも悪くも現実なのかなと感じています。  
+如何にお客様の理解を得るか、一緒にやっていくかというのが  
+最近の自分自身のテーマになっています。  
+アジャイル開発にヒントがあると信じて取り組んでみます。よろしくお願いします。  
+Twitter : [@yyasuhiro](http://twitter.com/#!/yyasuhiro)  
+Blog : [yyasuhiroの日記](http://d.hatena.ne.jp/yyasuhiro/)
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
