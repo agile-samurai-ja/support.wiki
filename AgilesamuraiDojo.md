@@ -7,6 +7,8 @@
 * [[ReadingAgileSamuraiInDwango]] ... ドワンゴでの読書会
 * [[ReadingAgileSamuraiInECNavi]] ... ECナビでの読書会
 
+### まとめて買うには
+
 ### 読書会の記録に何を残すか
 
 * 書籍に書いてある話の流れを詳細に残すのではなく、読書会での議論の話の流れが残るといいよね
