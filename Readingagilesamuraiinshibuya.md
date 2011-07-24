@@ -157,3 +157,12 @@ CoffeeScript, Ruby, Haskellが好きな3年目webエンジニア。アジャイ�
 
 RubyやJavaで開発を行なっています。<BR>
 アジャイル開発は未経験ですがこの読書会をきっかけにアジャイル開発のプラクティスを現場に導入する方法を考えたいと思います。
+
+
+### Takeshi Yabe (@1syo)
+![tyabe](https://si0.twimg.com/profile_images/1326480679/icon2_normal.jpg)
+
+
+プロジェクトが失敗するリスクを最小にするプラクティスを知りたくて、アジャイルに興味を持ちましたが、<BR>
+TDDの習慣もまだ身につけられていません。<BR>
+Rubyが好きです。
