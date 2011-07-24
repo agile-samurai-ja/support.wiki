@@ -127,6 +127,14 @@ Blog : [いつでも発展途上な windish 日記](http://d.hatena.ne.jp/windis
 Twitter : [@yyasuhiro](http://twitter.com/#!/yyasuhiro)  
 Blog : [yyasuhiroの日記](http://d.hatena.ne.jp/yyasuhiro/)
 
+### 納富　隆裕
+
+金融関係に常駐しているものです。
+少ないメンバーのため、中々、アジャイル的な手法を持ち込めていませんが、
+変化を受け入れ、顧客のビジネス価値を高めるためにも、継続的にアジャイルに触れていきたいと考えています。
+
+Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)  
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
