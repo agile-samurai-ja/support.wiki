@@ -128,12 +128,12 @@ Twitter : [@yyasuhiro](http://twitter.com/#!/yyasuhiro)
 Blog : [yyasuhiroの日記](http://d.hatena.ne.jp/yyasuhiro/)
 
 ### 納富　隆裕
-
-金融関係に常駐しているものです。
-少ないメンバーのため、中々、アジャイル的な手法を持ち込めていませんが、
-変化を受け入れ、顧客のビジネス価値を高めるためにも、継続的にアジャイルに触れていきたいと考えています。
-
-Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)  
+![nohdomi](http://a1.twimg.com/profile_images/1198410791/showernavi_washupicon_4.gif)
+金融関係に常駐しています。
+少ないメンバーのため、中々、アジャイル的を現場に持ち込めていませんが、
+変化を受け入れ、顧客のビジネス価値を高めるためにも、継続的にアジャイルに
+触れていきたいと考えています。
+Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
