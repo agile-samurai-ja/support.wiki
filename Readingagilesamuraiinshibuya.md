@@ -9,7 +9,7 @@
 ## 予定と実績
 * 第1回 7月27日(水) 19:30〜21:00 「はじまりのとき」 [参加申込受付中] (http://www.zusaar.com/event/agZ6dXNhYXJyDQsSBUV2ZW50GPvcAww)  
 
-    - [読書会メモ（7/27）](ReadingAgileSamuraiInShibuya20110727)   
+    - [読書会メモ（ReadingAgileSamuraiInShibuya20110727）](ReadingAgileSamuraiInShibuya20110727)   
       **感想・疑問・質問・提案を自由に記入してください＞参加者のみなさま**
 
 
