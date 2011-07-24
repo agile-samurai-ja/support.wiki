@@ -135,6 +135,16 @@ Blog : [yyasuhiroの日記](http://d.hatena.ne.jp/yyasuhiro/)
 継続的にアジャイルに触れていきたいと考えています。  
 Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)  
 
+### 中　大和  
+![amameci](http://a3.twimg.com/profile_images/1452163595/amameci3.jpg)  
+二次三次がデフォな会社に勤めてますが、客先でScrum立ち上げました。
+認定スクラムマスターですが、いつの間にやら職場ではKanbanやってますw
+やっぱり方法論ではないんですよ。だから問いかけ続けるんですよ。
+でも、一人じゃ閉塞してしまうんです。
+なので参加します。
+Twitter : [@amameci](http://twitter.com/#!/amameci)  
+Blog : [すずめの観測日誌](http://amame.blog.shinobi.jp/)
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
