@@ -137,10 +137,9 @@ Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)
 
 ### 中　大和  
 ![amameci](http://a3.twimg.com/profile_images/1452163595/amameci3.jpg)  
-二次三次がデフォな会社に勤めてますが、客先でScrum立ち上げました。
-認定スクラムマスターですが、いつの間にやら職場ではKanbanやってますw
-やっぱり方法論ではないんですよ。だから問いかけ続けるんですよ。
-でも、一人じゃ閉塞してしまうんです。
+二次三次がデフォな会社に勤めてますが、客先でScrum立ち上げました。  
+認定スクラムマスターですが、いつの間にやら職場ではKanbanやってますw  
+やっぱり方法論ではないんですよ。だから問いかけ続けようと思います。  
 なので参加します。
 Twitter : [@amameci](http://twitter.com/#!/amameci)  
 Blog : [すずめの観測日誌](http://amame.blog.shinobi.jp/)
