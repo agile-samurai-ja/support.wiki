@@ -81,7 +81,7 @@ Agile見習いですが参加者の皆さん、宜しくお願いします！
 Twitter : [@heroween](http://twitter.com/#!/heroween)  
 
 ### おかざわ_ゆうじ  
-![yujiorama](https://si0.twimg.com/profile_images/1417520877/029_bigger.png)  
+![yujiorama](http://a3.twimg.com/profile_images/1458036620/DSC_0007_normal.png)  
 一人でコードを書き始めて、一人だけがプログラムを書く仕事について、今は複数人でシステムの受託開発をする仕事をしてます。  
 参加の動機は、[gothedistance](http://twitter.com/#!/gothedistance)さんの「自重はダークサイド」の意味が今さら分かってきた気がするからです。  
 じたばたしてますが、よろしくおねがいします。  
