@@ -159,7 +159,7 @@ RubyやJavaで開発を行なっています。<BR>
 アジャイル開発は未経験ですがこの読書会をきっかけにアジャイル開発のプラクティスを現場に導入する方法を考えたいと思います。
 
 
-### Takeshi Yabe (@1syo)
+### Takeshi Yabe (@tyabe)
 ![tyabe](https://si0.twimg.com/profile_images/1326480679/icon2_normal.jpg)
 
 
