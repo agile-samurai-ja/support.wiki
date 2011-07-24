@@ -144,6 +144,29 @@ Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)
 Twitter : [@amameci](http://twitter.com/#!/amameci)  
 Blog : [すずめの観測日誌](http://amame.blog.shinobi.jp/)
 
+### shinyaa31(しんや)
+![shinyaa31](http://cdn-ak.f.st-hatena.com/images/fotolife/a/absj31/20110725/20110725074704.jpg)  
+
+都内のCOBOL/金融系上がりの独立系ソフトウェア会社に勤務。  
+この仕事を始めて10年ちょい、そのうち7～8年がJava系業務です。  
+現在はFlex/Javaの流通・医療関係の案件に携わっています。  
+
+自社内の交流・スキルの底上げを促進すべく孤軍奮闘していたのですが  
+あまりの反応・進展の無さに疲れ果てていたところ(笑)、社外での勉強会や  
+各種イベントの存在を知り2010年末辺りから頻繁に参加するようになりました。  
+今では差を埋めようと参加した各種勉強会が想像以上に刺激的で興味深く、  
+自社内ムードとの温度差が更に広まってしまっています…w  
+そんな感じで今現在は改めてこれまでを見つめ直し、今後をどうしていこうか考え中。  
+
+昨今、勉強会周辺でのアジャイル熱に大いに刺激され、改めて1から  
+アジャイル周辺のエッセンスを吸収して行きたいと思いこの読書会に参加させて頂きました。  
+
+よろしくお願いします。
+
+Twitter : [@shinyaa31](http://twitter.com/#!/shinyaa31)  
+Blog : [Shinya’s Dairy Report](http://d.hatena.ne.jp/absj31/)
+
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
