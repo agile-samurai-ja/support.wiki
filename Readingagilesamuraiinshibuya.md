@@ -166,3 +166,12 @@ RubyやJavaで開発を行なっています。<BR>
 プロジェクトが失敗するリスクを最小にするプラクティスを知りたくて、アジャイルに興味を持ちましたが、<BR>
 TDDの習慣もまだ身につけられていません。<BR>
 Rubyが好きです。
+
+
+### 高江洲　睦 ([@takaesu0](http://twitter.com/takaesu0))
+![takaesu0](https://si0.twimg.com/profile_images/1338559964/03_reasonably_small.png)
+
+
+いい本ですよねー。<BR>
+アジャイル開発っていろいろと大変ですよねー。<BR>
+とりあえずどんな読書会になるのか楽しみです。
