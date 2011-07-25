@@ -192,3 +192,24 @@ Rubyが好きです。
 * [FaceBook](http://facebook.com/kei.swd)
 
 ご縁があってアジャイルサムライの日本語訳のレビューに参加させて頂きました。皆さんがどう本書を読み進めていくのかお聞きできるのを楽しみにしています。ゆくゆくは、アジャイルっていう言葉が必要なくなるくらいアジャイルな開発が当たり前になればいいと思ってる。
+
+
+### 中村 智洋 jptomo @JP_tomo
+
+![jptomo](https://si0.twimg.com/profile_images/1445469687/profile_bigger.png)
+
+* [about.me JP_tomo](http://about.me/JP_tomo)
+* [github jptomo](https://github.com/jptomo)
+* [bitbucket jptomo](https://bitbucket.org/jptomo)
+* [Blog 新人SEの日記 - ４年目入りました ](http://d.hatena.ne.jp/naka-06_18/)
+* [Twitter @JP_tomo](http://twitter.com/n416)
+* [FaceBook t1985](https://www.facebook.com/t1985)
+* [Mixi naka](http://mixi.jp/show_profile.pl?id=2738450)
+* [Linkedin tomohiro nakamura](http://www.linkedin.com/pub/tomohiro-nakamura/2a/97/958)
+
+現在は行内請負で大手SIerのパッケージ(PDM系)に関わっています。<br>
+より面白い充実した開発プロセスを知りたと思い参加致しました。<br>
+最近は Lithium で遊んでいます。<br>
+PHP歴1年半、VirtualPCでOSを立てたりしてLinuxに親しんでいます。<br>
+現在注目しているのは、Python Scala です。<br>
+宜しくお願い致します！
