@@ -213,3 +213,17 @@ Rubyが好きです。
 PHP歴1年半、VirtualPCでOSを立てたりしてLinuxに親しんでいます。<br>
 現在注目しているのは、Python Scala です。<br>
 宜しくお願い致します！
+
+### 森裕介 jiskanulo @jiskanulo
+
+![jiskanulo](https://si0.twimg.com/profile_images/1339809438/jiskanulo_reasonably_small.jpg)
+
+* http://d.hatena.ne.jp/jiskay
+* http://twitter.com/jiskanulo
+
+株式会社ファーストロジック所属。<br>
+PHPer歴６年くらいです。仕事もPHPですが、個人的にRails3.1も最近アツいです。<br>
+現状に問題を抱えつつ社内の環境を変えようといろいろもがき中…
+マスターセンセイに教えを請いつつこの本がきっかけで集まったアジャイルサムライ達とアジャイル開発について語りたいです。<br>
+よろしくお願いいたします。
+
