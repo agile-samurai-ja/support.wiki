@@ -6,6 +6,7 @@
 * [[ReadingAgileSamuraiInESM]] ... 永和システムマネジメント(ESM)での読書会
 * [[ReadingAgileSamuraiInDwango]] ... ドワンゴでの読書会
 * [[ReadingAgileSamuraiInECNavi]] ... ECナビでの読書会
+* [[ReadingAgileSamuraiInDrecom]] ... ドリコムでの読書会
 
 ### まとめて買うには
 
