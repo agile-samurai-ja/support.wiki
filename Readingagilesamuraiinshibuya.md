@@ -184,3 +184,11 @@ Rubyが好きです。
 
 
 
+### Kei Sawada ([@remore](http://twitter.com/remore))
+![remore](http://a2.twimg.com/profile_images/1130370226/test_bigger.png)
+
+
+* [Blog - 48JIGEN ](http://rimuru.lunanet.gr.jp) 
+* [FaceBook](http://facebook.com/kei.swd)
+
+ご縁があってアジャイルサムライの日本語訳のレビューに参加させて頂きました。僕が既に実践したことをお話ししつつ、皆さんがどう本書を読み進めたかをお聞きするのを楽しみにしています。アジャイルっていう言葉が必要なくなるくらいアジャイルな開発が当たり前になればいいと思う。
