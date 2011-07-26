@@ -97,6 +97,7 @@ Illustratorを業務レベルで使えるので、何かつくってほしい小
 * [Blog - プログラマ―ズログ ](http://d.hatena.ne.jp/amapetas) 
 * [Twitter @amapetas ](http://twitter.com/amapetas)
 * [FaceBook amanom](http://www.facebook.com/amanom)
+
 Java プログラマ。Hack For Japan & オールナイトニッポンapp10 が組んだ夢のコラボ「ダジャレクラウド」(笑) を製作中 
 この世の中をなめたプロジェクトでおもしろ企画をたくさん実現しようと思っています(笑)
 興味があるもの /Scala/JAX-RS/jQuery/GAE/Groovy/Clojure/Android /Titanum/XP/Scrum/DDD etc...
