@@ -246,3 +246,14 @@ PHPer歴６年くらいです。仕事もPHPですが、個人的にRails3.1も�
 株式会社シーエー・モバイル勤務。<br>
 現在はPerlでソーシャルアプリ系の開発してます。<br >
 これからアジャイル開発ついて見識を深めたい人です。
+
+### ふじたこうじ @gilbite
+
+![gilbite](http://a2.twimg.com/profile_images/1116938638/jackson_j_reasonably_small.gif)
+
+* [Twitter @gilbite ](http://twitter.com/#!/gilbite)
+* [FaceBook](http://www.facebook.com/gilbite)
+
+綜合自宅警備保障CTO。<br>
+テストとかアジャイルとかに最近興味あります。<br>
+よろしくお願いします。
