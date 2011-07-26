@@ -5,7 +5,7 @@
 
 凡例： `ReadingAgileSamuraiInDrecomYYYYMMDD` のように開催ページを切る。
 
-* 第一回： ReadingAgileSamuraiInDrecom20110803
+* 第一回： ReadingAgileSamuraiInDrecom20110802
 
 進め方
 ----
