@@ -270,3 +270,14 @@ PHPer歴６年くらいです。仕事もPHPですが、個人的にRails3.1も�
 ずっとウォーターフォールでしたが、今年スクラム始めました。<br>
 最近楽しいので、もっと楽しくしたいです。<br>
 よろしくお願いします。
+
+### Masato Watanabe @ma_twi
+
+* [Twitter @ma_twi ](http://twitter.com/ma_twi)
+* [FaceBook](http://www.facebook.com/wmkra)
+
+株式会社シーエー・モバイル勤務。<br>
+PHPでSNSの開発をしています。<br>
+開発手法は、日々勉強中です。<br>
+この機会にアジャイルの知識を深められればと思っております。<br>
+よろしくお願いします。
