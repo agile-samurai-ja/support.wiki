@@ -257,3 +257,15 @@ PHPer歴６年くらいです。仕事もPHPですが、個人的にRails3.1も�
 綜合自宅警備保障CTO。<br>
 テストとかアジャイルとかに最近興味あります。<br>
 よろしくお願いします。
+
+### やすにし つよし @tsuyok
+
+![tsuyok](http://a2.twimg.com/profile_images/279977209/user_p_normal.gif)
+
+* [Twitter @tsuyok ](http://twitter.com/#!/tsuyok)
+* [FaceBook](http://www.facebook.com/tsuyok)
+* [Hatena](http://d.hatena.ne.jp/tsuyok/)
+
+ずっとウォーターフォールでしたが、今年スクラム始めました。<br>
+最近楽しいので、もっと楽しくしたいです。<br>
+よろしくお願いします。
