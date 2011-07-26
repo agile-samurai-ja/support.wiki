@@ -175,6 +175,14 @@ Blog : [すずめの観測日誌](http://amame.blog.shinobi.jp/)
 Twitter : [@shinyaa31](http://twitter.com/#!/shinyaa31)  
 Blog : [Shinya’s Dairy Report](http://d.hatena.ne.jp/absj31/)
 
+### kiraku
+今年度はアジャイル（特にスクラム）を勉強しようと思い、
+積極的に勉強会に参加することにしました。
+実業務では開発から離れていますが、部署内でアジャイルプロセスの検討を始めたので、
+しっかり学びたいと思います。
+まだ基礎力もない初心者未満ですが、これから徐々に学んでいきますので、
+参加者の皆さま、どうぞよろしくお願いいたします。
+
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
