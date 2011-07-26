@@ -258,7 +258,7 @@ PHPer歴６年くらいです。仕事もPHPですが、個人的にRails3.1も�
 テストとかアジャイルとかに最近興味あります。<br>
 よろしくお願いします。
 
-### やすにし つよし @tsuyok
+### やすにし つよし ([@tsuyok](http://twitter.com/#!/tsuyok))
 
 ![tsuyok](http://a2.twimg.com/profile_images/279977209/user_p_normal.gif)
 
