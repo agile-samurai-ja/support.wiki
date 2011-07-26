@@ -281,3 +281,15 @@ PHPでSNSの開発をしています。<br>
 開発手法は、日々勉強中です。<br>
 この機会にアジャイルの知識を深められればと思っております。<br>
 よろしくお願いします。
+
+### 杉野康弘 ([@suginoy](http://twitter.com/#!/suginoy))
+
+![suginoy](http://www.st-hatena.com/users/su/suginoy/profile.gif)
+
+* [FaceBook](http://www.facebook.com/suginoy)
+* [Hatena](http://d.hatena.ne.jp/suginoy/)
+
+独立系SIer->ITコンサル（という名のソルジャー）->無職を謳歌中
+最近はRailsで夏休みの自由研究をしています。<br>
+アジャイル童貞をこじらせ数年が経ちました。<br>
+よろしくお願いします。
