@@ -235,3 +235,14 @@ PHPer歴６年くらいです。仕事もPHPですが、個人的にRails3.1も�
 株式会社ドリコム勤務。<br>
 アジャイルについて勉強し始めたのは実は割と最近で、大変興味深いです。<br>
 読書会というもの自体初参加なのですが、どうぞ宜しくお願いいたします。
+
+### 浜本 喜章 (Yoshiaki Hamamoto) hogemone @hogemone
+
+![hogemone](https://si0.twimg.com/profile_images/69463544/PIC_0018S_reasonably_small.jpg)
+
+* [Twitter @hogemone ](http://twitter.com/hogemone)
+* [FaceBook](http://www.facebook.com/hogemone)
+
+株式会社シーエー・モバイル勤務。<br>
+現在はPerlでソーシャルアプリ系の開発してます。<br >
+これからアジャイル開発ついて見識を深めたい人です。
