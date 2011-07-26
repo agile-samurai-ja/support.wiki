@@ -229,6 +229,9 @@ PHPer歴６年くらいです。仕事もPHPですが、個人的にRails3.1も�
 
 ### 広渡洋介 Yousuke Hirowatari
 
+* [Twitter @zizojp](http://twitter.com/zizojp) 
+* [FaceBook](http://www.facebook.com/yousuke.hirowatari)
+
 株式会社ドリコム勤務。<br>
 アジャイルについて勉強し始めたのは実は割と最近で、大変興味深いです。<br>
 読書会というもの自体初参加なのですが、どうぞ宜しくお願いいたします。
