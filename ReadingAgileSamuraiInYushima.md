@@ -207,6 +207,17 @@ Twitter : [@norihei_siba](http://twitter.com/#!/norihei_siba)
 Twitter : [@nouzui2007](http://twitter.com/#!/nouzui2007)  
 Blog : [ぽつりぽつり](http://nouzui2007.blogspot.com/)  
 
+### 甲木洋介(かつきようすけ)
+![アイコン](http://a1.twimg.com/profile_images/84403290/3icho.jpg)  
+外資系東証一部ソフトウェアベンダーで研修講師をやっています。
+以前はプリセールス担当の技術者でした。
+ベンダーなので社内では開発業務は行っていないものの、
+興味の対象がアプリケーション開発に移っています。
+「開発できる人が今のIT業界で一番輝いている人だ」と思っていて、
+憧れつつ開発の能力をつけるための努力を続けています。
+Twitter : [@yokatsuki](http://twitter.com/#!/yokatsuki)  
+Blog : [伝説の教室](http://d.hatena.ne.jp/yokatsuki/)  
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
