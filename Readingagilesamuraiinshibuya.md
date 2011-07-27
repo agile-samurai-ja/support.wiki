@@ -324,3 +324,19 @@ PHPでSNSの開発をしています。<br>
 元々は営業系でしたので、まだまだ未熟ですが<br>
 開発手法・概念に興味があり参加させて頂きました。<br>
 よろしくお願いします。
+
+### 落合省治（Seiji Ochiai） @sochiai
+
+![sochiai](http://a1.twimg.com/profile_images/1229765059/161112_100000458245176_1266971_n_reasonably_small.jpg)
+
+2011/07現在、ヤフー株式会社フロントエンドエンジニア。実は有休消化中で、８月からニートです。<br>
+アジャイル形式での開発をずっとしたかったが、今ひとつ許可が出ず、１〜２人程度の規模の開発の時だけ勝手に、アジャイルっぽく回したりしてた程度。そんときは知識もなくすごくなんちゃってでした。<br>
+開発→リリース→フィードバックのサイクルをともかく早く回したい。そのために、アジャイルをもっと勉強できないかなーと思ってます。<br>
+C言語１０年、java３年、ruby１年、perl１年、php３年と行った感じ。<br>
+C言語／java時代はSIer、LL始めてからはweb系の自社サービス開発。<br>
+
+* [About.me] (http://about.me/sochiai)
+* [Twitter @sochiai] (http://twitter.com/#!/sochiai)
+* [Hatena] (http://d.hatena.ne.jp/roadmanprog/)
+* [Facebook] (http://www.facebook.com/seiji.ochiai)
+
