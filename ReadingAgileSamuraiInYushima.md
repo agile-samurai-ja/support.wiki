@@ -195,6 +195,18 @@ Blog : [Shinya’s Dairy Report](http://d.hatena.ne.jp/absj31/)
 
 Twitter : [@norihei_siba](http://twitter.com/#!/norihei_siba)  
 
+### nouzui2007  
+![アイコン](https://si0.twimg.com/profile_images/1326096721/1303811725_cheshire_cat_normal.png)  
+受託と派遣半々でやってるSEです。
+アジャイルで開発ができるといいなぁ、と思いつつなにもしてこなかったので、
+今年は本気出すｗ
+
+まずは自分が勉強です。
+周りを巻き込めるようにがんばって行きたいと思っていますので、どうぞよろしくお願いします。
+ 
+Twitter : [@nouzui2007](http://twitter.com/#!/nouzui2007)  
+Blog : [ぽつりぽつり](http://nouzui2007.blogspot.com/)  
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
