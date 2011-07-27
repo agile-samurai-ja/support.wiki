@@ -305,3 +305,14 @@ PHPでSNSの開発をしています。<br>
 ６月にMITメディアラボの所長になられた[伊藤穣一さんのagileに関する講演](http://d.hatena.ne.jp/seikoudoku2000/20110530)を聴いて以来、猛烈にagileに興味を持った&そういう環境でサービス開発をしていきたいと思うようになりました。<br>
 今の会社はwebサービスの企業ですが、全部で400人くらいいて、企画、開発、検証、デザイン、と完全に部が分かれてしまっているので、そういった会社に属する一開発者の立場で、agileな仕事を実現するにはどのようなアプローチがあるのか、色々勉強していきたいと思っています。
 よろしくお願いします。
+
+
+### Yoshinori Ueda ([@uedayo](http://twitter.com/#!/uedayo))
+
+![uedayo](http://a1.twimg.com/profile_images/1392283415/beni_normal.JPG)
+
+* [Twitter @uedayo ](http://twitter.com/#!/uedayo)
+
+仕事ではPHPを使っています。<br>
+アジャイルの魅力に取りつかれました。<br>
+よろしくお願いします。
