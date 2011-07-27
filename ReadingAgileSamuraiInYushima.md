@@ -59,9 +59,6 @@
 （空籍）  
 
 ## 初段  
-（空籍）  
-
-## 訓練生  
 
 ### 梶浦毅一
 ![ShiroKappa](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
@@ -87,14 +84,6 @@ WEBアプリケーション開発をメインに現在は某社長の元で働�
 やってみて分かった事、この先若干不安視している事等、皆さんと共有し合うと共に、新しい引き出しができればいいなと思っています。  
 よろしくお願いします。  
 Twitter : [@FJMX](http://twitter.com/#!/FJMX)  
-
-### おかざわ_ゆうじ  
-![yujiorama](http://a3.twimg.com/profile_images/1458036620/DSC_0007_normal.png)  
-一人でコードを書き始めて、一人だけがプログラムを書く仕事について、今は複数人でシステムの受託開発をする仕事をしてます。  
-参加の動機は、[gothedistance](http://twitter.com/#!/gothedistance)さんの「自重はダークサイド」の意味が今さら分かってきた気がするからです。  
-じたばたしてますが、よろしくおねがいします。  
-Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
-Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
 
 ### 岡本　健  
 別業界からシステム屋に転職してきました。  
@@ -219,7 +208,18 @@ Blog : [ぽつりぽつり](http://nouzui2007.blogspot.com/)
 憧れつつ開発の能力をつけるための努力を続けています。
 
 Twitter : [@yokatsuki](http://twitter.com/#!/yokatsuki)  
-Blog : [伝説の教室](http://d.hatena.ne.jp/yokatsuki/)  
+Blog : [伝説の教室](http://d.hatena.ne.jp/yokatsuki/)   
+
+## 訓練生
+
+### おかざわ_ゆうじ  
+![yujiorama](http://a3.twimg.com/profile_images/1458036620/DSC_0007_normal.png)  
+一人でコードを書き始めて、一人だけがプログラムを書く仕事について、今は複数人でシステムの受託開発をする仕事をしてます。  
+参加の動機は、[gothedistance](http://twitter.com/#!/gothedistance)さんの「自重はダークサイド」の意味が今さら分かってきた気がするからです。  
+じたばたしてますが、よろしくおねがいします。  
+Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
+Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)   
+  
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
