@@ -320,7 +320,6 @@ PHPでSNSの開発をしています。<br>
 
 ### Masashi Yamamoto ([@mappymappy0301](http://twitter.com/#!/mappymappy0301))
 
-![uedayo](http://a2.twimg.com/profile_images/1229775010/Image035.jpg)
 中村さんと同じくタイレルシステムズに所属しています。<br>
 元々は営業系でしたので、まだまだ未熟ですが<br>
 開発手法・概念に興味があり参加させて頂きました。<br>
