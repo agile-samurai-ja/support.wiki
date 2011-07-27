@@ -183,6 +183,17 @@ Blog : [Shinya’s Dairy Report](http://d.hatena.ne.jp/absj31/)
 まだ基礎力もない初心者未満ですが、これから徐々に学んでいきますので、
 参加者の皆さま、どうぞよろしくお願いいたします。
 
+### norihei_siba
+![norihei_siba](http://a2.twimg.com/profile_images/1247170771/090905_164101_normal.jpg) 
+
+他部署でアジャイルを良く理解しないまま、顧客からのキーワードを頼りに開発を行ない  
+大炎上したプロジェクトにヘルプで入ったのをきっかけに 2年ほど前からアジャイル関係の  
+勉強会等に参加しています。
+
+昨年はプリセールス（？）、今年から管理職と開発からは離れていますが、チームに  
+アジャイル開発を導入すべく、顧客、上司、チームメンバに働きかける日々です。
+
+Twitter : [@norihei_siba](http://twitter.com/#!/norihei_siba)  
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
