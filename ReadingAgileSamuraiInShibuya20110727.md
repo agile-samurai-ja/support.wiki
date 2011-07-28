@@ -17,6 +17,9 @@
 「動くソフトウェア」とはなんなのか？特に試行錯誤を繰り返すようなプロジェクトの場合、初期に実装されたフィーチャはリリースされる前に捨てられるかもしれない。要求される品質はフィーチャごとに異なるのではないか。
 
 * XPにはスパイクと呼ばれるプロトタイプをつくる期間がある。この成果物はそこで捨てることが前提として同意している。
+* XPについては下記の本がとても詳しい
+<table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4873113954/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51bWSe172CL._BO2,204,203,200_PIsitb-sticker-arrow-click,TopRight,35,-76_AA300_SH20_SS120_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4873113954/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank">アート・オブ・アジャイル デベロップメント ―組織を成功に導くエクストリームプログラミング [大型本]</a></div><div>James Shore￥ 3,780 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-5-0.gif"></div></td></tr></table>
+
 
 ## 1.2 アジャイルな計画づくりがうまくいく理由
 ###[感想・質問] fukumori
@@ -24,8 +27,9 @@
 やりやすいと思っている。同じような経験を持つ人っているでしょうか？あるいは反対の経験を持つ人？
 
 * ユーザーストーリーの切り方を失敗したことにあとで気づいた。結果的に失敗した。
-* すくすくスクラムでのユーザーストーリー作成の動画（これですか？）
-http://www.ustream.tv/recorded/4993458
+* [すくすくスクラムでのユーザーストーリー作成の動画が参考になる](http://www.ustream.tv/recorded/4993458)
+* 本誌よりも、より具体的な計画のつくりかたは、本書の角谷氏が監訳をつとめた下記の書籍がとても参考になる。
+<table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51A8BTrHYxL._SL500_SS120_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank">アジャイルな見積りと計画づくり ~価値あるソフトウェアを育てる概念と技法~ [単行本（ソフトカバー）]</a></div><div>Mike Cohn￥ 3,360 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-5-0.gif"></div></td></tr></table>
 
 ###[感想] norry_gogo
 「誠実に仕事を進める」という事が、アジャイルな開発において色々な局面で大事になってきそう
@@ -40,8 +44,7 @@ http://www.ustream.tv/recorded/4993458
 
 ### [感想]用語と言葉遣いは大事 by HIROCASTER
 * 明日から「イテレーション」「マスターリスト」とかいっても、反感を買う現場は多い。わからないものを毛嫌いするのは人間の本能。
-* 来週から毎週レビュー会をしましょう。成果を確認する会を30分しましょう。とか、平たい言葉にすることが重要。
-* 気づいたら、アジャイルやってました。ってぐらいで良い。
+* 来週から毎週レビュー会をしましょう。成果を確認する会を30分しましょう。とか、平たい言葉にすることが重要。気づいたら、アジャイルやってました。ってぐらいで良い。
 
 
 # 第2章 アジャイルチームのご紹介
