@@ -74,8 +74,10 @@ ASPやPaaSなどのように多くの顧客に同時に影響を与えるシス�
 ###[疑問] shishi
 Page32 挿絵 「キーボードを持った顧客」とはどういう意味か？
 
+<a href="http://www.flickr.com/photos/54475936@N05/5984742044/" title="agile_programmer by Hiroki Ohtsuka, on Flickr"><img src="http://farm7.static.flickr.com/6023/5984742044_d6c6b6e97a_m.jpg" width="163" height="240" alt="agile_programmer"></a>
+
 * 意味がわからないから、あとで @kakutani に質問する
-* アジャイル原則の1番目や、プロペラ帽子(顧客の役割の帽子)の話あり
+* アジャイル原則の1番目や、プロペラ帽子(顧客の役割の帽子)は顧客の役割を演じているということ？
 
 ###[疑問] Yousuke Hirowatari
 BtoCサービスなどリリース前の紹介ができないプロジェクトの場合、「顧客」は用意できないのか？
