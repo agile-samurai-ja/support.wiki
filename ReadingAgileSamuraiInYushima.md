@@ -220,7 +220,20 @@ Blog : [伝説の教室](http://d.hatena.ne.jp/yokatsuki/)
 じたばたしてますが、よろしくおねがいします。  
 Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
 Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)   
-  
+
+
+### papanaa/よしもとてっぺい
+![papanaa](http://a2.twimg.com/profile_images/1430392728/image_reasonably_small.jpg)  
+今は金融系Pjに協力会社として入り込み日々奮闘しています。
+変わることが分かっているのに、その変化に柔軟に対応できない現状を変えていきたく、そのヒントを得ようと思い参加しています。
+また自分自身のモチベーションをキープする為、刺激を受ける為という目的もあります。
+
+アジャイルに関しては実践しているわけでもなく、また周りを巻き込む知識も今はありません。が、終わる頃には社内に展開出来るよう、いろいろな方のお話を聞き、自分の中に取り込んで行ければと思います。
+よろしくお願いします。
+
+Twitter : [@papanaa](http://twitter.com/#!/papanaa)  
+
+
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
