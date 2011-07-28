@@ -1,4 +1,3 @@
-[アジャイルサムライ道場に戻る](https://github.com/agile-samurai-ja/support/wiki/AgilesamuraiDojo)
 # アジャイルサムライ読書会（渋谷道場）
 
 ## 開催趣旨
