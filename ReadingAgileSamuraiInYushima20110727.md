@@ -1,7 +1,17 @@
+## アジャイルサムライ読書会　湯島道場　第一回  
+  
+### 読書範囲：第一部（第一章～第二章）  
+
+  
+（現在取りまとめ中）
+  
+
 ## 参加者の方の参加レポート  
 
 [shinyaa31さんのレポート](http://d.hatena.ne.jp/absj31/20110727/1311788701)  
 [ywindishさんのレポート](http://d.hatena.ne.jp/windish/20110727/1311785924)  
+[ShiroKappaのレポート](http://d.hatena.ne.jp/ShiroKappa+_tech/20110728/1311873359)  
+
   
 ## 振り返り  
 
