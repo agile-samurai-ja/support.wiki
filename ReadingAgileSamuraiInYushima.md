@@ -236,6 +236,19 @@ Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)
 Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
 
 
+### 相澤　真大
+![maaizawa](http://a3.twimg.com/profile_images/1069685318/01300f1f-b2f6-47dc-a095-5fba9193baba.png)  
+常駐でプログラマやってます。  
+仕事はほとんどJavaですが、好奇心に任せて何でも齧ります。
+
+ウォーターフォールな開発の中で感じた違和感の答えがアジャイルにあると感じて勉強し始めました。
+
+アジャイルのことはあまりわからず、開発経験自体も浅いですが、色々なことを持って帰りたいと思います。  
+よろしくお願いします。
+
+Twitter : [@maaizawa](http://twitter.com/#!/maaizawa)  
+
+
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
