@@ -3,8 +3,8 @@
 
 
 ### インターネット上での評判をさぐる
--Twitterでのハッシュタグは #agilesamurai です。
--ブックマークのタグは agilesamurai です。
+* Twitterでのハッシュタグは [#agilesamurai](http://twitter.com/search?q=#agilesamurai) です。
+* ブックマークのタグは [agilesamurai](http://b.hatena.ne.jp/t/agilesamurai) です。
 
 ### Amazon.co.jpでのレビュー
 
