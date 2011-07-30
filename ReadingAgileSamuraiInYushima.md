@@ -249,6 +249,14 @@ Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)
 Twitter : [@maaizawa](http://twitter.com/#!/maaizawa)  
 
 
+### nshibazaki
+(すみません。補欠なので書くべきか悩んだんですが、とりあえず書いておきます。)   
+
+SIer でJava のミドルウェアの技術支援やクラウド関係の技術調査をやっています。   
+アジャイルに関する知識は多少ありますが、実践し始めるのが難しそうなので、まずはいろんな人の話を聞いてみたいと思ってます。  
+
+Twitter : [@nshibazaki](http://twitter.com/#!/nshibazaki)  
+Blog : [プログラマー探求日記](http://d.hatena.ne.jp/nshibazaki/)  
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
