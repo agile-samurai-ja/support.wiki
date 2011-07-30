@@ -1,5 +1,7 @@
 Here's the wiki dedicated to support "The Agile Samurai" Japanese Edition readers.
 
+* [[WhatReadersAreSayingAbout]] ... 読者の声
+
 * [[AgileSamuraiDojo]] ... 各地で開催される『アジャイルサムライ』読書会
 
 * [[Community]] ... アジャイルソフトウェア開発に関連する日本のソフトウェア開発者コミュニティ
