@@ -286,6 +286,14 @@ Javaによる企業向けのWebアプリケーション開発を10年近くや�
 Twitter : [@n3104](https://twitter.com/#!/n3104)  
 Blog : [n-3104の日記](http://d.hatena.ne.jp/n-3104/)  
 
+### 高江洲　睦 ([@takaesu0](http://twitter.com/takaesu0))
+![takaesu0](https://si0.twimg.com/profile_images/1338559964/03_reasonably_small.png)
+
+最近はC#ばかりですねー。<BR>
+Railsやりたいんですけどなかなか仕事に恵まれず。。。<BR>
+蒲田メタルの集いを主催してます。<BR>
+また、アジャイル界隈のイベントにはちょくちょく顔を出してます。
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
