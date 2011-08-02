@@ -14,7 +14,8 @@
 ----
 凡例： `ReadingAgileSamuraiInECNaviYYYYMMDD` のように開催ページを切る。
 
-* 第一回： ReadingAgileSamuraiInECNavi20110802
+* 第一回： [[ReadingAgileSamuraiInECNavi20110802]]
+* 第二回： [[ReadingAgileSamuraiInECNavi20110809]]
 
 FAQ
 ----
