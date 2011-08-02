@@ -35,3 +35,7 @@ A. @bash0C7 にご連絡ください
 Q. [BOAT](http://ecnaviventures.com/portfolio)に入居していますが、どうやって参加しますか？
 
 A. @bash0C7 にご連絡ください
+
+Q. 他流試合！他流試合！！
+
+A. @bash0C7 にご相談ください
