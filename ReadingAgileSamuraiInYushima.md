@@ -258,6 +258,19 @@ SIer でJava のミドルウェアの技術支援やクラウド関係の技術�
 Twitter : [@nshibazaki](http://twitter.com/#!/nshibazaki)  
 Blog : [プログラマー探求日記](http://d.hatena.ne.jp/nshibazaki/)  
 
+
+### krakeneye
+![krakeneye](https://si0.twimg.com/profile_images/1230826782/____.jpg) 
+
+SIer勤務のエンジニアです。
+メインでやっているのはERPパッケージのインプリで、どちらかというと業務寄りの日常を送っています。
+この業界に入ってからアサインされる案件が全てWF&デスマーチ気味だったので、
+体力勝負でどうにかすることに限界を感じてアジャイルの勉強を始めました。
+よろしくお願いします。
+
+Twitter : [@krakeneye](http://twitter.com/#!/krakeneye) 
+
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
