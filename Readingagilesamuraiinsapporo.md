@@ -1,2 +1,2 @@
 * 札幌道場での読書会予定地
- * エスプランニング開発室の会議室（Max9名）
+ * [[Readingagilesamuraiinsapporo20110802]]・・・第1回読書会
