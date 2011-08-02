@@ -349,8 +349,8 @@ C言語／java時代はSIer、LL始めてからはweb系の自社サービス開
 * [Hatena] (http://d.hatena.ne.jp/roadmanprog/)
 * [Facebook] (http://www.facebook.com/seiji.ochiai)
 
-### Takuya Wada ([@muni0924](http://twitter.com/#!/muni0924))
-![muni0924](http://a1.twimg.com/profile_images/1463565414/photo_bigger.jpg)
+### Takuya Wada ([@Muni0924](http://twitter.com/#!/Muni0924))
+![Muni0924](http://a1.twimg.com/profile_images/1463565414/photo_bigger.jpg)
 
 Javaエンジニアからクラウドエンジニアに転身しました。<br>
 メインはSalesforceです。<br>
