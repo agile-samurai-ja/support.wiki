@@ -10,7 +10,7 @@
 * [[ReadingAgileSamuraiInECNavi]] ... ECナビでの読書会
 * [[ReadingAgileSamuraiInDrecom]] ... ドリコムでの読書会
 
-### まとめて買うには
+### 書籍を購入するなら
 
 * リアル店舗なら[ジュンク堂書店池袋店](http://www.junkudo.co.jp/tenpo/shop-ikebukuro.html)でぜひ!!
 * [電子版（PDF）](http://estore.ohmsha.co.jp/titles/978427406856P)もオーム社eStore(β)で買えます
