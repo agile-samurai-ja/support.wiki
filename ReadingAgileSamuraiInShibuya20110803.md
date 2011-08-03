@@ -40,6 +40,7 @@ https://github.com/agile-samurai-ja/support
 ### フィーチャと効能はMicrosoftとApple（思い出したから書いただけ）
 * 携帯音楽ストレージをMicrosoftは「40GBともの大容量を実現」と表現する。
 * Appleは「3000曲も持ち歩ける大容量」と表現する。
+* この話聞いてて[もし日本のメーカーがiPhoneを作ったら](http://www.gizmodo.jp/2010/03/iphone_250.html)を思い出しました。
 
 ### [感想] kotonohana
  ここに記載されている内容は全く以って同意。単に開発だけでなく、商品企画にも応用できると思う。
