@@ -381,3 +381,13 @@ PMっぽいことやアーキテクトもどきなことをやっています。
 WFの沼にはまりっぱなしで命からがら道場の門にたどり着きました。<br>
 よろしくお願いします。<br>
 
+### Atsushi Ishiji @angler_ishikoro
+
+* [Twitter @angler_ishikoro](http://twitter.com/angler_ishikoro)
+* [FaceBook](http://www.facebook.com/angler.ishikoro)
+
+ITコンサル→現在、株式会社シーエー・モバイル勤務です。<br>
+現在は、エンジニア採用・育成を担当しています。<br>
+未熟者ですが、この機会にアジャイルの知識を深めていきたいと考えております。<br>
+よろしくお願いします。
+
