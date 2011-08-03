@@ -12,6 +12,12 @@
 
 ### まとめて買うには
 
+* リアル店舗なら[ジュンク堂書店池袋店](http://www.junkudo.co.jp/tenpo/shop-ikebukuro.html)でぜひ!!
+7	 	
+* [電子版（PDF）](http://estore.ohmsha.co.jp/titles/978427406856P)もオーム社eStore(β)で買えます
+8	 	
+* [Amazon](http://www.amazon.co.jp/dp/4274068560)でも買えますよ
+
 ### 読書会の記録に何を残すか
 
 * 書籍に書いてある話の流れを詳細に残すのではなく、読書会での議論の話の流れが残るといいよね
