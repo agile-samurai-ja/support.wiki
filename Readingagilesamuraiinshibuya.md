@@ -353,10 +353,12 @@ C言語／java時代はSIer、LL始めてからはweb系の自社サービス開
 ![Muni0924](http://a2.twimg.com/profile_images/1473899574/___new_bigger.jpg)
 
 Javaエンジニアからクラウドエンジニアに転身しました。<br>
-メインはSalesforceです。<br>
+現在のメインはSalesforceです。<br>
 アジャイル開発は4度ほどしか経験しておらず、まだまだ理想の形には遠いため<br>
 もっと知識を深め実践を繰り返したいと思っています。<br>
-宜しくお願いします。
+経歴は、Java10年ぐらい、Salesforce1年ぐらい、<br>
+PL、PM、アーキテクト、コンサルタント、など色々やってます。
+宜しくお願い致します。
 
 ### Yuichiro Suzuki  ([@u16suzu](http://twitter.com/#!/u16suzu))
 
