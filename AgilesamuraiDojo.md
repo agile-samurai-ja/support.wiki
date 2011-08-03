@@ -1,3 +1,5 @@
+[[Home]] も読んでね(本書にまつわる情報をまとめています)
+
 ## アジャイルサムライ道場
 
 * [[ReadingAgileSamuraiInShibuya]] ... 渋谷道場での読書会
