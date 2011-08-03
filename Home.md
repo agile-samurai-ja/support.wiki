@@ -10,7 +10,7 @@ Here's the wiki dedicated to support "The Agile Samurai" Japanese Edition reader
 
 ## リソース
 
-* 日本語版のインセプションデッキのテンプレートは、 https://github.com/agile-samurai-ja/support/tree/master/blank-inception-deck にあります
+* 日本語版のインセプションデッキのテンプレートは、 https://github.com/agile-samurai-ja/support/tree/master/blank-inception-deck にあります(翻訳チームによる公式日本語版です :))
 * 大きめの書影(583px x 827px)の画像は、https://github.com/agile-samurai-ja/support/tree/master/cover-image にあります
 * [[Community]] ... アジャイルソフトウェア開発に関連する日本のソフトウェア開発者コミュニティ
 
