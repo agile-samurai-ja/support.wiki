@@ -11,6 +11,8 @@
 (ここまで草稿。以下出版物で)
 * 第7回: [[ReadingAgileSamuraiInESM20110720]]
 * 第8回: [[ReadingAgileSamuraiinEsm20110727]]
+* 第9回: [[ReadingAgileSamuraiinEsm20110803]]
+
 
 
 ## FAQ
