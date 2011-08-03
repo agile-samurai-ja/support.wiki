@@ -393,8 +393,8 @@ ITコンサル→現在、株式会社シーエー・モバイル勤務です。
 未熟者ですが、この機会にアジャイルの知識を深めていきたいと考えております。<br>
 よろしくお願いします。
 
-### N_A/mori  ([@N_A](http://twitter.com/#!/N_A))
-* [Twitter @N_A](http://twitter.com/#!/N_A)
+### N_A/mori  ([@N_A](http://twitter.com/#!/_N_A_))
+* [Twitter @N_A](http://twitter.com/#!/_N_A_)
 * [FaceBook](http://www.facebook.com/wizards.na)
 
 ごりごりと会社にスクラムの導入をしています。<br>
