@@ -83,10 +83,9 @@ CEDEC 2011 で [アジャイル的な何か](http://cedec.cesa.or.jp/2011/progra
 * [Twitter: @todesking](http://twitter.com/todesking)
 * [todesking.com](http://www.todesking.com)
 
-[チームラボ株式会社](http://team-lab.com/)勤務。アジャイルな開発がしたい！！！とかつぶやきながらあまりアジャイルでない開発をしているのでどうにかしたいですね。
+[チームラボ株式会社](http://team-lab.com/)勤務。アジャイルな開発がしたい！！！とかつぶやきながらあまりアジャイルでない開発をしているのでどうにかしたいですね。カウボーイはもう嫌なんじゃよ〜〜
 JavaやRubyを使う。xUTP読書会/GOOS読書会/さくさくテキストマイニングあたりによくいます。
-
-
+Rubyでアジャイルなことをするみたいな仕事に興味があります!!Rubyじゃなくてもいいですが!!!
 
 ### 中村 慎吾 n416 @n416
 
