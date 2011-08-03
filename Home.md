@@ -1,12 +1,21 @@
 Here's the wiki dedicated to support "The Agile Samurai" Japanese Edition readers.
 
+* 誤字脱字などを発見したら、issues に報告いただけると助かります: https://github.com/agile-samurai-ja/support/issues
+* [[AgileSamuraiDojo]] ... 各地で開催される『アジャイルサムライ』読書会
 * [[WhatReadersAreSayingAbout]] ... 読者の声
 
-* [[AgileSamuraiDojo]] ... 各地で開催される『アジャイルサムライ』読書会
+## サポート情報
 
+* 日本語版のインセプションデッキのテンプレートは、 https://github.com/agile-samurai-ja/support/tree/master/blank-inception-deck にあります
+* 大きめの書影(583px x 827px)の画像は、https://github.com/agile-samurai-ja/support/tree/master/cover-image にあります
 * [[Community]] ... アジャイルソフトウェア開発に関連する日本のソフトウェア開発者コミュニティ
 
-TODOs
+## ソーシャルタグ
+
+* Twitterでのハッシュタグは [#agilesamurai](http://twitter.com/#!/search/%23agilesamurai) です。
+* ブックマークのタグは [agilesamurai](http://b.hatena.ne.jp/t/agilesamurai?sort=eid) です。
+
+## TODOs
 
 * ドラッカー風エクササイズの記事の訳出
 ** http://agilewarrior.wordpress.com/2009/11/27/the-drucker-exercise/
