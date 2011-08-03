@@ -6,6 +6,9 @@
 
 # 第4章 全体像を捉える
 
+インセプションデッキのテンプレート
+https://github.com/agile-samurai-ja/support
+
 ## 4.1 我々はなぜここにいるのか？
 
 ### [感想] jptomo
