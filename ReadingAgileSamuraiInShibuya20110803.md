@@ -214,6 +214,7 @@ p.122 「モレなくダブリなくストーリーを集められているだ�
 
 ## Problem
 ![アジャイルサムライ渋谷道場 第2回のKPT](http://farm7.static.flickr.com/6028/6007382590_280333d950_b.jpg)
+オリジナルサイズ(http://www.flickr.com/photos/65958508@N03/6007382590/sizes/l/in/photostream/)
 ## Try
 
 このくらいの数なら文字おこししようと思ったけど、文字が小さすぎて読めない。オリジナルのファイルないですか？ suginoy
