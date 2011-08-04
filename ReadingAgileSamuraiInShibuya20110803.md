@@ -219,3 +219,7 @@ p.122 「モレなくダブリなくストーリーを集められているだ�
 このくらいの数なら文字おこししようと思ったけど、文字が小さすぎて読めない。オリジナルのファイルないですか？ suginoy
 ⇒(remore)ありがとうございます。オリジナルのファイルうｐしました。 http://bit.ly/oN42J7 suginoyさん以外でも文字おこしできる方いらっしゃったらぜひ・・！
 ![アジャイルサムライ渋谷道場 第2回のKPT](http://farm7.static.flickr.com/6025/6006726469_7e8e9ef9cc_b.jpg)
+
+# 集合写真
+<a href="http://www.flickr.com/photos/toshi_k/6007532845/" title="アジャイルサムライ読書会渋谷道場 第二回 #1 by Toshi K, on Flickr"><img src="http://farm7.static.flickr.com/6006/6007532845_55ea53350b.jpg" width="500" height="333" alt="アジャイルサムライ読書会渋谷道場 第二回 #1"></a>
+<a href="http://www.flickr.com/photos/toshi_k/6008078618/" title="アジャイルサムライ読書会渋谷道場 第二回 #2 by Toshi K, on Flickr"><img src="http://farm7.static.flickr.com/6141/6008078618_3db5693853.jpg" width="500" height="333" alt="アジャイルサムライ読書会渋谷道場 第二回 #2"></a>
