@@ -223,3 +223,7 @@ p.122 「モレなくダブリなくストーリーを集められているだ�
 # 集合写真
 <a href="http://www.flickr.com/photos/toshi_k/6007532845/" title="アジャイルサムライ読書会渋谷道場 第二回 #1 by Toshi K, on Flickr"><img src="http://farm7.static.flickr.com/6006/6007532845_55ea53350b.jpg" width="500" height="333" alt="アジャイルサムライ読書会渋谷道場 第二回 #1"></a>
 <a href="http://www.flickr.com/photos/toshi_k/6008078618/" title="アジャイルサムライ読書会渋谷道場 第二回 #2 by Toshi K, on Flickr"><img src="http://farm7.static.flickr.com/6141/6008078618_3db5693853.jpg" width="500" height="333" alt="アジャイルサムライ読書会渋谷道場 第二回 #2"></a>
+
+###[報告]angler_ishikoro
+感想文的になってしまいましたが、社内へのFBも目的としてBlogを書きました。
+http://bit.ly/qlTkY4
