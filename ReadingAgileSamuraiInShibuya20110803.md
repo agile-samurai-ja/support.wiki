@@ -27,7 +27,7 @@ https://github.com/agile-samurai-ja/support
 
 この本で紹介されているエレベータピッチのテンプレートは「キャズム」に載ってるやりかた｡なぜこうするのかについて知ったほうがやりやすい｡
 <table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4798101524/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51XEHKQEVEL._BO2,204,203,200_PIsitb-sticker-arrow-click,TopRight,35,-76_AA300_SH20_SS160_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4798101524/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank">キャズム [単行本]</a></div><div>ジェフリー・ムーア￥ 2,100 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-4-5.gif"></div></td></tr></table>
-
+(ちなみにAmazonへのリンク作成には[AmaGrea](http://d.hatena.ne.jp/Koonies/20091107/AmaGrea)がおすすめ)
 
 ### [感想] norry_gogo
 「我々はなぜここにいるのか？」「エレベーターピッチを作る」「パッケージデザインを作る」は種類的に類似点があると感じますが、自分は「エレベーターピッチを作る」が折々で振り返って確認する際の素材にバランス良さそうと思いました
