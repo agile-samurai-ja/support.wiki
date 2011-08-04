@@ -197,6 +197,6 @@ https://github.com/agile-samurai-ja/support
 http://bit.ly/qlTkY4
 
 ###[報告]jptomo
-[ブログ書かせていただきました。](http://d.hatena.ne.jp/naka-06_18/20110804/1312469516)
+[ブログ書かせていただきました。](http://d.hatena.ne.jp/naka-06_18/20110804/1312469516)<br>
 [ブログとインセプションデッキを書いてみました。](http://d.hatena.ne.jp/u16s/20110805/1312496266)
 
