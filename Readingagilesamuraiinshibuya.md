@@ -16,11 +16,15 @@
     - [第1回まとめ（ReadingAgileSamuraiInShibuya20110727）](ReadingAgileSamuraiInShibuya20110727)   
       **感想・疑問・質問・提案を自由に記入してください＞参加者のみなさま**
 
-* 第2回 8月3日(水) 19:30〜21:15(19時開場) 「これからが本番だぞ！」 [参加受付中] (http://atnd.org/events/18399)  
+* 第2回 8月3日(水) 19:30〜21:15(19時開場) 「これからが本番だぞ！」 [終了] (http://atnd.org/events/18399)  
 
     - [第2回まとめ（ReadingAgileSamuraiInShibuya20110803）](ReadingAgileSamuraiInShibuya20110803)   
       **感想・疑問・質問・提案を自由に記入してください＞参加者のみなさま**
 
+* 第2回 8月10日(水) 19:30〜21:15(19時開場) 「これからが本番だぞ！」 [参加受付中] (http://atnd.org/events/18625)  
+
+    - [第3回まとめ（ReadingAgileSamuraiInShibuya20110810）](ReadingAgileSamuraiInShibuya20110810)   
+      **感想・疑問・質問・提案を自由に記入してください＞参加者のみなさま**
 
 
 
