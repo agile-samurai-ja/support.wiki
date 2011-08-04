@@ -1,3 +1,5 @@
+←[[Readingagilesamuraiinesm20110727]]
+
 ## 第9回: 『アジャイルサムライ』読書会
 
 ### remarkable チェックイン
