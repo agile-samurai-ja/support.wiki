@@ -416,7 +416,7 @@ ITセキュリティ関連の会社に勤務。<br>
 宜しくお願いいたします。<br>
 
 ### Yuichi Okada
-* [Twitter @okapon_pon](http://twitter.com/#!/okapon_pon)
+* [Twitter @okapon_pon](http://twitter.com/#!/okapon_pon)<br>
 現在はフリーなプログラマー。<br>
 前職ではjavaやphpでWEBの受託開発をしていました。<br>
 アジャイルでの開発経験は全くないのですが、非常に興味をもっています。<br>
