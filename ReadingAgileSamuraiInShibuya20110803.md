@@ -215,3 +215,4 @@ p.122 「モレなくダブリなくストーリーを集められているだ�
 ## Problem
 
 ## Try
+![アジャイルサムライ渋谷道場 第2回のKPT](http://farm7.static.flickr.com/6025/6006726469_7e8e9ef9cc_b.jpg)
