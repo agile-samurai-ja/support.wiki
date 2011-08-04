@@ -6,45 +6,54 @@
 ソフトウェア開発の難しさに真摯に向き合い、真の価値を創造し、一つでも多くの幸せを体験、共有するために、本書の読書会を通じてディスカッションをする場を設けたいと思います。  
 また、本書の読書会は各地で並行開催される予定で、各地（道場）同士の合同イベント「他流試合」が企画される予定です。  
 ぜひ、道場で研鑽し、他流試合を通じてより多くの知・技・心を得て、一緒に前進しましょう！  
-　  
-### 概要・進行
+  
+
+### 概要・進行  
+
 湯島道場では、全五回程度を目安に事前に読み進めた章についての座談会を中心に進める予定です。  
 想定している進行は以下の通りです。  
 ・アイスブレイク（10分）  
-・LT1本（15分）※当回のテーマとなった章について  
+・LT2本（各5～10分）※当回のテーマとなった章について  
 ・座談会（45～60分）  
 ・休憩  
 ・ダイアログ＆ふりかえり（30分）  
+  
 
 ### 開催予定
+
 各回は以下の日程を予定しております。募集はATNDにて実施予定です。  
 * 第一回 地の巻：2011/07/27(wed) 19:30～　[[ReadingAgileSamuraiInYushima20110727]]  
-* 第二回 水の巻：2011/08/03(wed) 19:30～　[募集開始しました！](http://atnd.org/events/18392)  
-* 第三回 火の巻：2011/08/10(wed) 19:30～予定  
+* 第二回 水の巻：2011/08/03(wed) 19:30～　[[ReadingAgileSamuraiInYushima20110803]]  
+* 第三回 火の巻：2011/08/10(wed) 19:30～　08/05募集開始予定
 * 第四回 風の巻：2011/08/24(wed) 19:30～予定  
 * 第五回 空の巻：2011/08/31(wed) 19:30～予定  
   
+
 ### 読書範囲  
+
 本書が付録を除くと5部構成なので、各回一部ずつ読み進めたいと思います。  
 第二部で白熱するようであれば、回数を増やすかもしれません。  
 　  
 第一回は第一部（一章～二章）を範囲と致します！初回にはちょうど良いかもしれません。  
 第二回は第二部（三章～五章）を範囲と致します！  
-　  
+第三回は第三部（六章～八章）を範囲と致します！  
+  
 
 ### 湯島道場に関するお問い合わせ
-@ShiroKappaまで
+[@ShiroKappa](http://twitter.com/#!/ShiroKappa)まで  
+  
 
 ***
 # 門人札  
-　  
+  
+
 ## 師範  
 （空籍）  
 
 ## 用心棒  
-### 吉羽　龍太郎　[@ryuzee](http://twitter.com/#!/ryuzee)
-### 和田　卓人　　[@t_wada](http://twitter.com/#!/t_wada)
-### 小泉　守義　　[@moriyoshi](http://twitter.com/#!/moriyoshi)
+### 吉羽　龍太郎　[@ryuzee](http://twitter.com/#!/ryuzee)  
+### 和田　卓人　　[@t_wada](http://twitter.com/#!/t_wada)  
+### 小泉　守義　　[@moriyoshi](http://twitter.com/#!/moriyoshi)  
 
 ## 伍段  
 （空籍）  
@@ -57,9 +66,6 @@
 （空籍）  
 
 ## 弐段  
-（空籍）  
-
-## 初段  
 
 ### 梶浦毅一
 ![ShiroKappa](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
@@ -69,7 +75,8 @@ SIとデータセンターやってる会社でPG兼社長をしています。
 Twitter : [@ShiroKappa](http://twitter.com/#!/ShiroKappa)  
 Blog : [ShiroKappa Blog](http://d.hatena.ne.jp/ShiroKappa+_tech/)  
 FaceBook , google+等は Kiichi Kajiuraで探してください！  
-　  
+  
+
 ### heroween(ひろうぃん)  
 某SIerで働くBarと勉強会巡りが趣味なエンジニアです。  
 これまで滝壺で4年、段瀑で4年と長い間WaterFall開発を経験してきました。  
@@ -77,6 +84,7 @@ FaceBook , google+等は Kiichi Kajiuraで探してください！
 人間望んで動けば自ずと環境も変わるものです。  
 Agile見習いですが参加者の皆さん、宜しくお願いします！  
 Twitter : [@heroween](http://twitter.com/#!/heroween)  
+  
 
 ### FJMX(ふーじー)
 WEBアプリケーション開発をメインに現在は某社長の元で働いています。  
@@ -85,17 +93,7 @@ WEBアプリケーション開発をメインに現在は某社長の元で働�
 やってみて分かった事、この先若干不安視している事等、皆さんと共有し合うと共に、新しい引き出しができればいいなと思っています。  
 よろしくお願いします。  
 Twitter : [@FJMX](http://twitter.com/#!/FJMX)  
-
-### 岡本　健  
-別業界からシステム屋に転職してきました。  
-5年間くらいはCOBOLでレガシーコード書いたり、突発的にテスターやったりしてました。  
-ここ数年は.NETでの業務アプリケーション開発がメインです。  
-典型的なWFしか経験がありません。  
-参加プロジェクトが毎回のようにデスマーチ化するので、  
-自分のためにも、仲間のためにも改善が必要と思い、  
-今さらですがOO、TDD、Agileなどの勉強を始めました。  
-まだまだ知識が浅く狭いですが、よろしくお願いします！  
-Twitter : [@kokmt](http://twitter.com/#!/kokmt)  
+  
 
 ### 伊藤　邦彦
 ![kunitoo](http://a2.twimg.com/profile_images/1196291151/image_bigger.jpg)  
@@ -105,15 +103,7 @@ Twitter : [@kokmt](http://twitter.com/#!/kokmt)
 会社での読書会も参加できるときはしていますが、見聞を広めるためこちらにも参加させていただきます。  
 Twitter : [@kunitoo](http://twitter.com/#!/kunitoo)  
 Blog : [kunitooの日記](http://d.hatena.ne.jp/kunitoo/)  
-
-### 山崎　尚子  
-![ywindish](https://si0.twimg.com/profile_images/1295831410/44609677_bigger.jpg)  
-SIな会社ではたらくゲームと猫と珈琲が大好きなエンジニアです。  
-最近のお仕事はどんどん短納期になってきており、アジャイル開発は時代の必然だと思っています。  
-思っているだけで実践できていないので、積極的に学んでいこうとしています。  
-よろしくお願いいたします。  
-Twitter : [@ywindish](http://twitter.com/#!/ywindish)  
-Blog : [いつでも発展途上な windish 日記](http://d.hatena.ne.jp/windish/)  
+  
 
 ### 山口　泰宏  
 独立系ソフトウェア開発会社に勤務しています。  
@@ -123,7 +113,8 @@ Blog : [いつでも発展途上な windish 日記](http://d.hatena.ne.jp/windis
 最近の自分自身のテーマになっています。  
 アジャイル開発にヒントがあると信じて取り組んでみます。よろしくお願いします。  
 Twitter : [@yyasuhiro](http://twitter.com/#!/yyasuhiro)  
-Blog : [yyasuhiroの日記](http://d.hatena.ne.jp/yyasuhiro/)
+Blog : [yyasuhiroの日記](http://d.hatena.ne.jp/yyasuhiro/)  
+  
 
 ### 納富　隆裕  
 ![nohdomi](http://a1.twimg.com/profile_images/1198410791/showernavi_washupicon_4.gif)  
@@ -133,6 +124,7 @@ Blog : [yyasuhiroの日記](http://d.hatena.ne.jp/yyasuhiro/)
 顧客のビジネス価値を高めるためにも、
 継続的にアジャイルに触れていきたいと考えています。  
 Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)  
+  
 
 ### 中　大和  
 ![amameci](http://a3.twimg.com/profile_images/1452163595/amameci3.jpg)  
@@ -141,7 +133,8 @@ Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)
 やっぱり方法論ではないんですよ。だから問いかけ続けようと思います。  
 なので参加します。  
 Twitter : [@amameci](http://twitter.com/#!/amameci)  
-Blog : [すずめの観測日誌](http://amame.blog.shinobi.jp/)
+Blog : [すずめの観測日誌](http://amame.blog.shinobi.jp/)  
+  
 
 ### shinyaa31(しんや)
 ![shinyaa31](http://cdn-ak.f.st-hatena.com/images/fotolife/a/absj31/20110725/20110725074704.jpg)  
@@ -163,7 +156,8 @@ Blog : [すずめの観測日誌](http://amame.blog.shinobi.jp/)
 よろしくお願いします。
 
 Twitter : [@shinyaa31](http://twitter.com/#!/shinyaa31)  
-Blog : [Shinya’s Dairy Report](http://d.hatena.ne.jp/absj31/)
+Blog : [Shinya’s Dairy Report](http://d.hatena.ne.jp/absj31/)  
+  
 
 ### kiraku
 今年度はアジャイル（特にスクラム）を勉強しようと思い、
@@ -171,7 +165,8 @@ Blog : [Shinya’s Dairy Report](http://d.hatena.ne.jp/absj31/)
 実業務では開発から離れていますが、部署内でアジャイルプロセスの検討を始めたので、
 しっかり学びたいと思います。
 まだ基礎力もない初心者未満ですが、これから徐々に学んでいきますので、
-参加者の皆さま、どうぞよろしくお願いいたします。
+参加者の皆さま、どうぞよろしくお願いいたします。  
+  
 
 ### norihei_siba
 ![norihei_siba](http://a2.twimg.com/profile_images/1247170771/090905_164101_normal.jpg) 
@@ -184,6 +179,7 @@ Blog : [Shinya’s Dairy Report](http://d.hatena.ne.jp/absj31/)
 アジャイル開発を導入すべく、顧客、上司、チームメンバに働きかける日々です。
 
 Twitter : [@norihei_siba](http://twitter.com/#!/norihei_siba)  
+  
 
 ### nouzui2007  
 ![アイコン](https://si0.twimg.com/profile_images/1326096721/1303811725_cheshire_cat_normal.png)  
@@ -196,6 +192,7 @@ Twitter : [@norihei_siba](http://twitter.com/#!/norihei_siba)
  
 Twitter : [@nouzui2007](http://twitter.com/#!/nouzui2007)  
 Blog : [ぽつりぽつり](http://nouzui2007.blogspot.com/)  
+  
 
 ### 甲木洋介(かつきようすけ)
 ![アイコン](http://a1.twimg.com/profile_images/84403290/3icho_reasonably_small.jpg)  
@@ -212,7 +209,7 @@ Blog : [ぽつりぽつり](http://nouzui2007.blogspot.com/)
 Twitter : [@yokatsuki](http://twitter.com/#!/yokatsuki)  
 Blog : [伝説の教室](http://d.hatena.ne.jp/yokatsuki/)   
   
-  
+
 ### papanaa/よしもとてっぺい
 ![papanaa](http://a2.twimg.com/profile_images/1430392728/image_reasonably_small.jpg)  
 今は金融系Pjに協力会社として入り込み日々奮闘しています。
@@ -224,17 +221,30 @@ Blog : [伝説の教室](http://d.hatena.ne.jp/yokatsuki/)
 
 Twitter : [@papanaa](http://twitter.com/#!/papanaa)  
   
+
+## 初段
+
+### 岡本　健  
+別業界からシステム屋に転職してきました。  
+5年間くらいはCOBOLでレガシーコード書いたり、突発的にテスターやったりしてました。  
+ここ数年は.NETでの業務アプリケーション開発がメインです。  
+典型的なWFしか経験がありません。  
+参加プロジェクトが毎回のようにデスマーチ化するので、  
+自分のためにも、仲間のためにも改善が必要と思い、  
+今さらですがOO、TDD、Agileなどの勉強を始めました。  
+まだまだ知識が浅く狭いですが、よろしくお願いします！  
+Twitter : [@kokmt](http://twitter.com/#!/kokmt)  
   
-## 訓練生
 
-### おかざわ_ゆうじ  
-![yujiorama](http://a3.twimg.com/profile_images/1458036620/DSC_0007_normal.png)  
-一人でコードを書き始めて、一人だけがプログラムを書く仕事について、今は複数人でシステムの受託開発をする仕事をしてます。  
-参加の動機は、[gothedistance](http://twitter.com/#!/gothedistance)さんの「自重はダークサイド」の意味が今さら分かってきた気がするからです。  
-じたばたしてますが、よろしくおねがいします。  
-Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
-Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
-
+### 山崎　尚子  
+![ywindish](https://si0.twimg.com/profile_images/1295831410/44609677_bigger.jpg)  
+SIな会社ではたらくゲームと猫と珈琲が大好きなエンジニアです。  
+最近のお仕事はどんどん短納期になってきており、アジャイル開発は時代の必然だと思っています。  
+思っているだけで実践できていないので、積極的に学んでいこうとしています。  
+よろしくお願いいたします。  
+Twitter : [@ywindish](http://twitter.com/#!/ywindish)  
+Blog : [いつでも発展途上な windish 日記](http://d.hatena.ne.jp/windish/)  
+  
 
 ### 相澤　真大
 ![maaizawa](http://a3.twimg.com/profile_images/1069685318/01300f1f-b2f6-47dc-a095-5fba9193baba.png)  
@@ -247,7 +257,7 @@ Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)
 よろしくお願いします。
 
 Twitter : [@maaizawa](http://twitter.com/#!/maaizawa)  
-
+  
 
 ### nshibazaki
 (すみません。補欠なので書くべきか悩んだんですが、とりあえず書いておきます。)   
@@ -257,7 +267,7 @@ SIer でJava のミドルウェアの技術支援やクラウド関係の技術�
 
 Twitter : [@nshibazaki](http://twitter.com/#!/nshibazaki)  
 Blog : [プログラマー探求日記](http://d.hatena.ne.jp/nshibazaki/)  
-
+  
 
 ### krakeneye
 
@@ -269,6 +279,7 @@ SIer勤務のエンジニアです。メインでやっているのはERPパッ�
 よろしくお願いします。  
 
 Twitter : [@krakeneye](http://twitter.com/#!/krakeneye) 
+  
 
 ### 能登 諭（全力補欠ですが、念のため書かせた頂きました）  
 ![アイコン](https://si0.twimg.com/profile_images/485717446/_____bigger.JPG)  
@@ -285,29 +296,37 @@ Javaによる企業向けのWebアプリケーション開発を10年近くや�
 
 Twitter : [@n3104](https://twitter.com/#!/n3104)  
 Blog : [n-3104の日記](http://d.hatena.ne.jp/n-3104/)  
+  
 
-### 高江洲　睦 ([@takaesu0](http://twitter.com/takaesu0))
-![takaesu0](https://si0.twimg.com/profile_images/1338559964/03_reasonably_small.png)
+### 高江洲　睦 ([@takaesu0](http://twitter.com/takaesu0))  
+![takaesu0](https://si0.twimg.com/profile_images/1338559964/03_reasonably_small.png)  
 
-最近はC#ばかりですねー。<BR>
-Railsやりたいんですけどなかなか仕事に恵まれず。。。<BR>
-蒲田メタルの集いを主催してます。<BR>
-また、アジャイル界隈のイベントにはちょくちょく顔を出してます。
+最近はC#ばかりですねー。 
+Railsやりたいんですけどなかなか仕事に恵まれず。。。  
+蒲田メタルの集いを主催してます。  
+また、アジャイル界隈のイベントにはちょくちょく顔を出してます。  
+  
 
 ### imaimag(今泉)  
-![imaimag](https://si0.twimg.com/profile_images/1477582276/big26_reasonably_small.jpg)
-
+![imaimag](https://si0.twimg.com/profile_images/1477582276/big26_reasonably_small.jpg)  
 　研究開発・商品開発・ＳＥ全て経験したレアな存在です。
-
 ウォーターフォールモデルと、なんちゃってスパイラルばかり
-
 会社とともに実践してきたので、そろそろ他の開発手法も取り入れたいな、
-
 ということで参加させていただきます。
-
 　第2回はこういう回初めてだったので結構緊張してました。
+Twitter : [@imaimag](http://twitter.com/#!/imaimag)  
+  
 
-Twitter : [@imaimag](http://twitter.com/#!/imaimag)
+## 訓練生
+
+### おかざわ_ゆうじ  
+![yujiorama](http://a3.twimg.com/profile_images/1458036620/DSC_0007_normal.png)  
+一人でコードを書き始めて、一人だけがプログラムを書く仕事について、今は複数人でシステムの受託開発をする仕事をしてます。  
+参加の動機は、[gothedistance](http://twitter.com/#!/gothedistance)さんの「自重はダークサイド」の意味が今さら分かってきた気がするからです。  
+じたばたしてますが、よろしくおねがいします。  
+Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
+Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
+  
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
@@ -315,4 +334,3 @@ Twitter : [@imaimag](http://twitter.com/#!/imaimag)
 Twitter : [@ShiroKappa](http://twitter.com/#!/ShiroKappa)  
 Blog : [ShiroKappa Blog](http://d.hatena.ne.jp/ShiroKappa+_tech/)  
 次の方のためにこのブロックは残してあげてください！  
-
