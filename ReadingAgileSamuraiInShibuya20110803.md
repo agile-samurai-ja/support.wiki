@@ -176,6 +176,7 @@ https://github.com/agile-samurai-ja/support
 #### 出た意見
 
 * 自分で作れば見られるので作れ
+* ギークハウス武蔵小杉（この読書会に参加している）で見れるらしい[アジャイル開発！（インセプションデッキ編） - u16suzuの日記](http://d.hatena.ne.jp/u16s/20110805/1312496266)
 
 # KPT
 ## Keep
