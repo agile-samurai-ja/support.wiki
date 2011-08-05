@@ -81,7 +81,7 @@ p280 この図は大事な手順が足りない。1の最新のコードを取�
 
 * 代表的なビルドエージェントは [Jenkins](http://jenkins-ci.org/) 大抵の環境、大抵の言語、大抵のことはできる
 * リポジトリ(git,svn)を監視して変更があればビルドして、メール、IRC、Skype、Growlで通知
-* デプロイの自動化は [Home - GitHub](https://github.com/capistrano/capistrano/wiki) が王道 大抵の環境に適応できる
+* デプロイの自動化は [capistrano](https://github.com/capistrano/capistrano/wiki) が王道 大抵の環境に適応できる
 * push → ビルド（テスト）→ オールグリーン → Capistranoでステージングへデプロイ を自動化すれば非エンジニアがいつでも確認できてフィードバックしてもらえる
 
 p285 これらの4つ(ユニットテスト、リファクタリング、テスト駆動開発、継続的インテグレーション)を実践することなしにアジャイル開発を成功させることはかなり難しい。本当に難しい。難しい。難しい。 -- @HIROCAST
