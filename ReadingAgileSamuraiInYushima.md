@@ -281,7 +281,7 @@ SIer勤務のエンジニアです。メインでやっているのはERPパッ�
 Twitter : [@krakeneye](http://twitter.com/#!/krakeneye) 
   
 
-### 能登 諭（全力補欠ですが、念のため書かせた頂きました）  
+### 能登 諭  
 ![アイコン](https://si0.twimg.com/profile_images/485717446/_____bigger.JPG)  
 Javaによる企業向けのWebアプリケーション開発を10年近くやっています。  
 途中、1年ほどJavaとLinuxの講師をやってました。  
