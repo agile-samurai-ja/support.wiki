@@ -118,3 +118,5 @@
 ![4](http://cdn-ak.f.st-hatena.com/images/fotolife/S/ShiroKappa/20110728/20110728085907.jpg?1311869580)  
 [⇒拡大図](http://cdn-ak.f.st-hatena.com/images/fotolife/S/ShiroKappa/20110728/20110728085907_original.jpg?1311869580)  
   
+
+[湯島道場](ReadingAgileSamuraiInYushima)
