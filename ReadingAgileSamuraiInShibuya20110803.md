@@ -197,4 +197,4 @@ https://github.com/agile-samurai-ja/support
 * [感想文的になってしまいましたが、社内へのFBも目的としてBlogを書きました。 by angler_ishikoro](http://bit.ly/qlTkY4)
 * [ブログ書かせていただきました。by jptomo](http://d.hatena.ne.jp/naka-06_18/20110804/1312469516)
 * [ブログとインセプションデッキを書いてみました。](http://d.hatena.ne.jp/u16s/20110805/1312496266)
-
+* [ブログ書きました norry_gogo](http://d.hatena.ne.jp/norry_gogo/20110805/1312559537)
