@@ -193,11 +193,8 @@ https://github.com/agile-samurai-ja/support
 <a href="http://www.flickr.com/photos/toshi_k/6007532845/" title="アジャイルサムライ読書会渋谷道場 第二回 #1 by Toshi K, on Flickr"><img src="http://farm7.static.flickr.com/6006/6007532845_55ea53350b.jpg" width="500" height="333" alt="アジャイルサムライ読書会渋谷道場 第二回 #1"></a>
 <a href="http://www.flickr.com/photos/toshi_k/6008078618/" title="アジャイルサムライ読書会渋谷道場 第二回 #2 by Toshi K, on Flickr"><img src="http://farm7.static.flickr.com/6141/6008078618_3db5693853.jpg" width="500" height="333" alt="アジャイルサムライ読書会渋谷道場 第二回 #2"></a>
 
-###[報告]angler_ishikoro
-感想文的になってしまいましたが、社内へのFBも目的としてBlogを書きました。
-http://bit.ly/qlTkY4
-
-###[報告]jptomo
-[ブログ書かせていただきました。](http://d.hatena.ne.jp/naka-06_18/20110804/1312469516)<br>
-[ブログとインセプションデッキを書いてみました。](http://d.hatena.ne.jp/u16s/20110805/1312496266)
+# 参加者レポート
+* [感想文的になってしまいましたが、社内へのFBも目的としてBlogを書きました。 by angler_ishikoro](http://bit.ly/qlTkY4)
+* [ブログ書かせていただきました。by jptomo](http://d.hatena.ne.jp/naka-06_18/20110804/1312469516)
+* [ブログとインセプションデッキを書いてみました。](http://d.hatena.ne.jp/u16s/20110805/1312496266)
 
