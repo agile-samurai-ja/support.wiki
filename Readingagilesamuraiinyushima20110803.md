@@ -34,3 +34,8 @@
 ![4](http://cdn-ak.f.st-hatena.com/images/fotolife/S/ShiroKappa/20110804/20110804093550.jpg?1312505555)  
 [⇒拡大図](http://cdn-ak.f.st-hatena.com/images/fotolife/S/ShiroKappa/20110804/20110804093550_original.jpg?1312505555)  
   
+
+***
+
+[湯島道場](ReadingAgileSamuraiInYushima)  
+[第一回読書会](ReadingAgileSamuraiInYushima20110727)  
