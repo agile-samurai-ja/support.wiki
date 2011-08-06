@@ -185,8 +185,32 @@ https://github.com/agile-samurai-ja/support
 ![アジャイルサムライ渋谷道場 第2回のKPT](http://farm7.static.flickr.com/6028/6007382590_280333d950_b.jpg)
 ## Try
 
-このくらいの数なら文字おこししようと思ったけど、文字が小さすぎて読めない。オリジナルのファイルないですか？ suginoy
-⇒(remore)ありがとうございます。オリジナルのファイルうｐしました。 http://bit.ly/oN42J7 suginoyさん以外でも文字おこしできる方いらっしゃったらぜひ・・！
+### 運営や進め方に関するTry
+* やらない章（ページ）を決める
+* フリープログラマなので時間は無問題（延長OK？）
+* 席の配置を変える（中心を向くように）/机の形（Life hacks PRESSの@kakutani執筆「勉強会のススメ」の馬蹄形の座席配置）
+* 自己紹介がほしい
+* スイーツタイム
+* タイムテーブルを決めて話し合いに取り組む
+* ワークショップで体験してみたい/ワークショップ（5分くらいでいいので）
+
+<table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4774127280/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank"><img src="http://ec5.images-amazon.com/images/I/51ZAZJT1WDL._BO2,204,203,200_PIsitb-sticker-arrow-click,TopRight,35,-76_AA300_SH20_OU09_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4774127280/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank">Life Hacks PRESS ~デジタル世代の「カイゼン」術~ [大型本]</a></div><div>田口 元 (著), 安藤 幸央 (著), 平林 純 (著), 角 征典 (著), 和田 卓人 (著), 金子 順 (著), 角谷 信太郎 (著)<img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-4-5.gif"></div></td></tr></table>
+
+### 個人的なTry
+* 遅刻しない
+* もっとしゃべろう/声を出す/発言は大きな声で
+* 前に座る
+* 飲み会参加者UP
+* Wikiを事前に書く/Wikiに感想をあらかじめ書く/* Wiki書いてくる
+* Wikiにノートをアップする
+* Wikiに質問への答えを積極的に書いてみる
+
+### 各自の現場でやるTry
+* Wikiに何でも共有する（細かいことでもチームで共有できるように）
+* 社内でフィードバックします（イイネ！）
+* インセプションデッキ（を作る）
+* 顧客をもっと巻き込む
+
 ![アジャイルサムライ渋谷道場 第2回のKPT](http://farm7.static.flickr.com/6025/6006726469_7e8e9ef9cc_b.jpg)
 
 # 集合写真
