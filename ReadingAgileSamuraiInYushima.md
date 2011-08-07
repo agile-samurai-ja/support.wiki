@@ -38,6 +38,9 @@
 第二回は第二部（三章～五章）を範囲と致します！  
 第三回は第三部（六章～八章）を範囲と致します！  
   
+### Q&A
+湯島道場内・外ででたQ&Aを集めたページです。  
+[[ReadingAgileSamuraiInYushimaQA]]
 
 ### 湯島道場に関するお問い合わせ
 [@ShiroKappa](http://twitter.com/#!/ShiroKappa)まで  
