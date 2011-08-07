@@ -315,7 +315,18 @@ Railsやりたいんですけどなかなか仕事に恵まれず。。。
 ということで参加させていただきます。
 　第2回はこういう回初めてだったので結構緊張してました。
 Twitter : [@imaimag](http://twitter.com/#!/imaimag)  
-  
+
+### suzuki_mar (鈴木 将之)
+![suzuki_mar](https://si0.twimg.com/profile_images/253558323/lobo2_reasonably_small.gif)
+
+ アジャイル開発には興味があったのですが、仕事ではアジャイル開発をしたことがありませんので、
+アジャイル開発されている方や導入しようとしている方の、話を聞きたくて参加しています。
+
+あと、SetucoCMSというオープンソースのCMSを開発するプロジェクトのコアメンバーです。
+
+ Twitter : [@suzuki_mar](https://twitter.com/#!/suzuki_mar/) 
+
+ SetucoCMS : [SetucoCMS](http://sourceforge.jp/projects/setucocms/)
 
 ## 訓練生
 
