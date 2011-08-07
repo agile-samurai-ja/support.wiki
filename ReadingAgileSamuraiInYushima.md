@@ -324,9 +324,8 @@ Twitter : [@imaimag](http://twitter.com/#!/imaimag)
 
 あと、SetucoCMSというオープンソースのCMSを開発するプロジェクトのコアメンバーです。
 
- Twitter : [@suzuki_mar](https://twitter.com/#!/suzuki_mar/) 
-
- SetucoCMS : [SetucoCMS](http://sourceforge.jp/projects/setucocms/)
+Twitter : [@suzuki_mar](https://twitter.com/#!/suzuki_mar/)　
+SetucoCMS : [SetucoCMS](http://sourceforge.jp/projects/setucocms/)　
 
 ## 訓練生
 
