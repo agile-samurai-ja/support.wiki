@@ -62,6 +62,9 @@ p.122 「モレなくダブリなくストーリーを集められているだ�
 ### [疑問] shsihi
 どれも動かせないプロジェクトで変化に対応しようとする場合、不要となったストーリーを発見して捨てる、というのは言われてみれば当たり前だけど、得心しました。しかし、P.173 シナリオ 2 のように、進みが予想より遅かった場合で、プロジェクトに変更がなく捨てられるユーザーストーリーが発見できないという場合は炎上するほかないのでしょうか。
 
+* ７章８章をもっと詳しく知りたい場合は、本書の角谷氏が監訳をつとめた下記の書籍がとても参考になる。
+<table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51A8BTrHYxL._SL500_SS120_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank">アジャイルな見積りと計画づくり ~価値あるソフトウェアを育てる概念と技法~ [単行本（ソフトカバー）]</a></div><div>Mike Cohn￥ 3,360 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-5-0.gif"></div></td></tr></table>
+
 
 # KPT
 
