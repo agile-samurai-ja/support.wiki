@@ -9,6 +9,7 @@
 * [[ReadingAgileSamuraiInDwango]] ... ドワンゴでの読書会
 * [[ReadingAgileSamuraiInECNavi]] ... ECナビでの読書会
 * [[ReadingAgileSamuraiInDrecom]] ... ドリコムでの読書会
+* [[ReadingAgileSamuraiInAkita]] ... 秋田での読書会
 
 ### 書籍を購入するなら
 
