@@ -421,3 +421,15 @@ ITセキュリティ関連の会社に勤務。<br>
 少しでもアジャイル開発の知識ノウハウを吸収できたらなと思います。<br>
 よろしくお願いします。
 
+### mike_neck
+![mike_neck](https://si0.twimg.com/profile_images/1377058283/mike_groovy_normal.png)
+
+* [Blog - mike、mikeなるままに](http://mikeneck.blogspot.com/)
+* [Twitter - @mike_neck](https://twitter.com/#!/mike_neck)
+
+Java / Groovy / Javascript Programmer.<br/>
+I'm interested in Google App Engine, Android platforms and Jenkins-CI, Gradle a new building tool.<br/>
+I love IntelliJ IDEA.<br/>
+I have no experience in agile processing, so I'd like to have some hints through this dojo.<br/>
+I'm an owner [[ReadingAgileSamuraiInAkita]].
+
