@@ -340,6 +340,15 @@ SetucoCMS : [SetucoCMS](http://sourceforge.jp/projects/setucocms/)　
 Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
 Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
   
+### あきぴー  
+@heroweenさんのご好意で参加させて頂くことになりました。
+普通のSIで業務系Webシステムの開発をやっています。
+Redmineによるチケット駆動開発を過去4年実践してきて、Agile開発の手応えを感じてきていますが、まだまだ分からない事が多いです。
+チケット駆動開発の観点から、アジャイルサムライを理解したいと思っています。
+よろしくお願いします。
+
+Twitter : [@akipii](http://twitter.com/#!/akipii)  
+Blog : [プログラマの思索](http://forza.cocolog-nifty.com/blog//)  
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
