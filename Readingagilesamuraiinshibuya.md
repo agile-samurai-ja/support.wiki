@@ -433,3 +433,10 @@ I love IntelliJ IDEA.<br/>
 I have no experience in agile processing, so I'd like to have some hints through this dojo.<br/>
 I'm an owner [[ReadingAgileSamuraiInAkita]].
 
+### Imae  ([@modal_soul](http://twitter.com/#!/modal_soul))
+![modal_soul](http://a0.twimg.com/profile_images/1460927426/profile.png)
+
+今スクラムで開発しています。<br>
+まだまだアジャイルの知識も経験も浅いですが、楽しいですよねホント<br>
+より良くより楽しく開発できるよう、学ばせていただきます。
+よろしくお願いします。<br>
