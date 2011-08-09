@@ -10,7 +10,7 @@
 * [[ReadingAgileSamuraiInECNavi]] ... ECナビでの読書会
 * [[ReadingAgileSamuraiInDrecom]] ... ドリコムでの読書会
 * [[ReadingAgileSamuraiInAkita]] ... 秋田での読書会
-* [[ReadingAgileSamuraiInDevLOVE]] ... DevLOVE道場での読書会＆ワークショップ
+* [[ReadingAgileSamuraiInDevLOVE]] ... DevLOVEでの読書会＆ワークショップ
 
 ### 書籍を購入するなら
 
