@@ -106,3 +106,8 @@ https://github.com/agile-samurai-ja/support/wiki/Agilesamuraifaq
 * たとえば怖い人とかえらい人がいたとしても、真剣に、十分にアプローチすれば、認めてくれて伝わるもんなのではないかな
  * そこのレベルに立つまでの習熟？が大変ではあるだろうな
 
+***
+
+[次回](Readingagilesamuraiindwango20110817)は「第５章 具現化させる」からやります。
+
+[ドワンゴ道場トップ](Readingagilesamuraiindwango)
