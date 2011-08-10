@@ -75,6 +75,11 @@ p.122 「モレなくダブリなくストーリーを集められているだ�
 ### [感想] norry_gogo
 p148の挿絵で少し迷ったのですが、アジャイルな計画づくりでは「放たれた後も軌道を調整できる矢」という意味合いなのですね
 
+* 「構え-撃て-狙え」の元ネタは確か「達人プログラマー」だったと思います。あそこで出ていたのは機関銃で使う「[曳光弾](http://ja.wikipedia.org/wiki/%E6%9B%B3%E5%85%89%E5%BC%BE)」を例えに、撃ち始めてから狙いを修正する、というお話だったかな。
+
+<table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4894712741/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/41HTQ8ZP3AL._BO2,204,203,200_PIsitb-sticker-arrow-click,TopRight,35,-76_AA300_SH20_SS160_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4894712741/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank">達人プログラマー―システム開発の職人から名匠への道 [単行本]</a></div><div>アンドリュー ハント￥ 3,990 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-4-0.gif"></div></td></tr></table>
+
+
 ## 8.2 アジャイルな計画づくり
 ### [感想] norry_gogo
 最初の計画を厳格なコミットメントとして扱うと、プロジェクトは始まる前から死んだも同然だ。の所では、アジャイルの良さ(変化に柔軟に対応していく姿勢)が活きてこないとういう意味合いと解釈しました
