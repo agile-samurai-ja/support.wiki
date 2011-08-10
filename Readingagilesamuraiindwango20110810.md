@@ -1,6 +1,6 @@
 # 2011年8月10日：アジャイルサムライ@ドワンゴ道場
 
-参加者：？？？　@haco @kusigahama @akitsukada @lchin @meso
+参加者：@kusigahama @akitsukada @lchin @meso @tlync @erukiti @tdaiki + ニコモバ、ニコ生の中の人
 
 ※前回のフォロー
 「プログラマはキーボードを持った顧客」とは？
