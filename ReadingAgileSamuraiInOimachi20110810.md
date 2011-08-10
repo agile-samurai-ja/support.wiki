@@ -1,4 +1,4 @@
-[[ReadingAgileSamuraiInOimachi]]
+[[Home]] / [[AgilesamuraiDojo]] / [[ReadingAgileSamuraiInOimachi]]
 
 ## 第1回
 
