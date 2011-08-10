@@ -350,6 +350,15 @@ Redmineによるチケット駆動開発を過去4年実践してきて、Agile�
 Twitter : [@akipii](http://twitter.com/#!/akipii)  
 Blog : [プログラマの思索](http://forza.cocolog-nifty.com/blog//)  
 
+### ser1zw（せりざわ）
+SIerでグループウェアの開発をしています。
+仕事ではJavaとSQLばかりですが、Rubyが一番好きだったりします。
+技術系のイベント等がきっかけで、アジャイル開発に興味を持つようになりました。
+業務経験自体が少ないため、実際に今までウォーターフォールで開発をしてきた方たちから見てアジャイル開発はどうなのか、といったことにも興味があります。
+よろしくお願いいたします。
+
+Twitter : [@ser1zw](http://twitter.com/#!/ser1zw)
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
