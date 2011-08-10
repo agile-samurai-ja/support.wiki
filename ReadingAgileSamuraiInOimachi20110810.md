@@ -1,3 +1,5 @@
+[[ReadingAgileSamuraiInOimachi]]
+
 ## 第1回
 
 2011年08月10日(水)に開催しました。
