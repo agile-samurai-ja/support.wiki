@@ -161,7 +161,9 @@ p148の挿絵で少し迷ったのですが、アジャイルな計画づくり�
 # KPT
 
 ## Keep
-![Keep](http://yfrog.com/kilnkrqj)
+![Keep](http://desmond.yfrog.com/Himg738/scaled.php?tn=0&server=738&filename=lnkrq.jpg&xsize=640&ysize=640)
+
+拡大画像：http://a.yfrog.com/img738/2559/lnkrq.jpg
 
 ## Problem
 
