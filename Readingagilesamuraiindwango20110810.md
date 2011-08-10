@@ -1,21 +1,15 @@
 # 2011年8月10日：アジャイルサムライ@ドワンゴ道場
 
+参加者：
 
----
 
-「第II部：アジャイルな方向づけ」/ "Agile Project Inception"
+
+#「第II部：アジャイルな方向づけ」/ "Agile Project Inception"
 
 ## 第3章 みんなをバスに乗せる
 原文タイトル：How to Get Everyone on the Bus
 
-### 3.1 プロジェクトがだめになるのはなぜか
-原文タイトル：What Kills Most Projects
-
-### 3.2 手強い質問をする
-原文タイトル：Ask the Tough Questions
-
-### 3.3 インセプションデッキのご紹介
-原文タイトル：Enter the Inception Deck
+[前回](ReadingAgileSamuraiInDwango20110803)からのつづき。
 
 ### 3.4 インセプションデッキの仕組み
 原文タイトル：How it Works
