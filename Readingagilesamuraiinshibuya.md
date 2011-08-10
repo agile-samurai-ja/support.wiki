@@ -301,9 +301,8 @@ PHPでSNSの開発をしています。<br>
 * [FaceBook](http://www.facebook.com/suginoy)
 * [Hatena id:suginoy](http://d.hatena.ne.jp/suginoy/)
 
-独立系SIer->ITコンサル（という名のソルジャー）->無職を謳歌中<br>
+独立系SIer->ITコンサル（という名のソルジャー）->無職を謳歌中（そろそろ本気出す）<br>
 最近はRailsで夏休みの自由研究をしています。<br>
-アジャイル童貞をこじらせ数年が経ちました。<br>
 よろしくお願いします。
 
 
