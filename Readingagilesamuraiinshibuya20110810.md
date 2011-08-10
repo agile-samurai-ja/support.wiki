@@ -93,7 +93,7 @@ p148の挿絵で少し迷ったのですが、アジャイルな計画づくり�
 ### [疑問] hirowatari
 なぜ個人の生産性を計測しようとすると、バグと手戻りが増えるのか？自分を良く見せようとしたくなるから？(P.161)
 
-* 同じくその理由を知りたいな、と思います。ちなみに個人の生産性を計測し、改善することを目的とする手法として、[Personal Software Process(PSP)](http://gihyo.jp/lifestyle/feature/01/psp) なんてのもあります。
+* 同じくその理由を知りたいな、と思います。ちなみに個人の生産性を計測し、改善することを目的とする手法として、Personal Software Process(PSP)[[解説記事1](http://gihyo.jp/lifestyle/feature/01/psp)][[解説記事2](http://codezine.jp/article/detail/3937)]なんてのもあります。
 
 ### [感想] norry_gogo
 マスターストーリーリスト上に「重み」の逆三角形が見えた！
