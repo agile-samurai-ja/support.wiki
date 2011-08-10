@@ -34,3 +34,11 @@
 
 ### 4.5 「ご近所さん」を探せ
 原文タイトル：Meet Your Neighbors
+
+
+
+***
+[次回](ReadingAgileSamuraiInDwango20110817)は「第５章 具現化させる」からやります。
+
+
+[ドワンゴ道場トップ](ReadingAgileSamuraiInDwango)
