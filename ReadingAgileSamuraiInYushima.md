@@ -359,6 +359,16 @@ SIerでグループウェアの開発をしています。
 
 Twitter : [@ser1zw](http://twitter.com/#!/ser1zw)
 
+### uedayo (うえだ よしのり)
+![@uedayo](http://a1.twimg.com/profile_images/1392283415/beni_normal.JPG)
+
+スクラム開発歴半年。
+仕事ではPHPを使っています。
+アジャイルの魅力に取りつかれました。
+よろしくお願いします。
+
+Twitter : [@uedayo](http://twitter.com/#!/uedayo)　
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
