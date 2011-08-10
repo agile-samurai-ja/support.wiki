@@ -4,7 +4,9 @@
 
 ※前回のフォロー
 「プログラマはキーボードを持った顧客」とは？
+
 →FAQに答えが。監訳者二人が答えてますよ
+
 https://github.com/agile-samurai-ja/support/wiki/Agilesamuraifaq
 
 
