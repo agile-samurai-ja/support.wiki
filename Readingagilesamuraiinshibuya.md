@@ -440,3 +440,9 @@ I'm an owner [[ReadingAgileSamuraiInAkita]].
 まだまだアジャイルの知識も経験も浅いですが、楽しいですよねホント<br>
 より良くより楽しく開発できるよう、学ばせていただきます。
 よろしくお願いします。<br>
+
+### yoshitetsu ([@yoshitetsu](http://twitter.com/#!/yoshitetsu))
+
+スクラム開発をやりたくて、スクラムっぽいことを徐々に取り入れてます<br>
+早く本質を理解したいです。<br>
+よろしくお願いします。<br>
