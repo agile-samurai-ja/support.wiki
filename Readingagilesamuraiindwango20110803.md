@@ -288,7 +288,7 @@
 
 
 ***
-[次回](ReadingAgileSamuraiInDwango20110810)は「第3章 みんなをバスに乗せる」からやります
+[次回](ReadingAgileSamuraiInDwango20110810)は「3.4 インセプションデッキの仕組み」からやります。
 
 
 [ドワンゴ道場トップ](ReadingAgileSamuraiInDwango)
