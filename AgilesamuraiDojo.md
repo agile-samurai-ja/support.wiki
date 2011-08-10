@@ -11,6 +11,7 @@
 * [[ReadingAgileSamuraiInDrecom]] ... ドリコムでの読書会
 * [[ReadingAgileSamuraiInAkita]] ... 秋田での読書会
 * [[ReadingAgileSamuraiInDevLOVE]] ... DevLOVEでの読書会＆ワークショップ
+* [[ReadingAgileSamuraiInOimachi]] ... 大井町道場での読書会
 
 ### 書籍を購入するなら
 
