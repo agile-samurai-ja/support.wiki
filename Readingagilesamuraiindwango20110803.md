@@ -217,3 +217,8 @@
 * テスト書きたくないヤツはいらないよね
  * 無理矢理押し付けるわけにはいかない
 
+***
+[次回](ReadingAgileSamuraiInDwango20110810)は「第3章 みんなをバスに乗せる」からやります
+
+
+[ドワンゴ道場トップ](ReadingAgileSamuraiInDwango)
