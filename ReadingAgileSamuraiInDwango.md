@@ -5,8 +5,10 @@
 
 凡例： `ReadingAgileSamuraiInDwangoYYYYMMDD` のように開催ページを切る。
 
-* [第一回：2011年7月27日](ReadingAgileSamuraiInDwango20110727)
-* [第二回：2011年8月3日](Readingagilesamuraiindwango20110803)
+* [第壱回：2011年7月27日](ReadingAgileSamuraiInDwango20110727)
+* [第弐回：2011年8月3日](ReadingAgileSamuraiInDwango20110803)
+* [第参回：2011年8月10日](ReadingAgileSamuraiInDwango20110810)
+* [第四回：2011年8月17日](ReadingAgileSamuraiInDwango20110817)
 
 FAQ
 ----
