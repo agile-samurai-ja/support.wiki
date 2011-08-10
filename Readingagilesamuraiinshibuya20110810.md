@@ -161,6 +161,7 @@ p148の挿絵で少し迷ったのですが、アジャイルな計画づくり�
 # KPT
 
 ## Keep
+![Keep](http://yfrog.com/kilnkrqj)
 
 ## Problem
 
