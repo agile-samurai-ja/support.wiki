@@ -4,9 +4,13 @@ Here's the wiki dedicated to support "The Agile Samurai" Japanese Edition reader
 
 誤字脱字などを発見したら、issues に報告いただけると助かります → https://github.com/agile-samurai-ja/support/issues
 
+## FAQ
+
+[[AgileSamuraiFAQ]] ... よくある質問と答え
+
 ## 読書会
 
-* [[AgileSamuraiDojo]] ... 各地で開催される『アジャイルサムライ』読書会
+[[AgileSamuraiDojo]] ... 各地で開催される『アジャイルサムライ』読書会
 
 ## リソース
 
