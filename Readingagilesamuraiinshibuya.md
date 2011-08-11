@@ -37,7 +37,7 @@
 * [Twitter @HIROCAST](http://twitter.com/hirocast) 
 * [FaceBook hirocaster](http://facebook.com/hirocaster)
 
-渋谷道場の主催をつとめる。[日本Symfonyユーザー会](http://www.symfony.gr.jp/)、[ZyngaJapan](http://www.zynga.co.jp/)、主にScrumを中心としたアジャイル開発手法を実践中かつ、コーチなどをする。[アジャイルな見積もりと計画づくり](http://www.amazon.co.jp/exec/obidos/ASIN/4839924023/hirocaster-22/)をバイブルとして、アジャイルチームと現実を生き続ける中、さらなる向上のきっかけをつかむために、渋谷道場を開催する。
+渋谷道場の主催をつとめる。[日本Symfonyユーザー会](http://www.symfony.gr.jp/)、[ZyngaJapan](http://www.zynga.co.jp/)、主にScrumを中心としたアジャイル開発手法を実践中かつ、コーチなどをする。[アジャイルな見積もりと計画づくり](http://www.amazon.co.jp/exec/obidos/ASIN/4839924023/hirocaster-22/)をバイブルとして、アジャイルチームと現実を生き続ける中、さらなる向上のきっかけをつかむために、渋谷道場を開催する。[Agile Shibuya](https://www.facebook.com/groups/agile.shibuya/)というアジャイルプラクティスを学びあう活動をはじめました。
 
 ### 福盛 秀雄 a.k.a. RogueEngineer
 ![hideo_fukumori](http://a3.twimg.com/profile_images/588982891/fukumori_s_reasonably_small.jpg)
