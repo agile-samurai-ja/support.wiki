@@ -1,4 +1,4 @@
-→ [[Readingagilesamuraiinshibuya]]
+← [[Readingagilesamuraiinshibuya]]
 
 # 第1回 アジャイルサムライ読書会 渋谷道場
 # 第1章 ざっくりわかるアジャイル開発
