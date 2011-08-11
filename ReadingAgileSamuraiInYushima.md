@@ -369,9 +369,24 @@ Twitter : [@ser1zw](http://twitter.com/#!/ser1zw)
 
 Twitter : [@uedayo](http://twitter.com/#!/uedayo)　
 
+
+### banana_umai (島川 悠太)
+![@banana_umai](http://a0.twimg.com/profile_images/707844720/f0201338_1504269_normal.jpg)
+
+アジャイル開発見習い。
+普段はWebコンテンツの開発をやっています。PHPを使ったお仕事が中心の日々。
+最近あまりコーディングに勤しめないのが悩み。
+開発プロセスの改善に興味があり、アジャイルのことを真剣に学び始めました。どうぞ、よろしくお願いします。
+
+Twitter : [@banana_umai](http://twitter.com/#!/banana_umai) 
+Blog : [banana-umaiの日記](http://d.hatena.ne.jp/banana-umai/) 
+
+
+
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
 Twitter : [@ShiroKappa](http://twitter.com/#!/ShiroKappa)  
 Blog : [ShiroKappa Blog](http://d.hatena.ne.jp/ShiroKappa+_tech/)  
+
 次の方のためにこのブロックは残してあげてください！  
