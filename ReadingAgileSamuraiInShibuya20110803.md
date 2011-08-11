@@ -1,4 +1,4 @@
-→ [[Readingagilesamuraiinshibuya]]
+← [[Readingagilesamuraiinshibuya]]
 
 # 参加者の皆様へ
 * 読書会終了後に有志で飲み会があると思います。
