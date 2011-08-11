@@ -1,3 +1,5 @@
+<- [[AgileSamuraiFAQ]]
+
 ## Page32 挿絵 「キーボードを持った顧客」ってどういう意味？(渋谷道場他)
 
 <a href="http://www.flickr.com/photos/54475936@N05/5984742044/" title="agile_programmer by Hiroki Ohtsuka, on Flickr"><img src="http://farm7.static.flickr.com/6023/5984742044_d6c6b6e97a_m.jpg" width="163" height="240" alt="agile_programmer"></a>
