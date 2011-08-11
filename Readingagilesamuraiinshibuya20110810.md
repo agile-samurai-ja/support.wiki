@@ -164,6 +164,17 @@ p148の挿絵で少し迷ったのですが、アジャイルな計画づくり�
 # KPT
 
 ## Keep
+
+* 経験者の話が面白かった
+* 座席表が前面にあってよかった
+* 今回は、発言できた！
+* 女子枠++
+* 体験談が多く聞けた
+* 全部の章をまんべんなく話を聞けるのはいいと思う
+* wiki (x2)
+* wikiで意見に意見を重ねてくれる人、ありがとう
+* 経験者の「こうした方がいい！」という話はすごくタメになります
+
 ![Keep](http://desmond.yfrog.com/Himg738/scaled.php?tn=0&server=738&filename=lnkrq.jpg&xsize=640&ysize=640)
 
 拡大画像：http://a.yfrog.com/img738/2559/lnkrq.jpg
