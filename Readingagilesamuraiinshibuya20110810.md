@@ -110,6 +110,32 @@ p.122 「モレなくダブリなくストーリーを集められているだ�
 
 * 見積もりではストーリーの相対的なサイズを出し、その値は固定 -> プロジェクト完了までに要する時間は「ベロシティ」を測って予測 -> 期日までに収まらないことが予想される場合にはスコープをコントロールする、ということであると理解しました。
 
+# KPT
+## Keep
+
+* 経験者の話が面白かった
+* 座席表が前面にあってよかった
+* 今回は、発言できた！
+* 女子枠++
+* 体験談が多く聞けた
+* 全部の章をまんべんなく話を聞けるのはいいと思う
+* wiki (x2)
+* wikiで意見に意見を重ねてくれる人、ありがとう
+* 経験者の「こうした方がいい！」という話はすごくタメになります
+
+![Keep](http://desmond.yfrog.com/Himg738/scaled.php?tn=0&server=738&filename=lnkrq.jpg&xsize=640&ysize=640)
+
+拡大画像：http://a.yfrog.com/img738/2559/lnkrq.jpg
+
+## Problem
+
+## Try
+ ファシリテータやる！ LTやる！ @jiskanulo
+ 
+
+***
+これ以降は次回以降に実施予定ですが、忘れないためにも書きたいことがある人は事前に書いておいてください。
+
 # 第8章 アジャイルな計画づくり：現実と向き合う
 
 ### [感想] fukumori
@@ -160,34 +186,6 @@ p148の挿絵で少し迷ったのですが、アジャイルな計画づくり�
 
 * ７章８章を詳しく知りたい場合は、本書の角谷氏が監訳をつとめた下記の書籍がとても参考になる。
 <table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51A8BTrHYxL._SL500_SS120_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank">アジャイルな見積りと計画づくり ~価値あるソフトウェアを育てる概念と技法~ [単行本（ソフトカバー）]</a></div><div>Mike Cohn￥ 3,360 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-5-0.gif"></div></td></tr></table>
-
-
-# KPT
-
-## Keep
-
-* 経験者の話が面白かった
-* 座席表が前面にあってよかった
-* 今回は、発言できた！
-* 女子枠++
-* 体験談が多く聞けた
-* 全部の章をまんべんなく話を聞けるのはいいと思う
-* wiki (x2)
-* wikiで意見に意見を重ねてくれる人、ありがとう
-* 経験者の「こうした方がいい！」という話はすごくタメになります
-
-![Keep](http://desmond.yfrog.com/Himg738/scaled.php?tn=0&server=738&filename=lnkrq.jpg&xsize=640&ysize=640)
-
-拡大画像：http://a.yfrog.com/img738/2559/lnkrq.jpg
-
-## Problem
-
-## Try
- ファシリテータやる！ LTやる！ @jiskanulo
- 
-
-***
-これ以降は次回以降に実施予定ですが、忘れないためにも書きたいことがある人は事前に書いておいてください。
 
 # 第9章
 
