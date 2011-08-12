@@ -378,9 +378,8 @@ Twitter : [@uedayo](http://twitter.com/#!/uedayo)　
 最近あまりコーディングに勤しめないのが悩み。
 開発プロセスの改善に興味があり、アジャイルのことを真剣に学び始めました。どうぞ、よろしくお願いします。
 
-Twitter : [@banana_umai](http://twitter.com/#!/banana_umai) 
-Blog : [banana-umaiの日記](http://d.hatena.ne.jp/banana-umai/) 
-
+Twitter : [@banana_umai](http://twitter.com/#!/banana_umai)  
+Blog : [banana-umaiの日記](http://d.hatena.ne.jp/banana-umai/)  
 
 
 ### テンプレートとして利用してください（お名前）  
