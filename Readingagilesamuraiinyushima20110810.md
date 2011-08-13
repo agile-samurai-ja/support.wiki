@@ -17,6 +17,8 @@
 ## 参加者の方の参加レポート
 
 [shinyaa31さんのレポート](http://d.hatena.ne.jp/absj31/20110810/1313016469)  
+[akipiiさんのレポート](http://forza.cocolog-nifty.com/blog/2011/08/velocity-1938.html)  
+[ShiroKappaのレポート](http://d.hatena.ne.jp/ShiroKappa+_tech/20110813/1312613557)  
   
 
 ## 振り返り（ワールドカフェ）  
@@ -36,6 +38,11 @@
 ![4](http://cdn-ak.f.st-hatena.com/images/fotolife/S/ShiroKappa/20110804/20110804093550.jpg?1312505555)  
 [⇒拡大図](http://cdn-ak.f.st-hatena.com/images/fotolife/S/ShiroKappa/20110810/20110810215518_original.jpg?1313224177)  
   
+ワールドカフェ各テーブルのまとめ  
+[テーブル1](http://twitter.com/#!/maaizawa/status/101270942591889408)  
+[テーブル2](http://twitter.com/#!/shinyaa31/status/101270238926082048)  
+[テーブル3](http://twitter.com/#!/FJMX/status/101271476812001280)  
+[テーブル4](http://twitter.com/#!/heroween/status/101270280835563521)  
 
 ***
 
