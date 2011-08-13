@@ -24,8 +24,8 @@
 各回は以下の日程を予定しております。募集はATNDにて実施予定です。  
 * 第一回 地の巻：2011/07/27(wed) 19:30～　[[ReadingAgileSamuraiInYushima20110727]]  
 * 第二回 水の巻：2011/08/03(wed) 19:30～　[[ReadingAgileSamuraiInYushima20110803]]  
-* 第三回 火の巻：2011/08/10(wed) 19:30～　[お申込み受付中](http://atnd.org/events/18630)  
-* 第四回 風の巻：2011/08/24(wed) 19:30～予定  
+* 第三回 火の巻：2011/08/10(wed) 19:30～　[[ReadingAgileSamuraiInYushima20110810]]  
+* 第四回 風の巻：2011/08/24(wed) 19:30～予定（8/17以降にATND掲載予定です）  
 * 第五回 空の巻：2011/08/31(wed) 19:30～予定  
   
 
@@ -34,13 +34,15 @@
 本書が付録を除くと5部構成なので、各回一部ずつ読み進めたいと思います。  
 第二部で白熱するようであれば、回数を増やすかもしれません。  
 　  
-第一回は第一部（一章～二章）を範囲と致します！初回にはちょうど良いかもしれません。  
-第二回は第二部（三章～五章）を範囲と致します！  
-第三回は第三部（六章～八章）を範囲と致します！  
+第一回は第一部（　一章～　二章）を範囲と致します！初回にはちょうど良いかもしれません。  
+第二回は第二部（　三章～　五章）を範囲と致します！  
+第三回は第三部（　六章～　八章）を範囲と致します！  
+第四回は第四部（　九章～十一章）を範囲と致します！  
   
 ### Q&A
 湯島道場内・外ででたQ&Aを集めたページです。  
-[[ReadingAgileSamuraiInYushimaQA]]
+[[ReadingAgileSamuraiInYushimaQA]]  
+  
 
 ### 湯島道場に関するお問い合わせ
 [@ShiroKappa](http://twitter.com/#!/ShiroKappa)まで  
@@ -63,12 +65,9 @@
 ※1回参加するごとに段位が上がります  
 
 ## 四段  
-（空籍）  
-
+（空籍） 
+ 
 ## 参段  
-（空籍）  
-
-## 弐段  
 
 ### 梶浦毅一
 ![ShiroKappa](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
@@ -98,16 +97,6 @@ WEBアプリケーション開発をメインに現在は某社長の元で働�
 Twitter : [@FJMX](http://twitter.com/#!/FJMX)  
   
 
-### 伊藤　邦彦
-![kunitoo](http://a2.twimg.com/profile_images/1196291151/image_bigger.jpg)  
-受託開発のお仕事をしてるプログラマです。  
-アジャイル開発っぽいことをしていますが、実際にはよく分かっていないので、  
-早く今やっていることと知識が結びつくように勉強中です。  
-会社での読書会も参加できるときはしていますが、見聞を広めるためこちらにも参加させていただきます。  
-Twitter : [@kunitoo](http://twitter.com/#!/kunitoo)  
-Blog : [kunitooの日記](http://d.hatena.ne.jp/kunitoo/)  
-  
-
 ### 山口　泰宏  
 独立系ソフトウェア開発会社に勤務しています。  
 「開発はうまい(高品質)、はやい(短納期)、やすい(低価格)だ！」とうそぶいていますが  
@@ -117,16 +106,6 @@ Blog : [kunitooの日記](http://d.hatena.ne.jp/kunitoo/)
 アジャイル開発にヒントがあると信じて取り組んでみます。よろしくお願いします。  
 Twitter : [@yyasuhiro](http://twitter.com/#!/yyasuhiro)  
 Blog : [yyasuhiroの日記](http://d.hatena.ne.jp/yyasuhiro/)  
-  
-
-### 納富　隆裕  
-![nohdomi](http://a1.twimg.com/profile_images/1198410791/showernavi_washupicon_4.gif)  
-金融関係に常駐しています。  
-少数メンバーのため、アジャイル的手法をそれとわかる形で現場に持ち込めていませんが、  
-変化を受け入れ、  
-顧客のビジネス価値を高めるためにも、
-継続的にアジャイルに触れていきたいと考えています。  
-Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)  
   
 
 ### 中　大和  
@@ -184,6 +163,28 @@ Blog : [Shinya’s Dairy Report](http://d.hatena.ne.jp/absj31/)
 Twitter : [@norihei_siba](http://twitter.com/#!/norihei_siba)  
   
 
+## 弐段  
+
+### 伊藤　邦彦
+![kunitoo](http://a2.twimg.com/profile_images/1196291151/image_bigger.jpg)  
+受託開発のお仕事をしてるプログラマです。  
+アジャイル開発っぽいことをしていますが、実際にはよく分かっていないので、  
+早く今やっていることと知識が結びつくように勉強中です。  
+会社での読書会も参加できるときはしていますが、見聞を広めるためこちらにも参加させていただきます。  
+Twitter : [@kunitoo](http://twitter.com/#!/kunitoo)  
+Blog : [kunitooの日記](http://d.hatena.ne.jp/kunitoo/)  
+  
+
+### 納富　隆裕  
+![nohdomi](http://a1.twimg.com/profile_images/1198410791/showernavi_washupicon_4.gif)  
+金融関係に常駐しています。  
+少数メンバーのため、アジャイル的手法をそれとわかる形で現場に持ち込めていませんが、  
+変化を受け入れ、  
+顧客のビジネス価値を高めるためにも、
+継続的にアジャイルに触れていきたいと考えています。  
+Twitter : [@nohdomi](http://twitter.com/#!/nohdomi)  
+  
+
 ### nouzui2007  
 ![アイコン](https://si0.twimg.com/profile_images/1326096721/1303811725_cheshire_cat_normal.png)  
 受託と派遣半々でやってるSEです。
@@ -225,8 +226,6 @@ Blog : [伝説の教室](http://d.hatena.ne.jp/yokatsuki/)
 Twitter : [@papanaa](http://twitter.com/#!/papanaa)  
   
 
-## 初段
-
 ### 岡本　健  
 別業界からシステム屋に転職してきました。  
 5年間くらいはCOBOLでレガシーコード書いたり、突発的にテスターやったりしてました。  
@@ -237,16 +236,6 @@ Twitter : [@papanaa](http://twitter.com/#!/papanaa)
 今さらですがOO、TDD、Agileなどの勉強を始めました。  
 まだまだ知識が浅く狭いですが、よろしくお願いします！  
 Twitter : [@kokmt](http://twitter.com/#!/kokmt)  
-  
-
-### 山崎　尚子  
-![ywindish](https://si0.twimg.com/profile_images/1295831410/44609677_bigger.jpg)  
-SIな会社ではたらくゲームと猫と珈琲が大好きなエンジニアです。  
-最近のお仕事はどんどん短納期になってきており、アジャイル開発は時代の必然だと思っています。  
-思っているだけで実践できていないので、積極的に学んでいこうとしています。  
-よろしくお願いいたします。  
-Twitter : [@ywindish](http://twitter.com/#!/ywindish)  
-Blog : [いつでも発展途上な windish 日記](http://d.hatena.ne.jp/windish/)  
   
 
 ### 相澤　真大
@@ -262,16 +251,6 @@ Blog : [いつでも発展途上な windish 日記](http://d.hatena.ne.jp/windis
 Twitter : [@maaizawa](http://twitter.com/#!/maaizawa)  
   
 
-### nshibazaki
-(すみません。補欠なので書くべきか悩んだんですが、とりあえず書いておきます。)   
-
-SIer でJava のミドルウェアの技術支援やクラウド関係の技術調査をやっています。   
-アジャイルに関する知識は多少ありますが、実践し始めるのが難しそうなので、まずはいろんな人の話を聞いてみたいと思ってます。  
-
-Twitter : [@nshibazaki](http://twitter.com/#!/nshibazaki)  
-Blog : [プログラマー探求日記](http://d.hatena.ne.jp/nshibazaki/)  
-  
-
 ### krakeneye
 
 SIer勤務のエンジニアです。メインでやっているのはERPパッケージのインプリで、  
@@ -281,7 +260,50 @@ SIer勤務のエンジニアです。メインでやっているのはERPパッ�
 力勝負でどうにかすることに限界を感じてアジャイルの勉強を始めました。  
 よろしくお願いします。  
 
-Twitter : [@krakeneye](http://twitter.com/#!/krakeneye) 
+Twitter : [@krakeneye](http://twitter.com/#!/krakeneye)   
+  
+
+### 高江洲　睦 ([@takaesu0](http://twitter.com/takaesu0))  
+![takaesu0](https://si0.twimg.com/profile_images/1338559964/03_reasonably_small.png)  
+
+最近はC#ばかりですねー。 
+Railsやりたいんですけどなかなか仕事に恵まれず。。。  
+蒲田メタルの集いを主催してます。  
+また、アジャイル界隈のイベントにはちょくちょく顔を出してます。  
+  
+
+### suzuki_mar (鈴木 将之)
+![suzuki_mar](https://si0.twimg.com/profile_images/253558323/lobo2_reasonably_small.gif)
+
+ アジャイル開発には興味があったのですが、仕事ではアジャイル開発をしたことがありませんので、
+アジャイル開発されている方や導入しようとしている方の、話を聞きたくて参加しています。
+
+あと、SetucoCMSというオープンソースのCMSを開発するプロジェクトのコアメンバーです。
+
+Twitter : [@suzuki_mar](https://twitter.com/#!/suzuki_mar/)　
+SetucoCMS : [SetucoCMS](http://sourceforge.jp/projects/setucocms/)  
+  
+
+## 初段
+
+### 山崎　尚子  
+![ywindish](https://si0.twimg.com/profile_images/1295831410/44609677_bigger.jpg)  
+SIな会社ではたらくゲームと猫と珈琲が大好きなエンジニアです。  
+最近のお仕事はどんどん短納期になってきており、アジャイル開発は時代の必然だと思っています。  
+思っているだけで実践できていないので、積極的に学んでいこうとしています。  
+よろしくお願いいたします。  
+Twitter : [@ywindish](http://twitter.com/#!/ywindish)  
+Blog : [いつでも発展途上な windish 日記](http://d.hatena.ne.jp/windish/)  
+  
+
+### nshibazaki
+(すみません。補欠なので書くべきか悩んだんですが、とりあえず書いておきます。)   
+
+SIer でJava のミドルウェアの技術支援やクラウド関係の技術調査をやっています。   
+アジャイルに関する知識は多少ありますが、実践し始めるのが難しそうなので、まずはいろんな人の話を聞いてみたいと思ってます。  
+
+Twitter : [@nshibazaki](http://twitter.com/#!/nshibazaki)  
+Blog : [プログラマー探求日記](http://d.hatena.ne.jp/nshibazaki/)  
   
 
 ### 能登 諭  
@@ -301,15 +323,6 @@ Twitter : [@n3104](https://twitter.com/#!/n3104)
 Blog : [n-3104の日記](http://d.hatena.ne.jp/n-3104/)  
   
 
-### 高江洲　睦 ([@takaesu0](http://twitter.com/takaesu0))  
-![takaesu0](https://si0.twimg.com/profile_images/1338559964/03_reasonably_small.png)  
-
-最近はC#ばかりですねー。 
-Railsやりたいんですけどなかなか仕事に恵まれず。。。  
-蒲田メタルの集いを主催してます。  
-また、アジャイル界隈のイベントにはちょくちょく顔を出してます。  
-  
-
 ### imaimag(今泉)  
 ![imaimag](https://si0.twimg.com/profile_images/1477582276/big26_reasonably_small.jpg)  
 　研究開発・商品開発・ＳＥ全て経験したレアな存在です。
@@ -318,28 +331,8 @@ Railsやりたいんですけどなかなか仕事に恵まれず。。。
 ということで参加させていただきます。
 　第2回はこういう回初めてだったので結構緊張してました。
 Twitter : [@imaimag](http://twitter.com/#!/imaimag)  
-
-### suzuki_mar (鈴木 将之)
-![suzuki_mar](https://si0.twimg.com/profile_images/253558323/lobo2_reasonably_small.gif)
-
- アジャイル開発には興味があったのですが、仕事ではアジャイル開発をしたことがありませんので、
-アジャイル開発されている方や導入しようとしている方の、話を聞きたくて参加しています。
-
-あと、SetucoCMSというオープンソースのCMSを開発するプロジェクトのコアメンバーです。
-
-Twitter : [@suzuki_mar](https://twitter.com/#!/suzuki_mar/)　
-SetucoCMS : [SetucoCMS](http://sourceforge.jp/projects/setucocms/)　
-
-## 訓練生
-
-### おかざわ_ゆうじ  
-![yujiorama](http://a3.twimg.com/profile_images/1458036620/DSC_0007_normal.png)  
-一人でコードを書き始めて、一人だけがプログラムを書く仕事について、今は複数人でシステムの受託開発をする仕事をしてます。  
-参加の動機は、[gothedistance](http://twitter.com/#!/gothedistance)さんの「自重はダークサイド」の意味が今さら分かってきた気がするからです。  
-じたばたしてますが、よろしくおねがいします。  
-Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
-Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
   
+
 ### あきぴー  
 @heroweenさんのご好意で参加させて頂くことになりました。
 普通のSIで業務系Webシステムの開発をやっています。
@@ -349,6 +342,7 @@ Redmineによるチケット駆動開発を過去4年実践してきて、Agile�
 
 Twitter : [@akipii](http://twitter.com/#!/akipii)  
 Blog : [プログラマの思索](http://forza.cocolog-nifty.com/blog//)  
+  
 
 ### ser1zw（せりざわ）
 SIerでグループウェアの開発をしています。
@@ -357,7 +351,8 @@ SIerでグループウェアの開発をしています。
 業務経験自体が少ないため、実際に今までウォーターフォールで開発をしてきた方たちから見てアジャイル開発はどうなのか、といったことにも興味があります。
 よろしくお願いいたします。
 
-Twitter : [@ser1zw](http://twitter.com/#!/ser1zw)
+Twitter : [@ser1zw](http://twitter.com/#!/ser1zw)  
+  
 
 ### uedayo (うえだ よしのり)
 ![@uedayo](http://a1.twimg.com/profile_images/1392283415/beni_normal.JPG)
@@ -367,8 +362,8 @@ Twitter : [@ser1zw](http://twitter.com/#!/ser1zw)
 アジャイルの魅力に取りつかれました。
 よろしくお願いします。
 
-Twitter : [@uedayo](http://twitter.com/#!/uedayo)　
-
+Twitter : [@uedayo](http://twitter.com/#!/uedayo)  
+  
 
 ### banana_umai (島川 悠太)
 ![@banana_umai](http://a0.twimg.com/profile_images/707844720/f0201338_1504269_normal.jpg)
@@ -380,12 +375,24 @@ Twitter : [@uedayo](http://twitter.com/#!/uedayo)　
 
 Twitter : [@banana_umai](http://twitter.com/#!/banana_umai)  
 Blog : [banana-umaiの日記](http://d.hatena.ne.jp/banana-umai/)  
+  
 
+## 訓練生
+
+### おかざわ_ゆうじ  
+![yujiorama](http://a3.twimg.com/profile_images/1458036620/DSC_0007_normal.png)  
+一人でコードを書き始めて、一人だけがプログラムを書く仕事について、今は複数人でシステムの受託開発をする仕事をしてます。  
+参加の動機は、[gothedistance](http://twitter.com/#!/gothedistance)さんの「自重はダークサイド」の意味が今さら分かってきた気がするからです。  
+じたばたしてますが、よろしくおねがいします。  
+Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
+Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
+  
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
 簡単な自己紹介と参加背景についてお書き添えください。  
 Twitter : [@ShiroKappa](http://twitter.com/#!/ShiroKappa)  
 Blog : [ShiroKappa Blog](http://d.hatena.ne.jp/ShiroKappa+_tech/)  
+  
 
 次の方のためにこのブロックは残してあげてください！  
