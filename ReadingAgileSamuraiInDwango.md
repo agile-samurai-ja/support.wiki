@@ -19,4 +19,4 @@ A. 読書会参加希望者は、[応募フォーム](http://info.dwango.co.jp/r
 
 Q. 社員ですが、どうやって参加しますか？
 
-A. @lchin にご連絡ください
+A. [@lchin](http://twitter.com/lchin) にご連絡ください
