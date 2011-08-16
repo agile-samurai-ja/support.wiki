@@ -7,7 +7,6 @@
 
 ## 参加者 (予定)
 
-* [@garden_tree](http://twitter.com/garden_tree)
 * [@kei_s](http://twitter.com/kei_s)
 * [@june29](http://twitter.com/june29)
 * [@ikuma](http://twitter.com/ikuma)
@@ -23,4 +22,3 @@
 ## 持ち寄り議題
 
 ### 議題 : インセプションデッキを自分の現場向けにカスタマイズするとしたら
-### 議題 : "我われはなぜここにいるのか？"をその場で行いたい
