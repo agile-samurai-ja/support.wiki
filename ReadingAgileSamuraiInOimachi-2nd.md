@@ -10,7 +10,7 @@
 * [@garden_tree](http://twitter.com/garden_tree)
 * [@kei_s](http://twitter.com/kei_s)
 * [@june29](http://twitter.com/june29)
-
+* [@ikuma](http://twitter.com/ikuma)
 
 ## 読み込み対象
 
