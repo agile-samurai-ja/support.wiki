@@ -23,8 +23,8 @@ DevLOVE道場では稽古（実際に手を動かす）と修了（動くもの�
 * 内容：キックオフ、チーム編成、インセプションデッキ作り実践
 * 師範：未定  
 * 申込：[こくちーず:http://kokucheese.com/event/index/15811/](http://kokucheese.com/event/index/15811/)  
-  
-  
+　  
+　  
 
 【第二回】発展  
 
