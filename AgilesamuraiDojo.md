@@ -32,3 +32,6 @@
 
 ### 他流試合
 * [[ReadingAgileSamuraiMixed]] ... 道場同士の合同イベントを企画中
+
+### その他
+* [[ReadingAgileSamuraiCalendar]] ... 開催予定/開催済のイベント・勉強会をカレンダー形式で一覧表示。
