@@ -34,4 +34,4 @@
 
 * 8/17(水) 10:30 - 11:30 和ジャにて
 * p.87 「品質」から
-* [[Readingagilesamuraiinesm201108017]]
+* [[Readingagilesamuraiinesm20110817]]
