@@ -25,7 +25,7 @@
 |2011/07/30(土)||
 |2011/07/31(日)||
 |2011/08/01(月)|"ドリコム（第1回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindrecom20110801|
-|2011/08/02(火)|"永和システムマネジメント（第9回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamurai   "札幌道場（第1回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinsapporo20110802   "ECナビ（第1回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinecnavi20110802|
+|2011/08/02(火)|"永和システムマネジメント（第9回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinesm20110803   "札幌道場（第1回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinsapporo20110802   "ECナビ（第1回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinecnavi20110802|
 |2011/08/03(水)|"渋谷道場（第2回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInShibuya20110803   "湯島道場（第2回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyushima20110803   "ドワンゴ（第2回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInDwango20110803   |
 |2011/08/04(木)||
 |2011/08/05(金)||
