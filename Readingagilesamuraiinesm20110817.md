@@ -30,3 +30,7 @@ http://en.wikipedia.org/wiki/Project_Management_Triangle
 * **なので、同じ優先順位の目盛があっては意味がない**
 * お客さんとの話のもっていきかたに気をつけないといけないね
 
+## 次回
+
+* p.92 5.5 何がどれだけ必要なのか, から
+* [[Readingagilesamuraiinesm20110824]]
