@@ -2,7 +2,7 @@
 
 参加者：@kwappa @yamashiro @akitsukada @lchin + ニコモバ、ニコ生の中の人
 
-[前回]はこちら(ReadingAgileSamuraiInDwango20110810)。
+[前回はこちら](ReadingAgileSamuraiInDwango20110810)。
 
 
 #「第III部：アジャイルな計画づくり」/ ""
