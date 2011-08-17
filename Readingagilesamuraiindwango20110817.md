@@ -139,6 +139,6 @@
 
 ***
 
-[次回](Readingagilesamuraiindwango20110824)は「第６章 見積もり：当てずっぽうの奥義」からやります。
+[次回](Readingagilesamuraiindwango20110824)は「第7章 見積もり：当てずっぽうの奥義」からやります。
 
 [ドワンゴ道場トップ](Readingagilesamuraiindwango)
