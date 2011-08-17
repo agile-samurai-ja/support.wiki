@@ -1,3 +1,5 @@
+"←AgilesamuraiDojo":https://github.com/agile-samurai-ja/support/wiki/AgilesamuraiDojo
+
 * 書籍『アジャイルサムライ』発売以降のイベント・開催(予定or済みの)読書会について記載しています。
 * 開催済のイベント・読書会については(可能な限り)GitHub内関連ページにリンクしています。
 * 開催が決まった際、または開催実施済みの情報については各自ご自由に更新を！
