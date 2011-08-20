@@ -1,0 +1,1 @@
+Readingagilesamuraiinnagoya20110920(有償：書籍費込み)
