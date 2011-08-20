@@ -12,6 +12,7 @@
 * [[ReadingAgileSamuraiInAkita]] ... 秋田での読書会
 * [[ReadingAgileSamuraiInDevLOVE]] ... DevLOVEでの読書会＆ワークショップ
 * [[ReadingAgileSamuraiInOimachi]] ... 大井町道場での読書会
+* [[ReadingAgileSamuraiInNagoya]] ... 名古屋での演習会(ワークショップ)
 
 ### 書籍を購入するなら
 
