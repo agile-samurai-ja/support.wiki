@@ -445,3 +445,9 @@ I'm an owner [[ReadingAgileSamuraiInAkita]].
 スクラム開発をやりたくて、スクラムっぽいことを徐々に取り入れてます<br>
 早く本質を理解したいです。<br>
 よろしくお願いします。<br>
+
+### fu_fufufu ([@fu_fufufu](http://twitter.com/#!/fu_fufufu))
+
+基本インフラ担当です<br>
+開発に興味があるのとアジャイルでのインフラ構築ができたらな～と思っております。<br>
+よろしくお願いいたします。<br>
