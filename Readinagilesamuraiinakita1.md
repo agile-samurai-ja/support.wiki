@@ -47,3 +47,33 @@ Togetter [『アジャイルサムライ』読書会 in 秋田](http://togetter.
 * とりあえず、アジャイルサムライに書いてあるとおりにインセプションデッキを作成した。
 * 上でとりあえずと書いたのは、書いてあるそのままをやっていたので、あまりしっくり来ていない部分があったため。
 * アジャイルのやり方はひとつではないというのを実感した。
+
+**インセプションデッキ : 我々はなぜここにいるのか？**
+![インセプションデッキ - 我々はなぜここにいるのか？](http://s0.i1.picplzthumbs.com/upload/img/77/67/23/776723b4a37815af7e0e31ea9d278e4775b608f1_wmeg.jpg)
+
+**インセプションデッキ : エレベーターピッチ**
+![インセプションデッキ : エレベーターピッチ](http://s2.i1.picplzthumbs.com/upload/img/ff/e9/98/ffe99889a77ed027415348c095bb0caf4c6f9fe8_wmeg.jpg)
+
+**インセプションデッキ : パッケージデザイン**
+![インセプションデッキ : パッケージデザイン](http://s2.i1.picplzthumbs.com/upload/img/52/f7/78/52f778672cdb1c56860326ea96a445fbb6ecabc6_wmeg.jpg)
+
+**インセプションデッキ : やらないことリスト**
+![インセプションデッキ : やらないことリスト](http://s2.i1.picplzthumbs.com/upload/img/b1/c8/c9/b1c8c9e16d6afb386a327ddc22d746b9fa498d21_wmeg.jpg)
+
+**インセプションデッキ : 解決案**
+![インセプションデッキ : 解決案](http://s0.i1.picplzthumbs.com/upload/img/b3/8c/ea/b38cea8adab958f8f72c289fa0041ac6ce62cbd9_wmeg.jpg)
+
+**インセプションデッキ : 夜も眠れなくなるような問題は何だろう？**
+![インセプションデッキ : 夜も眠れなくなるような問題は何だろう？](http://s1.i1.picplzthumbs.com/upload/img/b3/73/62/b37362e9374fa0c9dab475bc1eb68eaddcbb46d4_wmeg.jpg)
+
+**インセプションデッキ : 期間を見極める**
+![インセプションデッキ : 期間を見極める](http://s0.i1.picplzthumbs.com/upload/img/cb/21/1e/cb211e327368d73177ea8321507ea70c4fd21ed5_wmeg.jpg)
+
+**インセプションデッキ : 何がどれだけ必要なのか**
+![インセプションデッキ : 何がどれだけ必要なのか](http://s1.i1.picplzthumbs.com/upload/img/78/fc/fb/78fcfb224f26df510e96a147d8fdf3af260b6576_wmeg.jpg)
+
+**インセプションデッキ 1**
+![インセプションデッキ 1](http://s2.i1.picplzthumbs.com/upload/img/64/9c/5a/649c5a07572e7b73bf1ff8a5ef6f232bcef45056_wmeg.jpg)
+
+**インセプションデッキ 2**
+![インセプションデッキ 2](http://s0.i1.picplzthumbs.com/upload/img/2e/bc/64/2ebc64319718b1fd075c82746429765ca8e4e5b4_wmeg.jpg)
