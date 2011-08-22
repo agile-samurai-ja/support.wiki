@@ -12,6 +12,12 @@
 ## まとめ
 Togetter [『アジャイルサムライ』読書会 in 秋田](http://togetter.com/li/177900)
 
+## Great Thanks
+[@nawoto さん( 監訳者。応援いただきました。 )](https://twitter.com/#!/nawoto)
+[@inda_re さん ( togetter 作成。成り行きを見守って頂きました。 )](https://twitter.com/#!/inda_re)
+[@tt4cs ( 成り行きを見守って頂きました。 )](https://twitter.com/#!/tt4cs)
+[@shinyaa31　さん ( from. 湯島道場 成り行きを見守って頂きました。 )](https://twitter.com/#!/shinyaa31)
+
 # Resume
 1. ざっくりわかるアジャイル開発
  1. 価値ある成果を毎週届ける
