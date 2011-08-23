@@ -54,6 +54,7 @@ p148の挿絵で少し迷ったのですが、アジャイルな計画づくり�
 悪い知らせは早めに伝えるのがアジャイル開発の流儀だ、とあり、完全な解決はできないかもしれないけど早期発見で対策が早いほど損失を小さくできるのかなと感じた
 ### [疑問] norry_gogo
 挿絵の「ﾌｧｰﾝﾌｧｰﾝ ｳｨｰﾋｯﾀﾞｽﾃｰｯｽﾃｰ」とは…p178
+
 * ７章８章を詳しく知りたい場合は、本書の角谷氏が監訳をつとめた下記の書籍がとても参考になる。
 <table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51A8BTrHYxL._SL500_SS120_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank">アジャイルな見積りと計画づくり ~価値あるソフトウェアを育てる概念と技法~ [単行本（ソフトカバー）]</a></div><div>Mike Cohn￥ 3,360 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-5-0.gif"></div></td></tr></table>
 
@@ -68,13 +69,18 @@ p148の挿絵で少し迷ったのですが、アジャイルな計画づくり�
 ## 9.3 【急募】アジャイルチーム【切実】
 
 ## 9.4 ステップ1：分析と設計：作業の段取りをする
+### [感想] norry_gogo
+ジャストインタイム分析として次のイテレーションが始まるまでに突っ込んだ分析が完了するサイクルがテンポよくハマるとベストだが、予想以上に時間が掛かってイテレーションの前半に割り込んでしまったとしても「必要なとき、必要なだけ」でやれば平行して柔軟に対応もできるという事か
 
 ## 9.5 ステップ2：開発：作業する
+### [感想] norry_gogo
+ソフトウェア開発の三本柱「バージョン管理・テスティング・自動化」の準備をイテレーションゼロでしておくと良いという事ですね
 
 ## 9.6 ステップ3：テスト：作業の結果を確認する
 
 ## 9.7 カンバン
-
+### [質問] norry_gogo
+開発期はイテレーションが向き、運用時はカンバンが向くという事でしょうか？実際にどんな案件でカンバンをされた事がありますか？
 
 
 ***
