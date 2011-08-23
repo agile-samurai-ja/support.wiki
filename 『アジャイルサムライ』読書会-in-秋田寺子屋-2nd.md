@@ -2,7 +2,7 @@
 
 ## 開催概要
 * 日時 2011年8月23日 18:00 ～ 20:00
-* 場所 タリーズ フォンテＡＫＩＴＡ店
+* 場所 <strike>タリーズ フォンテＡＫＩＴＡ店</strike> ドーミーイン秋田
 * 参加者 1名
 * テーマ 第三部アジャイルな計画づくり
 
@@ -11,9 +11,15 @@
 * ハッシュタグは #agilesamurai #agile_in_akita
 
 ## まとめ
-Togetterを予定
+Togetterを予定[第二回『アジャイルサムライ』読書会 in 秋田](http://togetter.com/li/178303)
 
 ## Great Thanks
+[@inda_re さん ( togetter作成 、 資料提供 、 成り行きを見守って頂きました )](https://twitter.com/#!/inda_re)
+[@nawoto さん ( 監訳者 、 議論等 、 成り行きを見守って頂きました )](https://twitter.com/#!/nawoto)
+[@xnrghzjh さん ( togetter読者 、 応援いただきました )](https://twitter.com/#!/xnrghzjh)
+[@tt4cs さん ( 議論等 、 成り行きを見守って頂きました )](https://twitter.com/#!/tt4cs)
+[@shinyaa31 さん ( アイデア提供 、 成り行きを見守って頂きました )](http://twitter.com/shinyaa31)
+[@yukaxox さん ( 秋田弁の師匠 )](https://twitter.com/#!/yukaxox)
 
 # Resume
 6. ユーザーストーリを集める
@@ -35,3 +41,15 @@ Togetterを予定
  7. 現場で実践する
 
 # 成果
+* デイブのサーフィンショップ<br/>
+![デイブのサーフィンショップ](http://s1.i1.picplzthumbs.com/upload/img/b1/f6/51/b1f651705f51650ea0b6a69e97eb5343d173a1d8_wmeg.jpg)
+
+* 見積り<br/>
+![見積り](http://s0.i1.picplzthumbs.com/upload/img/e6/a9/18/e6a9186448e93d3a5fa6ba4b686e224189b16bc2_wmeg.jpg)
+
+見積りはポイントというよりは、大中小になっています。
+ポイントについてはチームで決めるのがいいかと考えています。
+本文中の1、3、5だけにするというわけでなく、
+2、5、10とかという感じで(2はおおよそ1日、5は2日+α、10は問題を小さくしたい)。
+チーム内で見積もりに関する感覚が共有できることがポイントだと思います。
+
