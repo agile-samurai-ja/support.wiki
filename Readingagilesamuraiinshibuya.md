@@ -459,5 +459,5 @@ I'm an owner [[ReadingAgileSamuraiInAkita]].
 
 ### akipii ([@akipii](http://twitter.com/#!/akipii))
 
-チケット駆動開発の上でAgile開発を試して」います。<br>
+チケット駆動開発の上でAgile開発を試しています。<br>
 よろしくお願いします。<br>
