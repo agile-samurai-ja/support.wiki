@@ -456,3 +456,8 @@ I'm an owner [[ReadingAgileSamuraiInAkita]].
 基本インフラ担当です<br>
 開発に興味があるのとアジャイルでのインフラ構築ができたらな～と思っております。<br>
 よろしくお願いいたします。<br>
+
+### akipii ([@akipii](http://twitter.com/#!/akipii))
+
+チケット駆動開発の上でAgile開発を試して」います。<br>
+よろしくお願いします。<br>
