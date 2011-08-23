@@ -10,16 +10,19 @@
 * Twitterでつぶやいていろいろと議論していく。
 * ハッシュタグは #agilesamurai #agile_in_akita
 
+## ファシリテーター
+* [Mastaer of Agile Development (M.A.D.) Sensei](https://twitter.com/#!/mad_mike_sensei)
+
 ## まとめ
-Togetterを予定[第二回『アジャイルサムライ』読書会 in 秋田](http://togetter.com/li/178303)
+Togetter [第二回『アジャイルサムライ』読書会 in 秋田](http://togetter.com/li/178303)
 
 ## Great Thanks
-[@inda_re さん ( togetter作成 、 資料提供 、 成り行きを見守って頂きました )](https://twitter.com/#!/inda_re)
-[@nawoto さん ( 監訳者 、 議論等 、 成り行きを見守って頂きました )](https://twitter.com/#!/nawoto)
-[@xnrghzjh さん ( togetter読者 、 応援いただきました )](https://twitter.com/#!/xnrghzjh)
-[@tt4cs さん ( 議論等 、 成り行きを見守って頂きました )](https://twitter.com/#!/tt4cs)
-[@shinyaa31 さん ( アイデア提供 、 成り行きを見守って頂きました )](http://twitter.com/shinyaa31)
-[@yukaxox さん ( 秋田弁の師匠 )](https://twitter.com/#!/yukaxox)
+* [@inda_re さん ( togetter作成 、 資料提供 、 成り行きを見守って頂きました )](https://twitter.com/#!/inda_re)
+* [@nawoto さん ( 監訳者 、 議論等 、 成り行きを見守って頂きました )](https://twitter.com/#!/nawoto)
+* [@xnrghzjh さん ( togetter読者 、 応援いただきました )](https://twitter.com/#!/xnrghzjh)
+* [@tt4cs さん ( 議論等 、 成り行きを見守って頂きました )](https://twitter.com/#!/tt4cs)
+* [@shinyaa31 さん ( アイデア提供 、 成り行きを見守って頂きました )](http://twitter.com/shinyaa31)
+* [@yukaxox さん ( 秋田弁の師匠 )](https://twitter.com/#!/yukaxox)
 
 # Resume
 6. ユーザーストーリを集める
@@ -41,15 +44,34 @@ Togetterを予定[第二回『アジャイルサムライ』読書会 in 秋田]
  7. 現場で実践する
 
 # 成果
+* デイブのサーフィンショップと見積りをやってみた
+* 「何もかもが固定されたプロジェクトで計画に変更の余地がないとき」に様々な観点で検討を行えた。
+* 機械的ファシリテートが意外と良かった。
+
 * デイブのサーフィンショップ<br/>
 ![デイブのサーフィンショップ](http://s1.i1.picplzthumbs.com/upload/img/b1/f6/51/b1f651705f51650ea0b6a69e97eb5343d173a1d8_wmeg.jpg)
 
 * 見積り<br/>
 ![見積り](http://s0.i1.picplzthumbs.com/upload/img/e6/a9/18/e6a9186448e93d3a5fa6ba4b686e224189b16bc2_wmeg.jpg)
 
-見積りはポイントというよりは、大中小になっています。
-ポイントについてはチームで決めるのがいいかと考えています。
-本文中の1、3、5だけにするというわけでなく、
-2、5、10とかという感じで(2はおおよそ1日、5は2日+α、10は問題を小さくしたい)。
-チーム内で見積もりに関する感覚が共有できることがポイントだと思います。
+見積りはポイントというよりは、大中小になっています。<br/>
+ポイントについてはチームで決めるのがいいかと考えています。<br/>
+本文中の1、3、5だけにするというわけでなく、<br/>
+2、5、10とかという感じで(2はおおよそ1日、5は2日+α、10は問題を小さくしたい)。<br/>
+チーム内で見積もりに関する感覚が共有できることがポイントだと思います。<br/>
+
+* 「何もかもが固定されたプロジェクトで計画に変更の余地がないとき」
+ * 本編 : スコープから外れた古いストーリーを外す。
+ * mike_neck案 : ISO9001などの監査があるので、顧客に了承を得た上で外す。
+ * nawoto案 : 実現方法を変更して対処する。廉価版など。
+
+必ずひとつのやり方だけが正しいわけではなく、状況に応じて対応するあたりがポイントということでしょう。
+
+# KPT
+
+* K : 機械的ファシリテート
+* K : Twitter連携
+* K : ワークショップで成果物を上げる
+* P : 事前準備が足りない
+* T : 脚本を書く
 
