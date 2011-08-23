@@ -68,19 +68,20 @@ Symfony1,2やStagehand_TestRunnerなど、いくつかのOSSに関わってい�
 
 ### 小林 俊仁 (toshi_k)
 
-![toshi_k](http://a1.twimg.com/profile_images/1301932179/toshi-3-dark_bigger.jpg)
+![toshi_k](http://a1.twimg.com/profile_images/1301932179/toshi-3-dark_bigger.jpg) ![toshi_k](http://a1.twimg.com/profile_images/1479990105/toshi-6-sq-240_reasonably_small.jpg)
 
 * 2003〜2007.2 コミュニティーエンジン中国CEO
 * 2007.2〜2010.5 コミュニティーエンジン テクニカルディレクター
 * 2010.6〜2011.5 ONE-UP 株式会社 東京開発グループマネージャ / テクニカルディレクター
-* 2011.6〜 [株式会社 Aiming](http://aiming-inc.com/) 東京開発グループマネージャ / テクニカルディレクター
+* 2011.6〜 [株式会社 Aiming](http://aiming-inc.com/) 東京開発グループ ジェネラルマネージャ / テクニカルディレクター
 
 オンラインゲームの縁の下にいます。<br />
-CEDEC 2011 で [アジャイル的な何か](http://cedec.cesa.or.jp/2011/program/BM/C11_P0207.html) をしゃべります。
+CEDEC 2011 で [オンラインゲーム開発におけるアジャイルなチームビルディングの具体的手法](http://cedec.cesa.or.jp/2011/program/BM/C11_P0207.html) って講演をします。
 
 * Twitter: http://twitter.com/toshi_k
 * Flickr: http://www.flickr.com/photos/toshi_k/
 * Facebook: http://fb.me/toshi.k
+* about.me: http://about.me/toshi_k
 
 ### todesking(Ariya Mizutani)
 
