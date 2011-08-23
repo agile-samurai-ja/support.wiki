@@ -11,7 +11,7 @@
 
 ## 予定と実績
 
-* 第一回 8/22 19:00 to 21:00 see (atnd.org/events/18742) [第一回まとめ (ReadinAgileSamuraiInAkita1)] (ReadinAgileSamuraiInAkita1)
+* 第一回 8/22 19:00 to 21:00 see (atnd.org/events/18742) [[『アジャイルサムライ』読書会-in-秋田寺子屋-1st]]
  - 「アジャイル入門」(1章～2章) + 「アジャイルな方向づけ」(3章～5章)
 * 第二回 8/23 19:00 to 21:00 see (atnd.org/events/18743) [[『アジャイルサムライ』読書会-in-秋田寺子屋-2nd]]
  - 「アジャイルな計画づくり」(6章～8章)
