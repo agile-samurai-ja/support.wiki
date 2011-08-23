@@ -76,3 +76,5 @@ Togetter [第二回『アジャイルサムライ』読書会 in 秋田](http://
 * P : 開催時刻あたりにセンドロ爆撃を受けて集中力が減る → 設定で回避する。
 * T : 脚本を書く
 
+### 参考 : ファシリテーターのスクリプト
+[MadSenseiBot.groovy (gist)](https://gist.github.com/1165521)
