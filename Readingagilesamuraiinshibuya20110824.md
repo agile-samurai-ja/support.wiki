@@ -61,6 +61,7 @@ p154の「最後には何もかもよくなりますように」と祈っても�
 チャートには原因や結果や兆しが見え、今、自分達はどの辺りにどういう状況でいるのか、いつやり遂げられそうかを全員で合意した状態を保てる、便利
 
 @ryuzeeさんの資料が参考になります
+
 [Agile]バーンダウンチャート虎の巻(資料公開)
 http://www.ryuzee.com/contents/blog/3548
 
@@ -77,6 +78,7 @@ http://www.ryuzee.com/contents/blog/3548
 悪い知らせは早めに伝えるのがアジャイル開発の流儀だ、とあり、完全な解決はできないかもしれないけど早期発見で対策が早いほど損失を小さくできるのかなと感じた
 ### [疑問] norry_gogo
 挿絵の「ﾌｧｰﾝﾌｧｰﾝ ｳｨｰﾋｯﾀﾞｽﾃｰｯｽﾃｰ」とは…p178
+なぜchoo choo trainなんだ　http://youtu.be/Rs1ynO9x0OA?t=1m29s
 
 * ７章８章を詳しく知りたい場合は、本書の角谷氏が監訳をつとめた下記の書籍がとても参考になる。
 <table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51A8BTrHYxL._SL500_SS120_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4839924023/ref=nosim?ie=UTF8&amp;tag=hirocaster-22" target="_blank">アジャイルな見積りと計画づくり ~価値あるソフトウェアを育てる概念と技法~ [単行本（ソフトカバー）]</a></div><div>Mike Cohn￥ 3,360 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-5-0.gif"></div></td></tr></table>
