@@ -14,6 +14,9 @@ p148の挿絵で少し迷ったのですが、アジャイルな計画づくり�
 
 <table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/4894712741/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/41HTQ8ZP3AL._BO2,204,203,200_PIsitb-sticker-arrow-click,TopRight,35,-76_AA300_SH20_SS160_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/4894712741/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank">達人プログラマー―システム開発の職人から名匠への道 [単行本]</a></div><div>アンドリュー ハント￥ 3,990 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-4-0.gif"></div></td></tr></table>
 
+曳光弾開発について記述されてます
+
+<table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/Ship-ソフトウェアプロジェクト-成功のための達人式ガイドブック-Jared-Richardson/dp/4274066568" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51VF38AXB2L._BO2,204,203,200_PIsitb-sticker-arrow-click,TopRight,35,-76_AA240_SH20_OU09_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/Ship-ソフトウェアプロジェクト-成功のための達人式ガイドブック-Jared-Richardson/dp/4274066568" target="_blank">Ship It! ソフトウェアプロジェクト 成功のための達人式ガイドブック [単行本（ソフトカバー）]</a></div><div>Jared Richardson￥ 2,730</div></td></tr></table>
 
 ### [感想] fu_fufufu
 p145の「いつもガントチャートがぐちゃぐちゃになってしまうのはなぜなんだぜ!?!」に禿同
