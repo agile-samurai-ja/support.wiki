@@ -119,6 +119,17 @@ p.185のフィードバックループの絵重要。イテレーションをや
 ### [疑問] shishi
 P199 ・イテレーションのプレッシャーから解放される によると、運用を担当するチームでも本番環境で問題が発生した場合からも解放されるとある。なぜ解放されるのだろうか？
 
+# 今回のKPT
+
+## KEEP
+<a href="http://dl.dropbox.com/u/12215539/agilesamuraishibuya/IMG_0295.JPG" target="_blank"><img src="http://dl.dropbox.com/u/12215539/agilesamuraishibuya/IMG_0295_thumb.JPG" width="300" alt="KEEP" /></a>
+
+## PROBLEM
+<a href="http://dl.dropbox.com/u/12215539/agilesamuraishibuya/IMG_0297.JPG" target="_blank"><img src="http://dl.dropbox.com/u/12215539/agilesamuraishibuya/IMG_0297_thumb.JPG" width="300" alt="PROBLEM" /></a>
+
+## TRY
+<a href="http://dl.dropbox.com/u/12215539/agilesamuraishibuya/IMG_0299.JPG" target="_blank"><img src="http://dl.dropbox.com/u/12215539/agilesamuraishibuya/IMG_0299_thumb.JPG" width="300" alt="TRY" /></a>
+
 ***
 これ以降は次回以降に実施予定ですが、忘れないためにも書きたいことがある人は事前に書いておいてください。
 
