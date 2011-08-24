@@ -76,6 +76,10 @@ p154の「最後には何もかもよくなりますように」と祈っても�
 ## 9.1 価値ある成果を毎週届ける
 
 ## 9.2 アジャイルなイテレーション
+### [メモ] fukumori
+p.185のフィードバックループの絵重要。イテレーションをやりっ放しにして積み上げていってもろくなことにならない。ちなみにフィードバックループの重要性は「ワインバーグのシステム思考法」でも書かれている。
+<table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/432002706X/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51P85AB1M6L._BO2,204,203,200_PIsitb-sticker-arrow-click,TopRight,35,-76_AA300_SH20_SS160_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/432002706X/ref=nosim?ie=UTF8&amp;tag=associate_ID-22" target="_blank">ワインバーグのシステム思考法  ソフトウェア文化を創る〈1〉 [単行本]</a></div><div>G.M.ワインバーグ￥ 1,049<img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-5-0.gif"></div></td></tr></table>
+
 
 ## 9.3 【急募】アジャイルチーム【切実】
 
