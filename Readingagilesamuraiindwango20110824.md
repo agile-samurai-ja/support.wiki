@@ -1,6 +1,6 @@
 # 2011年8月24日：アジャイルサムライ@ドワンゴ道場
 
-参加者：@kwappa @akitsukada @lchin + ニコモバ、ニコ生の中の人
+参加者：@erukiti @futoase @kwappa @akitsukada @lchin + ニコモバ、ニコ動 中の人
 
 [前回はこちら](ReadingAgileSamuraiInDwango20110817)。
 
