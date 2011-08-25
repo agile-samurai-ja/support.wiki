@@ -1,6 +1,6 @@
 [[Home]] / [[AgilesamuraiDojo]] / [[ReadingAgileSamuraiInBIGLOBE]]
 
-アジャイルサムライ読書会 in BIGLOBE道場
+アジャイルサムライ読書会 in BIGLOBE
 ======================================
 
 BIGLOBEで開催するアジャイルサムライの読書会です。
