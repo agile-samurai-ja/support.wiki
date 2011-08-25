@@ -12,6 +12,11 @@ Here's the wiki dedicated to support "The Agile Samurai" Japanese Edition reader
 
 [[AgileSamuraiDojo]] ... 各地で開催される『アジャイルサムライ』読書会
 
+### 他流試合
+
+* [[ReadingAgileSamuraiMixed]] ... 9/18(日)に道場同士の合同イベントを企画中
+
+
 ## リソース
 
 * 日本語版のインセプションデッキのテンプレートは、 https://github.com/agile-samurai-ja/support/tree/master/blank-inception-deck にあります(翻訳チームによる公式日本語版です :))
