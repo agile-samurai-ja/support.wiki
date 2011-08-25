@@ -13,7 +13,7 @@
 * [[ReadingAgileSamuraiInDevLOVE]] ... DevLOVEでの読書会＆ワークショップ
 * [[ReadingAgileSamuraiInOimachi]] ... 大井町道場での読書会
 * [[ReadingAgileSamuraiInNagoya]] ... 名古屋での演習会(ワークショップ)
-* [[ReadingAgileSamuraiInBIGLOBE]] ... BIGLOBE道場での読書会
+* [[ReadingAgileSamuraiInBIGLOBE]] ... BIGLOBEでの読書会
 
 ### 書籍を購入するなら
 
