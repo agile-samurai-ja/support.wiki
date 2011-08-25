@@ -19,7 +19,7 @@
 * 第三回 8/24 19:00 to 21:00 see (atnd.org/events/18744) [[『アジャイルサムライ』読書会-in-秋田寺子屋-3rd]]
  - 「アジャイルなプロジェクト運営」(9章～11章)
 
-* 第四回 8/25 19:00 to 21:00 see (atnd.org/events/18745) [第四回まとめ (ReadinAgileSamuraiInAkita4)] (ReadinAgileSamuraiInAkita4)
+* 第四回 8/25 19:00 to 21:00 see (atnd.org/events/18745) [[『アジャイルサムライ』読書会-in-秋田寺子屋-4th]]
  - 「アジャイルなプログラミング」(12章～15章)
 
 ## FAQ
