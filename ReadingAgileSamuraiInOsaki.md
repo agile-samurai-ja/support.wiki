@@ -12,6 +12,6 @@
 
 ログ
 ----
-凡例： `ReadingAgileSamuraiInECNaviYYYYMMDD` のように開催ページを切る。
+凡例： `ReadingAgileSamuraiInOsakiYYYYMMDD` のように開催ページを切る。
 
 * 第一回： [[ReadingAgileSamuraiInOsaki20110829]]
