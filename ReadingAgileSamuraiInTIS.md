@@ -13,7 +13,7 @@ TISで開催するアジャイルサムライの読書会です。お買い求�
 凡例： `ReadingAgileSamuraiInTISYYYYMMDD` のように開催ページを切る。
 
 1. [07/28(木) 7:30-8:30 インセプションデッキ](ReadingAgileSamuraiInTIS20110728)(読み手 [@mah_lab](http://twitter.com/#!/mah_lab))
-2. 08/04(木) 7:30-8:30 インセプションデッキ作ってみたので見て見て ([@yohhatu](http://twitter.com/#!/yohhatu), [@to_kaneoka](http://twitter.com/#!/to_kaneoka), Sさん)
+2. [08/04(木) 7:30-8:30 インセプションデッキ作ってみたので見て見て](ReadingAgileSamuraiInTIS20110804) ([@yohhatu](http://twitter.com/#!/yohhatu), [@to_kaneoka](http://twitter.com/#!/to_kaneoka), Sさん)
 3. 08/11(木) 7:30-8:30 ６章ユーザーストーリーを集める(読み手 [@sobeit](http://twitter.com/#!/sobeit))
 4. 08/18(木) 7:30-8:30 TISのアジャイルマスターセンセーに聞く(読み手 Uさん)
 5. 08/25(木) 7:30-8:30 見積もりと計画(読み手 Iさん)
