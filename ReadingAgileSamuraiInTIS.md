@@ -12,7 +12,7 @@ TISで開催するアジャイルサムライの読書会です。お買い求�
 ## ログ
 凡例： `ReadingAgileSamuraiInTISYYYYMMDD` のように開催ページを切る。
 
-1. 07/28(木) 7:30-8:30 インセプションデッキ(読み手 [[http://twitter.com/#!/mah_lab]])
+1. 07/28(木) 7:30-8:30 インセプションデッキ[[ReadingAgileSamuraiInTIS20110728]](読み手 [[http://twitter.com/#!/mah_lab]])
 2. 08/04(木) 7:30-8:30 インセプションデッキ作ってみたので見て見て ([[http://twitter.com/#!/yohhatu]], [[http://twitter.com/#!/to_kaneoka]], Sさん)
 3. 08/11(木) 7:30-8:30 ６章ユーザーストーリーを集める(読み手 [[http://twitter.com/#!/sobeit]])
 4. 08/18(木) 7:30-8:30 TISのアジャイルマスターセンセーに聞く(読み手 Uさん)
