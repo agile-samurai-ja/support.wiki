@@ -22,12 +22,10 @@
 * 第3回 8月10日(水) 19:30〜21:30(19時開場) 「見積もりを勘や運で決めちゃダメなんだ！」 [終了] (http://atnd.org/events/18625)  
 
     - [第3回まとめ（ReadingAgileSamuraiInShibuya20110810）](ReadingAgileSamuraiInShibuya20110810)   
-      **感想・疑問・質問・提案を自由に記入してください＞参加者のみなさま**
 
 * 第4回 8月24日(水) 19:30〜21:30(19時開場) [終了] (http://atnd.org/events/19229)  
 
     - [第4回まとめ（ReadingAgileSamuraiInShibuya20110824）](ReadingAgileSamuraiInShibuya20110824)   
-      **感想・疑問・質問・提案を自由に記入してください＞参加者のみなさま**
 
 * 第5回 8月31日(水) 19:30〜21:30(19時開場) [参加受付中] (http://atnd.org/events/19360)  
 
