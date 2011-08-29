@@ -9,7 +9,8 @@
 * [第弐回：2011年8月3日](ReadingAgileSamuraiInDwango20110803)
 * [第参回：2011年8月10日](ReadingAgileSamuraiInDwango20110810)
 * [第四回：2011年8月17日](ReadingAgileSamuraiInDwango20110817)
-* [第五回：2011年8月24日](ReadingAgileSamuraiInDwango20110824)
+* [第伍回：2011年8月24日](ReadingAgileSamuraiInDwango20110824)
+* [第六回：2011年8月31日](Readingagilesamuraiindwango20110831)
 
 FAQ
 ----
