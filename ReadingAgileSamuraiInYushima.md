@@ -26,7 +26,7 @@
 * 第二回 水の巻：2011/08/03(wed) 19:30～　[[ReadingAgileSamuraiInYushima20110803]]  
 * 第三回 火の巻：2011/08/10(wed) 19:30～　[[ReadingAgileSamuraiInYushima20110810]]  
 * 第四回 風の巻：2011/08/24(wed) 19:30～　[[ReadingAgileSamuraiInYushima20110824]]  
-* 第五回 空の巻：2011/08/31(wed) 19:30～　[ATNDにて募集開始！](http://atnd.org/events/19141)  
+* 第五回 空の巻：2011/08/31(wed) 19:30～　ATNDにて募集予定  
   
 
 ### 読書範囲  
