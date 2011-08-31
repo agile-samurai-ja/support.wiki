@@ -56,3 +56,4 @@ nawoto: 各地の道場でのログを始めとしたネットでの反応を見
 
 * 8/10(水) 10:30 - 11:30 和ジャにて
 * p.83 「プロジェクトの長さへの期待をマネジメントする」から
+* [Readingagilesamuraiinesm20110810](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinesm20110810)
