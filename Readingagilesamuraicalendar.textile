@@ -57,7 +57,7 @@
 |2011/08/28(日)||
 |2011/08/29(月)|"BIGLOBE（第1回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinbiglobe20110829   |
 |2011/08/30(火)|"ECナビ（第5回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInECNavi20110830   "札幌道場（第3回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinsapporo20110830   |
-|2011/08/31(水)|"渋谷道場（第5回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInShibuya20110831   湯島道場（第5回）   永和システムマネジメント（第12回）   "ドワンゴ（第6回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindwango20110831|
+|2011/08/31(水)|"渋谷道場（第5回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInShibuya20110831   湯島道場（第5回）   永和システムマネジメント（第13回）   "ドワンゴ（第6回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindwango20110831|
 |2011/09/01(木)||
 |2011/09/02(金)||
 |2011/09/03(土)||
