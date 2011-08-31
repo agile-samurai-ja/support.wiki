@@ -116,6 +116,8 @@
  * アートの日本語訳「技芸」って好きよ
  * 「ソフトウェア工学」って他になんかいい言葉ないかな
 
+****
+
 [次回](Readingagilesamuraiindwango20110907)は「第9章 イテレーションの運営：実現させる」からやります。
 
 [ドワンゴ道場トップ](Readingagilesamuraiindwango)
