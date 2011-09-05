@@ -361,17 +361,6 @@ C言語／java時代はSIer、LL始めてからはweb系の自社サービス開
 * [Hatena] (http://d.hatena.ne.jp/roadmanprog/)
 * [Facebook] (http://www.facebook.com/seiji.ochiai)
 
-### Takuya Wada ([@Muni0924](http://twitter.com/#!/Muni0924))
-![Muni0924](http://a2.twimg.com/profile_images/1473899574/___new_bigger.jpg)
-
-Javaエンジニアからクラウドエンジニアに転身しました。<br>
-現在のメインはSalesforceです。<br>
-アジャイル開発は4度ほどしか経験しておらず、まだまだ理想の形には遠いため<br>
-もっと知識を深め実践を繰り返したいと思っています。<br>
-経歴は、Java10年ぐらい、Salesforce1年ぐらい、<br>
-PL、PM、アーキテクト、コンサルタント、など色々やってます。
-宜しくお願い致します。
-
 ### Yuichiro Suzuki  ([@u16suzu](http://twitter.com/#!/u16suzu))
 
 1年間C++でcgiを作る会社に勤めてましたが、３月に退職し現在フリープログラマです。<br>
