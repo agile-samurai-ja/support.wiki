@@ -27,7 +27,7 @@
 
     - [第4回まとめ（ReadingAgileSamuraiInShibuya20110824）](ReadingAgileSamuraiInShibuya20110824)   
 
-* 第5回 8月31日(水) 19:30〜21:30(19時開場) [参加受付中] (http://atnd.org/events/19360)  
+* 第5回 8月31日(水) 19:30〜21:30(19時開場) [終了] (http://atnd.org/events/19360)  
 
     - [第5回まとめ（ReadingAgileSamuraiInShibuya20110831）](ReadingAgileSamuraiInShibuya20110831)
       **感想・疑問・質問・提案を自由に記入してください＞参加者のみなさま**
