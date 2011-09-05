@@ -387,6 +387,16 @@ Twitter : [@ser1zw](http://twitter.com/#!/ser1zw)
 Twitter : [@yujiorama](http://twitter.com/#!/yujiorama)  
 Blog : [yujiorama の日記](http://d.hatena.ne.jp/yujiorama/)  
   
+### Takuya Wada ([@Muni0924](http://twitter.com/#!/Muni0924))
+![Muni0924](http://a2.twimg.com/profile_images/1473899574/___new_bigger.jpg)
+
+Javaエンジニアからクラウドエンジニアに転身しました。<br>
+現在のメインはSalesforceです。<br>
+アジャイル開発は4度ほどしか経験しておらず、まだまだ理想の形には遠いため<br>
+もっと知識を深め実践を繰り返したいと思っています。<br>
+経歴は、Java10年ぐらい、Salesforce1年ぐらい、<br>
+PL、PM、アーキテクト、コンサルタント、など色々やってます。
+宜しくお願い致します。
 
 ### テンプレートとして利用してください（お名前）  
 ![アイコン](http://a2.twimg.com/profile_images/1388414319/twitter_green_bigger.jpg)  
