@@ -17,7 +17,7 @@ DevLOVE道場では稽古（実際に手を動かす）と修了（動くもの�
   
   
 【第一回】萌芽 
-[ReadingAgileSamuraiInYushima20110727](ReadingAgileSamuraiInYushima20110727)
+[あああああ](ReadingAgileSamuraiInDevLOVE20110825)
 
 * 時期：2011年08月25日
 * 範囲：第一章～第五章
