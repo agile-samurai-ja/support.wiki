@@ -4,7 +4,12 @@ h3. 開催概要
  * "8月25日 アジャイルサムライ DevLOVE道場 第一回萌芽(東京都)":http://kokucheese.com/event/index/15811/
 
 h3. 関連Blogエントリ/Web記事
+h4. Web記事
  * "「アジャイルサムライ読書会　DevLOVE道場 第一回【萌芽】」詳細レポート（1/2）：CodeZine":http://codezine.jp/article/detail/6147
+
+h4. Blogエントリ via DevLOVE Blog
+
+h4. h4. Blogエントリ 個人Blog
  * "「アジャイルサムライ #devlove 道場 第一回萌芽」 に参加してきました。 - ミッションたぶんPossible":http://d.hatena.ne.jp/takigawa401/20110825/1314284380
  * "改めて「アジャイルサムライ DevLove道場」第一回の振り返り - ミッションたぶんPossible":http://d.hatena.ne.jp/takigawa401/20110830/1314696778
  * "アジャイルサムライ DevLOVE道場 第一回萌芽 | studiosamente":http://studiosamente.wordpress.com/2011/08/25/%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%A0%E3%83%A9%E3%82%A4-devlove%E9%81%93%E5%A0%B4-%E7%AC%AC%E4%B8%80%E5%9B%9E%E8%90%8C%E8%8A%BD/
