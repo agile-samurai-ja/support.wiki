@@ -4,6 +4,7 @@ h3. 開催概要
  * "8月25日 アジャイルサムライ DevLOVE道場 第一回萌芽(東京都)":http://kokucheese.com/event/index/15811/
 
 h3. 関連Blogエントリ/Web記事
+
 h4. Web記事
  * "「アジャイルサムライ読書会　DevLOVE道場 第一回【萌芽】」詳細レポート（1/2）：CodeZine":http://codezine.jp/article/detail/6147
 
