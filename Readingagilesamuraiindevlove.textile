@@ -19,7 +19,7 @@ DevLOVE道場では稽古（実際に手を動かす）と修了（動くもの�
 https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInBIGLOBE20110906
 
 
-|【第一回】萌芽|2011/08/25|第1章～第5章|キックオフ、キックオフ、チーム編成、インセプションデッキ作り実践|(未定)|"ReadingAgileSamuraiInDevLOVE20110825"|
+|【第一回】萌芽|2011/08/25|第1章～第5章|キックオフ<br />キックオフ<br />チーム編成<br />インセプションデッキ作り実践|(未定)|"詳細URL":ReadingAgileSamuraiInDevLOVE20110825"|
 
 * 時期：2011年08月25日
 * 範囲：第一章～第五章
