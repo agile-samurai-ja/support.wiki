@@ -19,22 +19,9 @@ DevLOVE道場では稽古（実際に手を動かす）と修了（動くもの�
 https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInBIGLOBE20110906
 
 
-|【第一回】萌芽|2011/08/25|第1章～第5章|キックオフ<br />キックオフ<br />チーム編成<br />インセプションデッキ作り実践|(未定)|"こくちーず":http://kokucheese.com/event/index/15811/](http://kokucheese.com/event/index/15811/|"URL":ReadingAgileSamuraiInDevLOVE20110825"|
+|【第一回】萌芽|2011/08/25|第1章～第5章|キックオフ<br />キックオフ<br />チーム編成<br />インセプションデッキ作り実践|(未定)|"こくちーず":http://kokucheese.com/event/index/15811/|"URL":ReadingAgileSamuraiInDevLOVE20110825|
+|【第二回】発展|2011/09/20|第6章～第7章|ユーザーストリー作り実践<br />タスク分割実践|(未定)||"URL":ReadingAgileSamuraiInDevLOVE20110920|
 
-* 時期：2011年08月25日
-* 範囲：第一章～第五章
-* 内容：キックオフ、チーム編成、インセプションデッキ作り実践
-* 師範：未定  
-* 申込：[こくちーず:)  
-　  
-　  
-
-【第二回】発展  
-
-* 時期：2011年09月上旬
-* 範囲：第六章～第七章
-* 内容：ユーザーストリー作り実践、タスク分割実践
-* 師範：未定  
 　  
   
 
