@@ -16,6 +16,7 @@
 * 第11回: [[ReadingAgileSamuraiinEsm20110817]]
 * 第12回: [[ReadingAgileSamuraiinEsm20110824]]
 * 第13回: [[ReadingAgileSamuraiinEsm20110831]]
+* 第14回: [[ReadingAgileSamuraiinEsm20110907]]
 
 ## FAQ
 
