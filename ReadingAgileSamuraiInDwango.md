@@ -11,6 +11,7 @@
 * [第四回：2011年8月17日](ReadingAgileSamuraiInDwango20110817)
 * [第伍回：2011年8月24日](ReadingAgileSamuraiInDwango20110824)
 * [第六回：2011年8月31日](Readingagilesamuraiindwango20110831)
+* [第漆回：2011年9月07日](Readingagilesamuraiindwango20110907)
 
 FAQ
 ----
