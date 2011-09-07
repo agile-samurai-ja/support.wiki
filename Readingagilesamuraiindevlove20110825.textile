@@ -1,3 +1,5 @@
+"【←DevLOVE道場TOPに戻る】":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindevlove
+
 h2. +アジャイルサムライ DevLOVE道場 第一回萌芽+
 
 h3. 開催概要
