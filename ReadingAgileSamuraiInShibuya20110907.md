@@ -78,6 +78,8 @@ In software development, “perfect” is a verb, not an adjective.
 
 ## 15.7 作業単位を小さくする
 ###p285 これらの4つ(ユニットテスト、リファクタリング、テスト駆動開発、継続的インテグレーション)を実践することなしにアジャイル開発を成功させることはかなり難しい。本当に難しい。難しい。難しい。 -- @HIROCAST
+### [コメント] suginoy
+1日1回の夜間ビルド程度だと、他人のチェックイン（例：DBスキーマ変更）で自分のテストが落ちる（そして犯人扱いされる）ということがあるので、できるだけ細かくビルドしたいところ。「自分のコード」というのがなくなるくらいコードの共同所有が進んでいればいいんですが、なかなかそういう現場は見ませんよね。
 
 ### [感想] norry_gogo
 リファクタリングについても同様に言えるけど、日々これらのプラクティスを規律正しく実践(p302)していく姿勢がBushibo(p299)の精神だったり「サムライ」っぽい。
@@ -100,6 +102,9 @@ In software development, “perfect” is a verb, not an adjective.
 # 監訳者あとがき
 ### [感想] norry_gogo
 「もっとソフトウェアをうまく作りたい」という情熱・思い・価値、ちゃんと伝えられる様に実践で試行錯誤していきたいです
+
+### [雑談] suginoy
+p304 「でもやるんだよ」は根本敬氏の言葉らしい。町山智浩氏がよく使う。
 
 <table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/B001G90OVY/ref=nosim?ie=UTF8" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51dZFDPoSNL._SL500_SS120_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/B001G90OVY/ref=nosim?ie=UTF8" target="_blank">カンフー・パンダ スペシャル・エディション [DVD] </a></div><div>ジャック・ブラック￥ 980 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-4-0.gif"></div></td></tr></table>
 <table class="AmaGrea"><tr><td class="ag_img"><a href="http://www.amazon.co.jp/gp/product/B001G90OZK/ref=nosim?ie=UTF8" target="_blank"><img src="http://ec2.images-amazon.com/images/I/51E%2BReJ8lxL._SL500_SS120_.jpg"></a></td><td class="ag_info"><div><a href="http://www.amazon.co.jp/gp/product/B001G90OZK/ref=nosim?ie=UTF8" target="_blank">カンフー・パンダ [Blu-ray] </a></div><div>ジャック・ブラック￥ 1,200 <img src="http://images-jp.amazon.com/images/G/09/x-locale/common/customer-reviews/stars-4-5.gif"></div></td></tr></table>
