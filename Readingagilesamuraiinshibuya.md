@@ -30,12 +30,10 @@
 * 第5回 8月31日(水) 19:30〜21:30(19時開場) [終了] (http://atnd.org/events/19360)  
 
     - [第5回まとめ（ReadingAgileSamuraiInShibuya20110831）](ReadingAgileSamuraiInShibuya20110831)
-      **感想・疑問・質問・提案を自由に記入してください＞参加者のみなさま**
   
-* 第6回 9月7日(水) 19:30〜21:30(19時開場) [参加受付中] (http://atnd.org/events/19654)  
+* 第6回 9月7日(水) 19:30〜21:30(19時開場) [終了] (http://atnd.org/events/19654)  
 
     - [第6回まとめ（ReadingAgileSamuraiInShibuya20110907）](ReadingAgileSamuraiInShibuya20110907)
-      **感想・疑問・質問・提案を自由に記入してください＞参加者のみなさま**
 
 * [総集編 全国アジャイルサムライ読書会道場 他流試合（開催日時未定・開催場所ほぼ決定・企画受付中）](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraimixed)
 
