@@ -44,6 +44,10 @@ In software development, “perfect” is a verb, not an adjective.
 
 # 第15章 継続的インテグレーション：リリースに備える
 ## 15.1 ショータイム
+### [感想] suginoy
+先週末のXP祭りのLTで"常にDemo Ready"という言葉を知ってかっこいいと思いました。（下記スライド16ページ目）
+
+[アジャイルなでしこへの道](http://www.slideshare.net/AyumiHosozawa/agile-conference-20101)
 
 ## 15.2 リリースに備える文化
 
