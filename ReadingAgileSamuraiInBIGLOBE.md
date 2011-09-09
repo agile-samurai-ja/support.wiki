@@ -18,7 +18,7 @@ BIGLOBEで開催するアジャイルサムライの読書会です。
 　　　1章～2章を範囲とします！
 
 * 第二回 ：2011/09/06(火) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20110906]]
-* 第三回 ：2011/09/13(火) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20110913]]
+* 第三回 ：2011/09/16(金) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20110916]]
 * 第四回 ：2011/09/20(火) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20110920]]
 
 ### FAQ
