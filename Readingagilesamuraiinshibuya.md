@@ -35,7 +35,7 @@
 
     - [第6回まとめ（ReadingAgileSamuraiInShibuya20110907）](ReadingAgileSamuraiInShibuya20110907)
 
-* 総集編 9月18(日) 13:00〜19:00 [受付中](http://atnd.org/events/19733)
+* 総集編 9月18(日) 13:00〜19:00(10時30分開場) [受付中](http://atnd.org/events/19733)
     - [全国アジャイルサムライ読書会道場 他流試合（企画受付中）](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraimixed)
 
 ## 参加者のポジションペーパー
