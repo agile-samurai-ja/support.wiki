@@ -1,4 +1,4 @@
-# 2011年9月7日：アジャイルサムライ@ドワンゴ道場
+# 2011年9月14日：アジャイルサムライ@ドワンゴ道場
 
 参加者：@erukiti @futoase @kwappa @akitsukada @lchin @tlync + 美人天気の中の人
 
