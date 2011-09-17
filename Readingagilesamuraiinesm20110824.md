@@ -29,3 +29,4 @@
 ## 次回
 
 * ６章 から
+[[ReadingAgileSamuraiinEsm20110831]]
