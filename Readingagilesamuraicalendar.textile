@@ -51,27 +51,27 @@
 |2011/08/22(月)|"秋田寺子屋（第1回）":https://github.com/agile-samurai-ja/support/wiki/%E3%80%8E%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%A0%E3%83%A9%E3%82%A4%E3%80%8F%E8%AA%AD%E6%9B%B8%E4%BC%9A-in-%E7%A7%8B%E7%94%B0%E5%AF%BA%E5%AD%90%E5%B1%8B-1st |
 |2011/08/23(火)|"ECナビ（第4回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinecnavi20110823   "秋田寺子屋（第2回）":https://github.com/agile-samurai-ja/support/wiki/%E3%80%8E%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%A0%E3%83%A9%E3%82%A4%E3%80%8F%E8%AA%AD%E6%9B%B8%E4%BC%9A-in-%E7%A7%8B%E7%94%B0%E5%AF%BA%E5%AD%90%E5%B1%8B-2nd|
 |2011/08/24(水)|"渋谷道場（第4回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInShibuya20110824   "湯島道場（第4回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInYushima20110824   "秋田寺子屋（第3回）":https://github.com/agile-samurai-ja/support/wiki/%E3%80%8E%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%A0%E3%83%A9%E3%82%A4%E3%80%8F%E8%AA%AD%E6%9B%B8%E4%BC%9A-in-%E7%A7%8B%E7%94%B0%E5%AF%BA%E5%AD%90%E5%B1%8B-3rd   "永和システムマネジメント（第12回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinesm20110824 "ドワンゴ（第5回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInDwango20110824|
-|2011/08/25(木)|"DevLOVE道場（第1回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindevlove   "秋田寺子屋（第4回）":https://github.com/agile-samurai-ja/support/wiki/%E3%80%8E%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%A0%E3%83%A9%E3%82%A4%E3%80%8F%E8%AA%AD%E6%9B%B8%E4%BC%9A-in-%E7%A7%8B%E7%94%B0%E5%AF%BA%E5%AD%90%E5%B1%8B-4th   "TIS（第5回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInTIS20110825|
+|2011/08/25(木)|"DevLOVE道場（第1回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInDevLOVE20110825   "秋田寺子屋（第4回）":https://github.com/agile-samurai-ja/support/wiki/%E3%80%8E%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%B5%E3%83%A0%E3%83%A9%E3%82%A4%E3%80%8F%E8%AA%AD%E6%9B%B8%E4%BC%9A-in-%E7%A7%8B%E7%94%B0%E5%AF%BA%E5%AD%90%E5%B1%8B-4th   "TIS（第5回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInTIS20110825|
 |2011/08/26(金)||
 |2011/08/27(土)||
 |2011/08/28(日)||
 |2011/08/29(月)|"BIGLOBE（第1回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinbiglobe20110829   |
 |2011/08/30(火)|"ECナビ（第5回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInECNavi20110830   "札幌道場（第3回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinsapporo20110830   |
 |2011/08/31(水)|"湯島道場（第5回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInYushima20110831   "渋谷道場（第5回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInShibuya20110831   "永和システムマネジメント（第13回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinesm20110831   "ドワンゴ（第6回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindwango20110831|
-|2011/09/01(木)||
+|2011/09/01(木)|"TIS（第6回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInTIS20110901|
 |2011/09/02(金)||
 |2011/09/03(土)||
 |2011/09/04(日)||
 |2011/09/05(月)||
 |2011/09/06(火)|"BIGLOBE（第2回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInBIGLOBE20110906|
-|2011/09/07(水)|"永和システムマネジメント（第14回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinesm20110907|
+|2011/09/07(水)|"永和システムマネジメント（第14回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinesm20110907   "ドワンゴ（第6回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInDwango20110907|
 |2011/09/08(木)||
 |2011/09/09(金)||
 |2011/09/10(土)||
 |2011/09/11(日)||
 |2011/09/12(月)||
 |2011/09/13(火)|"BIGLOBE（第3回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInBIGLOBE20110913 "札幌道場（第4回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinsapporo20110913|
-|2011/09/14(水)|"永和システムマネジメント（第15回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinesm20110914|
+|2011/09/14(水)|"永和システムマネジメント（第15回）":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinesm20110914   "ドワンゴ（第8回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInDwango20110914|
 |2011/09/15(木)||
 |2011/09/16(金)||
 |2011/09/17(土)||
@@ -87,7 +87,7 @@
 |2011/09/27(火)||
 |2011/09/28(水)||
 |2011/09/29(木)||
-|2011/09/30(金)||
+|2011/09/30(金)|"金沢道場（第1回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInKanazawa20110930|
 |2011/10/01(土)||
 |2011/10/02(日)||
 |2011/10/03(月)||
@@ -101,7 +101,7 @@
 |2011/10/11(火)||
 |2011/10/12(水)||
 |2011/10/13(木)||
-|2011/10/14(金)||
+|2011/10/14(金)|"金沢道場（第2回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInKanazawa20111014|
 |2011/10/15(土)||
 |2011/10/16(日)||
 |2011/10/17(月)||
@@ -115,7 +115,7 @@
 |2011/10/25(火)||
 |2011/10/26(水)||
 |2011/10/27(木)||
-|2011/10/28(金)||
+|2011/10/28(金)|"金沢道場（第3回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInKanazawa20111028|
 |2011/10/29(土)||
 |2011/10/30(日)||
 |2011/10/31(月)||
