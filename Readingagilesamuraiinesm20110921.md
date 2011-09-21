@@ -44,4 +44,4 @@
 
 ### 次回
 
-8.4の「ステップ5:期日を仮決めるす」から。 -> [[Readingagilesamuraiinesm20110929]]
+8.4の「ステップ5:期日を仮決めする」から。 -> [[Readingagilesamuraiinesm20110929]]
