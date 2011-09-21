@@ -18,6 +18,8 @@
 * 第13回: [[ReadingAgileSamuraiinEsm20110831]]
 * 第14回: [[ReadingAgileSamuraiinEsm20110907]]
 * 第15回: [[ReadingAgileSamuraiinEsm20110914]]
+* 第16回: [[Readingagilesamuraiinesm20110921]]
+* 第17回: [[Readingagilesamuraiinesm20110928]]
 
 ## FAQ
 
