@@ -11,6 +11,7 @@ h4. Web記事
  * "「アジャイルサムライ読書会　DevLOVE道場 第一回【萌芽】」詳細レポート（1/2）：CodeZine":http://codezine.jp/article/detail/6147
 
 h4. Blogエントリ via DevLOVE Blog
+ * "アジャイルサムライDevLOVE道場 第一回感想エントリ「社内の有志で参加しました。」 « devloveblog":http://devloveblog.wordpress.com/2011/09/20/agilesamuraidevlovedojo003/
  * "アジャイルサムライDevLOVE道場 第一回感想エントリ「大学生から見た、アジャイルサムライ道場」 « devloveblog":http://devloveblog.wordpress.com/2011/09/06/agilesamuraidevlovedojo002/
  * "アジャイルサムライDevLOVE道場 第一回感想エントリ「エレベーターピッチの有効性」 « devloveblog":http://devloveblog.wordpress.com/2011/08/28/agilesamuraidevlovedojo001/
 
