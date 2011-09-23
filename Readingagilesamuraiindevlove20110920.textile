@@ -1,0 +1,32 @@
+"【←DevLOVE道場TOPに戻る】":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindevlove
+
+h2. +アジャイルサムライ DevLOVE道場 第二回発展+
+
+h3. 開催概要
+ * "8月25日 アジャイルサムライ DevLOVE道場 第一回萌芽(東京都)":http://kokucheese.com/event/index/15811/
+
+|当日の流れは以下のような感じになります。実習前半と後半の両方を使い、<br />
+ユーザーストーリーの作成、優先順位付け、見積もりを行います。<br /><br />
+・実習内容の確認（5分）<br />
+・湯島道場主挨拶、本日の演習課題に対する説明（20分）<br />
+・実習前半（35分）<br />
+・中間発表（10分）1分 x 10チーム<br />
+・休憩（10分）<br />
+・実習後半（30分）<br />
+・まとめ（30分）3分 x 10チーム<br />
+・締めのあいさつと次回について（10分）<br /><br />懇親会は未定です。|
+
+h3. 関連Blogエントリ/Web記事
+
+h4. Web記事
+
+h4. Blogエントリ via DevLOVE Blog
+
+
+h4. Blogエントリ 個人Blog
+ * "DevLove道場の感想 #agilesamurai #devlove: プログラマの思索":http://forza.cocolog-nifty.com/blog/2011/09/devlove-agilesa.html
+ * "アジャイルサムライ DevLOVE道場 『第二回 発展』に参加してきた #agilesamurai #devlove - Shinya’s Dairy Report":http://d.hatena.ne.jp/absj31/20110920/1316744205
+
+h3. 発表結果
+
+h3. 実践風景
