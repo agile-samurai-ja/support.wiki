@@ -3,3 +3,4 @@
  * [[Readingagilesamuraiinsapporo20110818]]・・・第2回読書会
  * [[Readingagilesamuraiinsapporo20110830]]・・・第3回読書会
  * [[Readingagilesamuraiinsapporo20110913]]・・・第4回読書会
+ * [[Readingagilesamuraiinsapporo20110927]]・・・第5回読書会 - 他流試合の動画を見てディスカッション
