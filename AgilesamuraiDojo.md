@@ -16,6 +16,8 @@
 * [[ReadingAgileSamuraiInBIGLOBE]] ... BIGLOBEでの読書会
 * [[ReadingAgileSamuraiInTIS]] ... TISでの読書会
 * [[ReadingAgileSamuraiInKanazawa]] ... 金沢道場での読書会
+* [[ReadingAgileSamuraiInKyoto]] ... 京都道場での読書会
+
 
 ### 書籍を購入するなら
 
