@@ -2,6 +2,10 @@
 
 ※間違いや抜けなどがあれば適宜、コメントなど追加して頂けると助かります（参加・不参加問わず）
 
+## 当日の議事内容
+
+
+
 ## 開催前のメモ
 
 　　参加者のポジションが異なるので、当日の最初に話したいこと
@@ -149,9 +153,3 @@ Scrum　←←←←←←←←←←←←←←←←←←←←←←←←
 [EXILE / Choo Choo TRAIN (EXILE PERFECT LIVE 2008) - YouTube](http://www.youtube.com/watch?v=Rs1ynO9x0OA&feature=youtu.be&t=1m29s)
 
 [親父がEXILEのタイミングずらして回るやつに巻き込まれて死んだ:ハムスター速報](http://hamusoku.com/archives/1307523.html)
-
-
-
-
-
-## 当日の議事
