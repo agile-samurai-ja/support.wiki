@@ -1,5 +1,9 @@
 ## アジャイルサムライ読書会（金沢道場）
 
+### KPT Board
+
+[ふりかえりについてはこちら](http://linoit.com/users/libero_18/canvases/ReadingAgileSamuraiInKanazawa)
+
 ### ハッシュタグ
 
 　　　#agilesamurai #金沢道場
