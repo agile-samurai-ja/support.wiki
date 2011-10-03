@@ -14,7 +14,7 @@ Akita.m(開催地秋田)内で開催するアジャイルサムライの読書�
 ### 開催予定
 ----
 * 第1回 ：2011/10/12(水) 14:00～  [[ReadingAgileSamuraiInAkitam20111012]]
-    * 募集 : [Akita.m 第26回(秋田県)](http://kokucheese.com/event/index/18629/) ですがまだ受付開始してません。
+    * 募集 : [Akita.m 第26回(秋田県)](http://kokucheese.com/event/index/18629/)
     * 範囲  
         * 付録 A アジャイルソフトウェア開発の原則  
         * 第3章 みんなをバスに乗せる  
