@@ -99,7 +99,7 @@
 |2011/10/09(日)||
 |2011/10/10(月)||
 |2011/10/11(火)||
-|2011/10/12(水)||
+|2011/10/12(水)|"Akita.m（第1回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInAkitam20111012|
 |2011/10/13(木)||
 |2011/10/14(金)|"金沢道場（第2回）":https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInKanazawa20111014|
 |2011/10/15(土)||
