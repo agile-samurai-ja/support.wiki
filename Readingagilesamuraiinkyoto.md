@@ -16,4 +16,5 @@ http://venturedreamoffice.com
 
 ## 議題
 * 第一回
+
 　　・今アジャイルでやれている？やれていない？
