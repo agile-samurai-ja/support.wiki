@@ -15,6 +15,8 @@
 * [第八回：2011年9月14日](Readingagilesamuraiindwango20110914)
 * (台風のため一回休み)
 * [第九回：2011年9月28日](Readingagilesamuraiindwango20110928)
+* [最終回：2011年10月5日](ReadingAgileSamuraiInDwango20111005)
+* 振り返りと打ち上げ(日時未定)
 
 FAQ
 ----
