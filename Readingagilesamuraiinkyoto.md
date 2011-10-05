@@ -18,3 +18,5 @@ http://venturedreamoffice.com
 * 第一回
 
 　　・今アジャイルでやれている？やれていない？
+
+　　・Agileでやろうと思うとチーム探しから必要なのか？
