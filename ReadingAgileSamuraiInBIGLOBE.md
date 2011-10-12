@@ -20,6 +20,7 @@ BIGLOBEで開催するアジャイルサムライの読書会です。
 * 第二回 ：2011/09/06(火) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20110906]]
 * 第三回 ：2011/09/16(金) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20110916]]
 * 第四回 ：2011/09/20(火) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20110920]]
+* 第五回 ：2011/10/12(水) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20111012]]
 
 ### FAQ
 ----
