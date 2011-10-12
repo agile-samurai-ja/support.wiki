@@ -22,6 +22,7 @@
 * 第17回: [[Readingagilesamuraiinesm20110928]]
 * 第18回: [[Readingagilesamuraiinesm20111005]]
 * 第19回: [[Readingagilesamuraiinesm20111012]]
+* 第20回: [[Readingagilesamuraiinesm20111019]]
 
 ## FAQ
 
