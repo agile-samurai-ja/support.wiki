@@ -75,7 +75,7 @@
 　　　**色鉛筆またはクレヨンなどの色の使い分けが可能な太めの線が書ける筆記用具**と**付箋紙**をご持参ください
 
 
-* [第1回：　2011/9/30](http://atnd.org/events/20130)　>>　[第１回まとめ](ReadingAgileSamuraiInKanazawa20110930)
+* [第1回：　2011/09/30](http://atnd.org/events/20130)　>>　[第１回まとめ](ReadingAgileSamuraiInKanazawa20110930)
 
 　　　対象範囲：書籍最初　〜　第1章最後まで
 
@@ -85,7 +85,7 @@
 　　　対象範囲：第2章最初　〜　第3章最後まで
 
 
-* [第3回：　2011/10/28](http://atnd.org/events/21115) >>　[第３回まとめ](ReadingAgileSamuraiInKanazawa20111028)
+* [第3回：　2011/10/28](http://atnd.org/events/21115)　>>　[第３回まとめ](ReadingAgileSamuraiInKanazawa20111028)
 
 　　　対象範囲：第4章 4.1 我々はなぜここにいるのか？
 
