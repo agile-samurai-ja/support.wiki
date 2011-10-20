@@ -5,7 +5,7 @@
 進め方
 ----
 * 基本的に1回に1章〜2章ずつ進めます。
-* ワールドカフェ(http://world-cafe.net/about-wc.html)形式のディスカッション中心です。
+* [ワールドカフェ](http://world-cafe.net/about-wc.html) 形式のディスカッション中心です。
 
 実施まとめ
 ----
