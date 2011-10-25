@@ -12,4 +12,4 @@
 凡例： `ReadingAgileSamuraiInGurunaviYYYYMMDD` のように開催ページを切ります。
 
 * [第一回：2011年10月18日](ReadingAgileSamuraiInGurunavi20111018)
-* [第二回：2011年10月21日](ReadingAgileSamuraiInGurunavi20111021)
+* [第二回：2011年10月25日](ReadingAgileSamuraiInGurunavi20111025)
