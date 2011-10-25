@@ -10,3 +10,5 @@
 実施まとめ
 ----
 凡例： `ReadingAgileSamuraiInGurunaviYYYYMMDD` のように開催ページを切ります。
+
+* [第壱回：2011年7月27日](ReadingAgileSamuraiInGurunavi20111021)
