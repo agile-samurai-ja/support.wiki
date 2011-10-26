@@ -3,6 +3,7 @@
 * 第２回 2011/11/18(金)　19:00〜21:00 　定員１０名 ← updated!!
   * http://kokucheese.com/event/index/20334/
 * 第３回 2011/12/02(金)　19:00〜21:00 　定員１０名 ← added!!
+  * http://kokucheese.com/event/index/20335/
 * 以降決まり次第更新（全５回を予定）
 
 ## 場所
