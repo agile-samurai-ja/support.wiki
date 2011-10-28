@@ -27,3 +27,10 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 * [Twitter @jaVuBax](http://twitter.com/jaVuBax) 
 
 島根道場、第1回を主催させて頂きます。
+
+### tsurur (Ryuichi Tsuruhara)
+![tsurur](http://a2.twimg.com/profile_images/276564382/Twitter_20090622_reasonably_small.png)
+
+* [Twitter @tsurur](http://twitter.com/tsurur) 
+
+[Agile Shimane](http://agileshimane.tumblr.com/)発起人。アジャイルプロセス協議会島根支部代表。
