@@ -18,6 +18,7 @@
 * [[ReadingAgileSamuraiInKanazawa]] ... 金沢道場での読書会
 * [[ReadingAgileSamuraiInKyoto]] ... 京都道場での読書会
 * [[ReadingAgileSamuraiInAkitam]] ... Akita.mでの読書会
+* [[ReadingAgileSamuraiInShimane]] ... 島根道場での読書会
 
 
 ### 書籍を購入するなら
