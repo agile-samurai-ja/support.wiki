@@ -25,6 +25,7 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 ### jaVuBax(Yosuke Ubata)
 ![jaVuBax](http://a1.twimg.com/profile_images/1615465389/100605_1214_04.jpg)
 
+* [Blog - jaVuBaxの日記](http://d.hatena.ne.jp/jaVuBax/) 
 * [Twitter @jaVuBax](http://twitter.com/jaVuBax) 
 
 島根道場、第1回を主催させて頂きます。<br>
