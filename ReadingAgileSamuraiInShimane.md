@@ -27,6 +27,7 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 
 * [Blog - jaVuBaxの日記](http://d.hatena.ne.jp/jaVuBax/) 
 * [Twitter @jaVuBax](http://twitter.com/jaVuBax) 
+* [facebook Yosuke Ubata](http://ja-jp.facebook.com/people/Yosuke-Ubata/100002666341993)
 
 島根道場、第1回を主催させて頂きます。<br>
 アジャイル開発に出会ったのが2010年の9月、[島根県様の研究事業](http://www.pref.shimane.lg.jp/industry/syoko/sangyo/itsangyo/rubybiz_outcome.html)でした。<br>
