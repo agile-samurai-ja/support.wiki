@@ -27,11 +27,11 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 
 * [Twitter @jaVuBax](http://twitter.com/jaVuBax) 
 
-島根道場、第1回を主催させて頂きます。
-アジャイル開発に出会ったのが2010年の9月。
-アジャイルを知ってから、文字通り、俊敏な活動を心がけてきたつもりです。
-ここで一旦原点に戻って、アジャイルって何？というのを、皆さんと一緒に考えたい。
-そしてそれをビジネスに繋げたいと考えてます。
+島根道場、第1回を主催させて頂きます。<br>
+アジャイル開発に出会ったのが2010年の9月、[島根県様の研究事業](http://www.pref.shimane.lg.jp/industry/syoko/sangyo/itsangyo/rubybiz_outcome.html)でした。<br>
+アジャイルを知ってから、文字通り、俊敏な活動を心がけてきたつもりです。<br>
+ここで一旦原点に戻って、アジャイルって何？というのを、皆さんと一緒に、楽しみながら意見交換したい。<br>
+そして、それをビジネスに繋げたいと考えてます。
 
 ### tsurur (Ryuichi Tsuruhara)
 ![tsurur](http://a2.twimg.com/profile_images/276564382/Twitter_20090622_reasonably_small.png)
