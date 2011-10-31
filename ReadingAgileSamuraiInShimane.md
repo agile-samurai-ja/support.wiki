@@ -23,6 +23,7 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 自己紹介や参加の動機など、伝えたいことを自由に記載してください。当日の挨拶で使いましょう。
 
 ### jaVuBax(Yosuke Ubata)
+![jaVuBax](http://a1.twimg.com/profile_images/1615465389/100605_1214_04.jpg)
 
 * [Twitter @jaVuBax](http://twitter.com/jaVuBax) 
 
