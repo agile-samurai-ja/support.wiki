@@ -1,9 +1,9 @@
 ← [[AgilesamuraiDojo]]
 ## 開催趣旨
-良くも悪くも島根にはAgile作法を良く知る[@nawoto](http://twitter.com/nawoto)さんや[@kakutani](http://twitter.com/kakutani)さんのような用心棒はおりません。
-でもそれはチャンスかも知れない。我々自身で島根の色を出していきましょう。
-AgileSamuraiという一つのコンテンツを通じて自分の思いを参加者と共有しよう。
-一緒に考えて行動しましょう。
+幸か不幸か、島根にはAgile作法を良く知る[@nawoto](http://twitter.com/nawoto)さんや[@kakutani](http://twitter.com/kakutani)さんのような用心棒はおりません。<br>
+でもそれは我々自身で島根の色を出していけるチャンスかも知れない。<br>
+AgileSamuraiという一つのコンテンツを通じて自分の思いを参加者と共有しましょう。<br>
+一緒に考えて、一緒に行動しましょう。<br>
 この道場を一つの行動のきっかけにしましょう。
 
 楽しい人生を送る為に。
