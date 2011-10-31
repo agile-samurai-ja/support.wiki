@@ -17,16 +17,21 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 
 ## 予定と実績
 * 第1回 11月17日(木) 19:00〜21:00
-(http://atnd.org/)  
+(http://atnd.org/events/21502)  
 
 ## 参加者のポジションペーパー
 自己紹介や参加の動機など、伝えたいことを自由に記載してください。当日の挨拶で使いましょう。
 
 ### jaVuBax(Yosuke Ubata)
+![jaVuBax](http://a1.twimg.com/profile_images/1615465389/100605_1214_04.jpg)
 
 * [Twitter @jaVuBax](http://twitter.com/jaVuBax) 
 
 島根道場、第1回を主催させて頂きます。
+アジャイル開発に出会ったのが2010年の9月。
+アジャイルを知ってから、文字通り、俊敏な活動を心がけてきたつもりです。
+ここで一旦原点に戻って、アジャイルって何？というのを、皆さんと一緒に考えたい。
+そしてそれをビジネスに繋げたいと考えてます。
 
 ### tsurur (Ryuichi Tsuruhara)
 ![tsurur](http://a2.twimg.com/profile_images/276564382/Twitter_20090622_reasonably_small.png)
