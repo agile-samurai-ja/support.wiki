@@ -15,7 +15,7 @@ Akita.m(開催地秋田)内で開催するアジャイルサムライの読書�
 ----
 * 第2回 ：2011/11/11(金) 15:30～  [[ReadingAgileSamuraiInAkitam20111111]]
     * 読書範囲 : 第4章 全体像を捉える  
-    * 募集 : [Akita.m 第27回(秋田県)](http://kokucheese.com/event/index/20680/)  準備中
+    * 募集 : [Akita.m 第27回(秋田県)](http://kokucheese.com/event/index/20680/)  
 
 ### 開催記録
 ----
