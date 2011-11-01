@@ -21,7 +21,7 @@
 ## 開催記録
 凡例： `ReadingAgileSamuraiInAteamYYYYMMDD` のように開催ページを切る。
 
-* 第一回： [[ReadingAgileSamuraiInAteam201111XX]]
+* 第一回： [[ReadingAgileSamuraiInAteam201111XX]] （現在日程調整中）
 
 ## FAQ
 
