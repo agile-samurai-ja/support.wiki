@@ -21,17 +21,11 @@ BIGLOBEで開催するアジャイルサムライの読書会です。
 * 第三回 ：2011/09/16(金) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20110916]]
 * 第四回 ：2011/09/20(火) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20110920]]
 * 第五回 ：2011/10/12(水) 18:00～　[[ReadingAgileSamuraiInBIGLOBE20111012]]
+* 第六回 ：[2011/11/2(水) 19:00～](http://atnd.org/events/21228)　[[ReadingAgileSamuraiInBIGLOBE20111102]]
 
 ### FAQ
 ----
 Q. 社外の人間なのですが、参加できますか?
-
-A. 学生の方と社会人の方で方法が異なります。
-
-* 学生の読書会参加希望者は、[こちらの案内ページ](https://nec-recruiting.com/2012/)をお読みいただいた上で、エントリーしてください。
-* 社会人の読書会参加希望者は、[こちらの案内ページ](http://www.nec-careers.com/index.html)をお読みいただいた上で、エントリーしてください。
-* どうしてもエントリーが面倒な場合は、[@tsuyok](http://twitter.com/#!/tsuyok)までDMで連絡してみてください。
-
 Q. 社員（グループ内含む）ですが、どうやって参加できすか？
 
-A. [@uedayo](http://twitter.com/#!/uedayo)または[@ayaya1024](http://twitter.com/#!/ayaya1024)または[@tsuyok](http://twitter.com/#!/tsuyok)までご連絡ください。所属は察してください。
+A. 第六回から参加者を広く募集することにしました。どなたでも参加可能です。
