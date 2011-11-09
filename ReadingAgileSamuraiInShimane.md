@@ -41,3 +41,9 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 * [Twitter @tsurur](http://twitter.com/tsurur) 
 
 [Agile Shimane](http://agileshimane.tumblr.com/)発起人。アジャイルプロセス協議会島根支部代表。
+
+### takenory (Takenori Takaki)
+![takenory](http://ja.gravatar.com/userimage/20244474/49b5a542a568c89ce4a57782979aa2ca.jpg?size=200)
+
+* [about.me Takenori Takaki](aboute.me/takenory)
+* [Github takenory](https://github.com/takenory)
