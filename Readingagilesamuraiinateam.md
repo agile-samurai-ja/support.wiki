@@ -19,9 +19,8 @@
 * 時間があれば、ふりかえり(KPT)
 
 ## 開催記録
-凡例： `ReadingAgileSamuraiInAteamYYYYMMDD` のように開催ページを切る。
 
-* 第一回： [[ReadingAgileSamuraiInAteam201111XX]] （現在日程調整中）
+* 第一回： [[ReadingAgileSamuraiInAteam20111129]] （2011年11月29日開催）
 
 ## FAQ
 
