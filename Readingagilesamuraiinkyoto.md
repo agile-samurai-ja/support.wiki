@@ -7,8 +7,9 @@
 * 以降決まり次第更新（全５回を予定）
 
 ## 場所
-オフィスワン 四条烏丸　会議室２
-http://venturedreamoffice.com
+* 第１回 オフィスワン 四条烏丸　会議室２[http://venturedreamoffice.com]
+* 第２回 ウイングス京都　会議室４[http://www.wings-kyoto.jp/]
+* 第３回 ウイングス京都　会議室４[http://www.wings-kyoto.jp/]
 
 ## 進め方
 * 新しい人がいれば、軽い自己紹介
