@@ -17,10 +17,10 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 
 ## 予定と実績
 * 第1回 11月17日(木) 19:00〜21:00
-(http://atnd.org/events/21502)  
+[Done](http://atnd.org/events/21502)  
 
     - [第1回まとめ（ReadingAgileSamuraiInShimane20111117）](ReadingAgileSamuraiInShimane20111117)   
-* 第2回 12月1日(木) 19:00〜21:00
+* 第2回 12月01日(木) 19:00〜21:00
 (http://atnd.org/events/22382)
 
 ## 参加者のポジションペーパー
