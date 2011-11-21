@@ -16,15 +16,15 @@
 
 ### 前田藩　討論の内容
 
-藩主に記入をお願いしたい
+藩主に記入をお願いしたいで候
 
 ### 高木藩　討論の内容
 
-藩主に記入をお願いしたい
+藩主に記入をお願いしたいで候
 
 ### 持田藩　討論の内容
 
-藩主に記入をお願いしたい
+藩主に記入をお願いしたいで候
 
 ### 前田藩　藩主のふりかえり発表
 <a href="http://www.flickr.com/photos/javubax/6355970339/" title="P1080953 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6211/6355970339_48498bc67f.jpg" width="500" height="375" alt="P1080953"></a><a href="http://www.flickr.com/photos/javubax/6355971463/" title="P1080983 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6094/6355971463_bc2a8d9635.jpg" width="500" height="375" alt="P1080983"></a>
