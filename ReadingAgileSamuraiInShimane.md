@@ -51,3 +51,10 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 
 * [about.me Takenori Takaki](aboute.me/takenory)
 * [Github takenory](https://github.com/takenory)
+
+### gokitagawa (Go Kitagawa)
+![go kitagawa](http://a2.twimg.com/profile_images/1118805678/image_reasonably_small.jpg)
+
+アジャイルプロセス協議会島根支部会員。
+
+* [Twitter @go_kitagawa](http://twitter.com/go_kitagawa) 
