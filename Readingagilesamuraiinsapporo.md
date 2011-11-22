@@ -7,3 +7,4 @@
  * [[Readingagilesamuraiinsapporo20111011]]・・・第6回読書会
  * [[Readingagilesamuraiinsapporo20111024]]・・・第7回読書会
  * [[Readingagilesamuraiinsapporo20111108]]・・・第8回読書会
+ * [[Readingagilesamuraiinsapporo20111122]]・・・第9回読書会
