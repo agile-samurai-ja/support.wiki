@@ -8,17 +8,22 @@ Akita.m(開催地秋田)内で開催するアジャイルサムライの読書�
 ### 進め方
 ---
 * Akita.m内の1、2時間を読書会に割いて不定期で行います。
+* 読書範囲の章を朗読します。  
 * Akita.mで取り組んでいる曳山プロジェクトを例に、書籍に従って実践してみたりします。
 
 
 ### 開催予定
 ----
+* 第3回 ：2011/12/7(水) 14:00～  [[ReadingAgileSamuraiInAkitam20111207]]
+    * 読書範囲  
+        * 第5章 具現化させる  
+    * 募集 : [Akita.m 第28回(秋田県)](http://kokucheese.com/event/index/22490/)  
 
 ### 開催記録
 ----
 * 第2回 ：2011/11/11(金) 15:30～  [[ReadingAgileSamuraiInAkitam20111111]]
     * 読書範囲  
-        *第4章 全体像を捉える  
+        * 第4章 全体像を捉える  
     * 募集(終了しました) : [Akita.m 第27回(秋田県)](http://kokucheese.com/event/index/20680/)  
 * 第1回 ：2011/10/12(水) 14:00～  [[ReadingAgileSamuraiInAkitam20111012]]
     * 読書範囲  
