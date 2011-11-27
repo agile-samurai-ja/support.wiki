@@ -2,14 +2,16 @@
 * 第１回 2011/10/22(土)　10:15〜12:00 　定員１０名 ← done！！
 * [第２回 2011/11/18(金)　19:00〜21:00 　定員１０名](http://kokucheese.com/event/index/20334/
 ) ← done!!
-* [第３回 2011/12/02(金)　19:00〜21:00 　定員１０名](http://kokucheese.com/event/index/20335/) ← added!!
+* [第３回 2011/12/02(金)　19:00〜21:00 　定員１２名](http://kokucheese.com/event/index/20335/) 
+* [第４回 2011/12/16(金)　19:00〜21:00 　定員１２名](http://kokucheese.com/event/index/22558/)
 	
 	* 以降決まり次第更新（全５回を予定）
 
 ## 場所
 * 第１回 [オフィスワン 四条烏丸　会議室２](http://venturedreamoffice.com)
-* 第２回 [ウイングス京都　会議室４ 2F](http://www.wings-kyoto.jp/])
-* 第３回 [ウイングス京都　会議室４ 2F](http://www.wings-kyoto.jp/])
+* 第２回 [ウイングス京都　2F 会議室４](http://www.wings-kyoto.jp/])
+* 第３回 [ウイングス京都　2F 会議室４](http://www.wings-kyoto.jp/])
+* 第３回 [ウイングス京都　B1F 小会議室C](http://www.wings-kyoto.jp/])
 
 ## 進め方
 * 新しい人がいれば、軽い自己紹介
