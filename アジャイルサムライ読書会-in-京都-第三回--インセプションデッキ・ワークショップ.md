@@ -12,7 +12,7 @@
 				* 関西のソフト開発を元気にする、楽しくする
 				* 全員が主体性を持って参加できる仕組みを作る
 			* その後に関係する項目を集めて、なぜなぜ分析
-				* [分析結果](https://cacoo.com/diagrams/cKVOdFcn3CpoRItK)
+				* 分析結果 → https://cacoo.com/diagrams/cKVOdFcn3CpoRItK
 			* 議論は以下の形にFix
 				* 現場のフィードバックを取り入れる
 				* 勉強会だけに終わらない、持ち帰れるノウハウを身につける
