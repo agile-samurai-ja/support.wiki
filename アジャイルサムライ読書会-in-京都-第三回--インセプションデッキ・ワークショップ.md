@@ -1,3 +1,11 @@
+* 参加者
+	* @toshiotm
+	* @irof
+	* @chipstar_light
+	* @NMura3
+	* @mesodash
+	* @eno_eno
+	* @koko_u
 * インセプションデッキ・ワークショップ
 * nawotoさんの[ヘッドファーストインセプションデッキ](http://d.hatena.ne.jp/nawoto/20111011/1318303619)を読んでくる
 	* お題：”みんなで主催するアジャイルの勉強会”に関するインセプションデッキを構築する
