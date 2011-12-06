@@ -113,6 +113,6 @@
 * チームで話している時に内容をざっとした図を使って書いておけば後で発表者が話しやすい。
 * マイ サインペンを持参する。
 
-### AgilityPointAverage
+### SAPA ~ ShimaneAgilityPointAverage ~
 11.5 → 第2回読書会 → 12.3
 
