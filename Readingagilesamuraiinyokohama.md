@@ -13,12 +13,11 @@
 |_. アイコン |_. TwitterID |_. 名前 |_. 紹介文など |
 |!http://www.hatena.ne.jp/users/ab/absj31/profile.gif(@shinyaa31)!||||
 
-[shinyaa31](http://d.hatena.ne.jp/absj31)
 
 <table>
 <tr>
 <td><img src="http://www.hatena.ne.jp/users/ab/absj31/profile.gif"></td>
-<td></td>
+<td>[shinyaa31](http://d.hatena.ne.jp/absj31)</td>
 <td>3</td></tr>
 <tr><td>1</td><td>2</td><td>3</td></tr>
 <tr><td>1</td><td>2</td><td>3</td></tr>
