@@ -16,7 +16,8 @@
 <table>
 <tr>
 <td><img src="http://www.hatena.ne.jp/users/ab/absj31/profile.gif"></td>
-<td><span class="deco" style="color:#FF0000;">**shinyaa31**</span></td><td>3</td></tr>
+<td>[shinyaa31](http://d.hatena.ne.jp/absj31)</td>
+<td>3</td></tr>
 <tr><td>1</td><td>2</td><td>3</td></tr>
 <tr><td>1</td><td>2</td><td>3</td></tr>
 </table>
