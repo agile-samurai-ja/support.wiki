@@ -12,7 +12,7 @@ h3. +参加者一覧(ポジションペーパー)+
 |!http://www.hatena.ne.jp/users/ab/absj31/profile.gif(@shinyaa31)!||||
 
 <table>
-<tr><td><img src="http://www.hatena.ne.jp/users/ab/absj31/profile.gif"></td><td><span style="font-color:red;">shinyaa31</span></td><td>3</td></tr>
+<tr><td><img src="http://www.hatena.ne.jp/users/ab/absj31/profile.gif"></td><td><span class="deco" style="color:#FF0000;">shinyaa31</span></td><td>3</td></tr>
 <tr><td>1</td><td>2</td><td>3</td></tr>
 <tr><td>1</td><td>2</td><td>3</td></tr>
 </table>
