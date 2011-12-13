@@ -1,4 +1,4 @@
-<h2>アジャイルサムライ読書会 横浜道場</h2>
+<h2 style="text-decolation:underline;">アジャイルサムライ読書会 横浜道場</h2>
 
 ### 開催趣旨
 
