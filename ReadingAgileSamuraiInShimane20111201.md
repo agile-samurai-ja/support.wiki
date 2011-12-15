@@ -14,6 +14,13 @@
 
 #### 鶴原藩
 
+<a href="http://www.flickr.com/photos/javubax/6514719911/" title="P1090098 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7021/6514719911_5c425710dd.jpg" width="500" height="375" alt="P1090098"></a>
+<a href="http://www.flickr.com/photos/javubax/6514719293/" title="SN3T0017 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7149/6514719293_9db369bee1.jpg" width="500" height="375" alt="SN3T0017"></a>
+
+<a href="http://www.flickr.com/photos/javubax/6514718873/" title="SN3T0043 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7149/6514718873_4ae890b2b5.jpg" width="500" height="375" alt="SN3T0043"></a>
+<a href="http://www.flickr.com/photos/javubax/6514718641/" title="P1090109 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7007/6514718641_c859fe3044.jpg" width="500" height="375" alt="P1090109"></a>
+<a href="http://www.flickr.com/photos/javubax/6514717947/" title="P1090110 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7150/6514717947_c5a958ce27.jpg" width="500" height="375" alt="P1090110"></a>
+
 #### うちべ藩
 
 <a href="http://www.flickr.com/photos/javubax/6514648369/" title="SN3T0006 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7015/6514648369_54b7603aa8.jpg" width="500" height="375" alt="SN3T0006"></a>
