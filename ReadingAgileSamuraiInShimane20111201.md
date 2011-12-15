@@ -26,12 +26,12 @@
 <a href="http://www.flickr.com/photos/javubax/6514648369/" title="SN3T0006 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7015/6514648369_54b7603aa8.jpg" width="500" height="375" alt="SN3T0006"></a>
 <a href="http://www.flickr.com/photos/javubax/6514648055/" title="SN3T0020 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7023/6514648055_62c1f6abab.jpg" width="375" height="500" alt="SN3T0020"></a>
 
-* 「じゃあリリースしてください」と言われたら、すぐにリリースできるように備えておくということなんだ。
+* P.12「じゃあリリースしてください」と言われたら、すぐにリリースできるように備えておくということなんだ。
     * どこまで備えておくか、リリースするには何をするかといったことまでお客さんと共有できているかが大切
     * 完了の定義の大切さ
     * お客さんの主観→どこまでの準備が必要か？
     * 完了の定義の共有
-* 3つの真実
+* P.13 3つの真実
     * 誰に向けた言葉だろうか（開発チーム？）
     * やり方がたった一つなんて事はないんだ→アジャイルはツール
     * どこまでの変化が認められるだろうか
