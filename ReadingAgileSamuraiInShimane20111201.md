@@ -62,6 +62,13 @@
 
 #### 久保田藩
 
+<a href="http://www.flickr.com/photos/javubax/6514735105/" title="SN3T0008 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7167/6514735105_787b8b8e50.jpg" width="500" height="375" alt="SN3T0008"></a>
+<a href="http://www.flickr.com/photos/javubax/6514734763/" title="SN3T0026 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7016/6514734763_199a935845.jpg" width="500" height="375" alt="SN3T0026"></a>
+<a href="http://www.flickr.com/photos/javubax/6514734423/" title="SN3T0028 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7151/6514734423_b60f9fc336.jpg" width="500" height="375" alt="SN3T0028"></a>
+
+<a href="http://www.flickr.com/photos/javubax/6514734101/" title="SN3T0069 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7144/6514734101_29d9458752.jpg" width="500" height="375" alt="SN3T0069"></a>
+<a href="http://www.flickr.com/photos/javubax/6514733791/" title="P1090129 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7024/6514733791_2ea8ee2b61.jpg" width="500" height="375" alt="P1090129"></a>
+
 ### 発起人ふりかえり
 
 #### Keep
