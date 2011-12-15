@@ -15,6 +15,10 @@
 #### 鶴原藩
 
 #### うちべ藩
+
+<a href="http://www.flickr.com/photos/javubax/6514648369/" title="SN3T0006 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7015/6514648369_54b7603aa8.jpg" width="500" height="375" alt="SN3T0006"></a>
+<a href="http://www.flickr.com/photos/javubax/6514648055/" title="SN3T0020 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7023/6514648055_62c1f6abab.jpg" width="375" height="500" alt="SN3T0020"></a>
+
 * 「じゃあリリースしてください」と言われたら、すぐにリリースできるように備えておくということなんだ。
     * どこまで備えておくか、リリースするには何をするかといったことまでお客さんと共有できているかが大切
     * 完了の定義の大切さ
@@ -25,6 +29,11 @@
     * やり方がたった一つなんて事はないんだ→アジャイルはツール
     * どこまでの変化が認められるだろうか
     * ウォーターフォールとアジャイルの比較から考えてみる
+
+<a href="http://www.flickr.com/photos/javubax/6514647673/" title="SN3T0055 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7018/6514647673_d9b39b3635.jpg" width="500" height="375" alt="SN3T0055"></a>
+<a href="http://www.flickr.com/photos/javubax/6514647265/" title="P1090114 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7015/6514647265_5f89ca57b6.jpg" width="500" height="375" alt="P1090114"></a>
+<a href="http://www.flickr.com/photos/javubax/6514646131/" title="P1090115 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7149/6514646131_30e3652881.jpg" width="500" height="375" alt="P1090115"></a>
+
 * アジャイルチーム
     * 肩書きも役割も関係ない→関係ないけれども、チームとして最も力を発揮できるように考えていくことは必要
     * 役割はどうやって誰が決めるのか
