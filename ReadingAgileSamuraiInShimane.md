@@ -63,3 +63,10 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 アジャイルプロセス協議会島根支部会員。
 
 * [Twitter @go_kitagawa](http://twitter.com/go_kitagawa) 
+
+### takaokouji (Kouji Takao)
+![Kouji Takao](http://0.gravatar.com/avatar/0680ae0d795607a6d9d7fb24698710bd?size=200)
+
+Matsue.rb発起人。Ruby、MacRubyコミッター。島根県松江市在住。SIer。
+
+* [Twitter @takaokouji](http://twitter.com/takaokouji) 
