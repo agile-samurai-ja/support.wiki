@@ -21,7 +21,7 @@ AgilityPointを使っての藩決め。
 
 #### 高尾藩
 
-<a href="http://www.flickr.com/photos/javubax/6520193515/" title="IMG_0363 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7032/6520193515_ea43c43c03.jpg" width="500" height="375" alt="IMG_0363"></a>
+<a href="http://www.flickr.com/photos/javubax/6520193515/" title="IMG_0363 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7032/6520193515_ea43c43c03.jpg" width="500" height="375" alt="IMG_0363"></a>  
 <a href="http://www.flickr.com/photos/javubax/6520193595/" title="IMG_0374 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7164/6520193595_4437ac0c48.jpg" width="375" height="500" alt="IMG_0374"></a>
 <a href="http://www.flickr.com/photos/javubax/6520193713/" title="IMG_0375 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7148/6520193713_8d353e3e81.jpg" width="500" height="375" alt="IMG_0375"></a>
 
