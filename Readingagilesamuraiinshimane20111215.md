@@ -12,7 +12,7 @@ AgilityPointを使っての藩決め。
 
 #### オシム藩
 
-2.3と2.4
+* 2.3と2.4  
 <a href="http://www.flickr.com/photos/javubax/6520189269/" title="IMG_0361 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7164/6520189269_56c0b2871d.jpg" width="500" height="375" alt="IMG_0361"></a>
 <a href="http://www.flickr.com/photos/javubax/6520188841/" title=". by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7145/6520188841_9dd48d4042.jpg" width="375" height="500" alt="."></a>
 
