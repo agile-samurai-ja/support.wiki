@@ -12,9 +12,11 @@ AgilityPointを使っての藩決め。
 
 #### オシム藩
 
+2.3と2.4
 <a href="http://www.flickr.com/photos/javubax/6520189269/" title="IMG_0361 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7164/6520189269_56c0b2871d.jpg" width="500" height="375" alt="IMG_0361"></a>
 <a href="http://www.flickr.com/photos/javubax/6520188841/" title=". by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7145/6520188841_9dd48d4042.jpg" width="375" height="500" alt="."></a>
 
+3章
 <a href="http://www.flickr.com/photos/javubax/6520188963/" title="IMG_0385 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7013/6520188963_43693b7cd6.jpg" width="500" height="375" alt="IMG_0385"></a>
 <a href="http://www.flickr.com/photos/javubax/6520189047/" title="IMG_0407 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7172/6520189047_a3f155b5c6.jpg" width="500" height="375" alt="IMG_0407"></a>
 <a href="http://www.flickr.com/photos/javubax/6520189151/" title="IMG_0408 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7008/6520189151_1d049685cb.jpg" width="500" height="375" alt="IMG_0408"></a>
@@ -26,7 +28,7 @@ AgilityPointを使っての藩決め。
 <a href="http://www.flickr.com/photos/javubax/6520193713/" title="IMG_0375 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7148/6520193713_8d353e3e81.jpg" width="500" height="375" alt="IMG_0375"></a>
 
 
-<a href="http://www.flickr.com/photos/javubax/6520193851/" title="IMG_0393 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7167/6520193851_41f0aac81a.jpg" width="500" height="375" alt="IMG_0393"></a>
+<a href="http://www.flickr.com/photos/javubax/6520193851/" title="IMG_0393 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7167/6520193851_41f0aac81a.jpg" width="500" height="375" alt="IMG_0393"></a>  
 <a href="http://www.flickr.com/photos/javubax/6520193987/" title="IMG_0410 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7010/6520193987_9a4db88b8f.jpg" width="375" height="500" alt="IMG_0410"></a>
 <a href="http://www.flickr.com/photos/javubax/6520194093/" title="IMG_0411 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7018/6520194093_9a10f3d798.jpg" width="375" height="500" alt="IMG_0411"></a>
 
