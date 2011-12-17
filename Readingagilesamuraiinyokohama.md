@@ -66,6 +66,7 @@
 </table>
 
 ### 【参加者一覧(ポジションペーパー)】
+参加者は下記をポジションペーパーとして、自己紹介や参加の目的など、ポジションペーパーを記載してください。
 <table>
 <tr>
 <th>名前</th>
@@ -74,3 +75,12 @@
 <th>紹介文など</th>
 </tr>
 
+<!-- user:xxxxx -->
+<tr>
+<td><img src="https://twimg0-a.akamaihd.net/profile_images/894210518/____.jpg" width="200px" /></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+</table>
