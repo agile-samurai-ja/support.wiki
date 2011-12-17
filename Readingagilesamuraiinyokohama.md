@@ -30,7 +30,7 @@
 <table>
 <tr>
 <th>No.</th>
-<th>実施年月日</th>
+<th>開催日</th>
 <th>種類</th>
 <th>告知</th>
 <th>詳細</th>
