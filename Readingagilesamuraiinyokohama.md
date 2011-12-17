@@ -75,6 +75,30 @@
 <th>紹介文など</th>
 </tr>
 
+<!-- user:@xxxxxxxx -->
+<tr>
+<td><strong>xxxxxxxx</strong></td><!-- 名前 -->
+<td><img src="" width="80px" /><br /><a href="https://twitter.com/#!/xxxxxxxx" target="_blank">@xxxxxxxx</a></td><!-- TwitterID -->
+<td><a href="xxxxxxxx" target="_blank">xxxxxxxx</a></td><!-- URL-->
+<td></td><!-- 紹介文 -->
+</tr>
+
+<!-- user:@xxxxxxxx -->
+<tr>
+<td><strong>xxxxxxxx</strong></td><!-- 名前 -->
+<td><img src="" width="80px" /><br /><a href="https://twitter.com/#!/xxxxxxxx" target="_blank">@xxxxxxxx</a></td><!-- TwitterID -->
+<td><a href="xxxxxxxx" target="_blank">xxxxxxxx</a></td><!-- URL-->
+<td></td><!-- 紹介文 -->
+</tr>
+
+<!-- user:@xxxxxxxx -->
+<tr>
+<td><strong>xxxxxxxx</strong></td><!-- 名前 -->
+<td><img src="" width="80px" /><br /><a href="https://twitter.com/#!/xxxxxxxx" target="_blank">@xxxxxxxx</a></td><!-- TwitterID -->
+<td><a href="xxxxxxxx" target="_blank">xxxxxxxx</a></td><!-- URL-->
+<td></td><!-- 紹介文 -->
+</tr>
+
 <!-- user:@shinyaa31 -->
 <tr>
 <td><strong>しんや</strong></td><!-- 名前 -->
