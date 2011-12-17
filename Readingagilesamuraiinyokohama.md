@@ -1,4 +1,4 @@
-[←AgilesamuraiDojo](https://github.com/agile-samurai-ja/support/wiki/AgilesamuraiDojo)
+[←[AgilesamuraiDojo]へ戻る](https://github.com/agile-samurai-ja/support/wiki/AgilesamuraiDojo)
 
 # _**アジャイルサムライ読書会 横浜道場**_
 
