@@ -1,6 +1,6 @@
-<h2><span style="text-decoration:underline;">アジャイルサムライ読書会 横浜道場</span></h2>
+<strong>アジャイルサムライ読書会 横浜道場</strong>
 
-Coming Soon...
+<img src="http://pec-ts.photo-web.cc/oldhp/wallpaper/yokohama-2_std.jpg" width="700" />
 
 
 ### 開催趣旨
