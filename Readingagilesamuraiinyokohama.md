@@ -66,5 +66,11 @@
 </table>
 
 ### 【参加者一覧(ポジションペーパー)】
+<table>
+<tr>
+<th>名前</th>
+<th>Twitter</th>
+<th>URL</th>
+<th>紹介文など</th>
+</tr>
 
-<http://technetium.matrix.jp/markdown.html>
