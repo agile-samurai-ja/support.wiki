@@ -61,6 +61,7 @@
 <td>ワークショップ</td>
 <td></td>
 <td></td>
+<td></td>
 </tr>
 
 </table>
