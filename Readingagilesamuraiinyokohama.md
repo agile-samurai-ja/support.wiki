@@ -75,10 +75,10 @@
 <th>紹介文など</th>
 </tr>
 
-<!-- user:xxxxx -->
+<!-- user:@shinyaa31 -->
 <tr>
 <td><img src="https://twimg0-a.akamaihd.net/profile_images/894210518/____.jpg" width="80px" /></td>
-<td></td>
+<td>[@shinyaa31](https://twitter.com/#!/shinyaa31)</td>
 <td></td>
 <td></td>
 </tr>
