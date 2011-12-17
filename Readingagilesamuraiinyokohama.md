@@ -108,12 +108,10 @@
 </tr>
 
 <!-- user:@shinyaa31 -->
-<!--
-<tr>
-<td><strong>しんや</strong></td><!-- 名前 -->
-<td><img src="https://twimg0-a.akamaihd.net/profile_images/894210518/____.jpg" width="80px" /><br /><a href="https://twitter.com/#!/shinyaa31" target="_blank">@shinyaa31</a></td><!-- TwitterID -->
-<td><a href="http://d.hatena.ne.jp/absj31/" target="_blank">Shinya’s Daily Report</a></td><!-- URL-->
-<td></td><!-- 紹介文 -->
-</tr>
--->
+<!--<tr>-->
+<!--<td><strong>しんや</strong></td>--><!-- 名前 -->
+<!--<td><img src="https://twimg0-a.akamaihd.net/profile_images/894210518/____.jpg" width="80px" /><br /><a href="https://twitter.com/#!/shinyaa31" target="_blank">@shinyaa31</a></td>--><!-- TwitterID -->
+<!--<td><a href="http://d.hatena.ne.jp/absj31/" target="_blank">Shinya’s Daily Report</a></td>--><!-- URL-->
+<!--<td></td>--><!-- 紹介文 -->
+<!--</tr>-->
 </table>
