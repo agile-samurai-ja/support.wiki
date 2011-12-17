@@ -77,7 +77,7 @@
 
 <!-- user:xxxxx -->
 <tr>
-<td><img src="https://twimg0-a.akamaihd.net/profile_images/894210518/____.jpg" width="100px" /></td>
+<td><img src="https://twimg0-a.akamaihd.net/profile_images/894210518/____.jpg" width="50px" /></td>
 <td></td>
 <td></td>
 <td></td>
