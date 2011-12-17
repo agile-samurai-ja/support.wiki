@@ -79,7 +79,7 @@
 <tr>
 <td><img src="https://twimg0-a.akamaihd.net/profile_images/894210518/____.jpg" width="80px" /></td>
 <td><a href="https://twitter.com/#!/shinyaa31" target="_blank">@shinyaa31</a></td>
-<td></td>
+<td><a href="http://d.hatena.ne.jp/absj31/" target="_blank">Shinya’s Daily Report</a></td>
 <td></td>
 </tr>
 
