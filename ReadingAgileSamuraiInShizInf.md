@@ -23,3 +23,5 @@
 [アジャイルサムライ実践読書会#1のスライド](http://www.slideshare.net/kiwofusi/1-10663766)に書かれたメールアドレスをご利用ください。
 
 ## メンバー紹介
+###きをふし([@kiwofusi](http://twitter.com/kiwofusi))
+主催
