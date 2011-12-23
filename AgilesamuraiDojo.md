@@ -22,6 +22,7 @@
 * [[ReadingAgileSamuraiInAteam]] ... エイチームでの読書会
 * [[ReadingAgileSamuraiShinjuku]] ... 新宿道場での読書会
 * [[ReadingAgileSamuraiInYokohama]] ... 横浜道場での読書会
+* [[ReadingAgileSamuraiInShizInf]] ... 静岡大学での読書会
 
 
 ### 書籍を購入するなら
