@@ -11,6 +11,7 @@
 ---|---|---
 2011年12月21日（水）18時|[[ReadingAgileSamuraiInShizInf0]]|説明会＆運営会議#0
 2011年12月22日（木）18時|[[ReadingAgileSamuraiInShizInf1]]|顔合わせ＆運営会議#1
+2011年12月27日（火）18時|[[ReadingAgileSamuraiInShizInf2]]|インセプションデッキ
 
 ## Q&A
 ### 学外の者ですが、参加できますか？
