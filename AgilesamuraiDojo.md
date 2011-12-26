@@ -24,6 +24,14 @@
 * [[ReadingAgileSamuraiInYokohama]] ... 横浜道場での読書会
 * [[ReadingAgileSamuraiInShizInf]] ... 静岡大学での読書会
 
+### 道場一覧情報(Google Maps)
+
+* [住所の入力で複数の場所を地図に表示 | BatchGeo](http://www.batchgeo.com/jp/) を利用して作成しました。(下記画像クリックでMapに遷移します)  
+* [[ReadingAgileSamuraiDojoAddresses]]：下記Map作成用の住所一覧です。道場追加の際には反映宜しくお願いします。
+<a href="http://www.batchgeo.com/map/e4914af7303354abcd1908f5c4337f2c"><img src="http://cdn-ak.f.st-hatena.com/images/fotolife/a/absj31/20111226/20111226224237.jpg" width="650" alt="2011.12.26 updated"/></a>  
+
+
+
 
 ### 書籍を購入するなら
 
