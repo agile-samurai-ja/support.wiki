@@ -4,6 +4,8 @@
 ) ← done!!
 * [第３回 2011/12/02(金)　19:00〜21:00 　定員１２名](http://kokucheese.com/event/index/20335/) 
 * [第４回 2011/12/16(金)　19:00〜21:00 　定員１２名](http://kokucheese.com/event/index/22558/)
+* [第５回 2011/01/06(金)　19:00〜21:00 　定員１２名](http://kokucheese.com/event/index/24381/)
+* [第６回 2011/01/20(金)　19:00〜21:00 　定員１２名](http://kokucheese.com/event/index/24382/)
 	
 	* 以降決まり次第更新（全５回を予定）
 
