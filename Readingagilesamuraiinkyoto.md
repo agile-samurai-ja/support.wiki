@@ -28,3 +28,5 @@
 * [第三回](アジャイルサムライ読書会-in-京都-第三回--インセプションデッキ・ワークショップ)
 * 第4回
     * [＠PosaueのBlogにまとめました](http://d.hatena.ne.jp/posaunehm/20120102)
+* 第5回
+    * [＠PosaueのBlogにまとめました](http://d.hatena.ne.jp/posaunehm/20120106/1325864542)
