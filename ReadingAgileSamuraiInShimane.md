@@ -58,8 +58,7 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 ### takenory (Takenori Takaki)
 ![takenory](http://ja.gravatar.com/userimage/20244474/49b5a542a568c89ce4a57782979aa2ca.jpg?size=200)
 
-* [about.me Takenori Takaki](aboute.me/takenory)
-* [Github takenory](https://github.com/takenory)
+* [Twitter @takenory](http://twitter.com/takenory) 
 
 ### gokitagawa (Go Kitagawa)
 ![go kitagawa](http://a2.twimg.com/profile_images/1118805678/image_reasonably_small.jpg)
