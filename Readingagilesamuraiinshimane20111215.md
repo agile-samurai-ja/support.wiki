@@ -16,7 +16,8 @@ AgilityPointを使っての藩決め。
 <a href="http://www.flickr.com/photos/javubax/6520189269/" title="IMG_0361 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7164/6520189269_56c0b2871d.jpg" width="500" height="375" alt="IMG_0361"></a>
 <a href="http://www.flickr.com/photos/javubax/6520188841/" title=". by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7145/6520188841_9dd48d4042.jpg" width="375" height="500" alt="."></a>
 
-* Agileな顧客になってもらう為には問題領域の専門家であり、また導入するプロダクトによって大きな恩恵を得られる人が望ましい。つまり、当事者意識の強い人。
+* Agileな顧客になってもらう為には問題領域の専門家であり、また導入するプロダクトによって大きな恩恵を得られる人が望ましい。
+つまり、当事者意識の強い人。
 
 * 3章  
 <a href="http://www.flickr.com/photos/javubax/6520188963/" title="IMG_0385 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7013/6520188963_43693b7cd6.jpg" width="500" height="375" alt="IMG_0385"></a>
