@@ -1,7 +1,7 @@
 　[[Home]] / [[AgilesamuraiDojo]] / [[ReadingAgileSamuraiInAkitam]] / [[Readingagilesamuraiinakitam20111207]]
 
 # アジャイルサムライ読書会 in Akita.m 第3回  
-======================================
+
 日時: 2011年11月11日 14:30-16:30  
 場所: 米カフェ  
 参加者: 5名  
