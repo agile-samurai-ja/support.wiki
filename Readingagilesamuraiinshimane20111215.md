@@ -24,11 +24,24 @@ AgilityPointを使っての藩決め。
 <a href="http://www.flickr.com/photos/javubax/6520188841/" title=". by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7145/6520188841_9dd48d4042.jpg" width="375" height="500" alt="."></a>
 
 ----
-* 3章  
+* 3章
+    * 認識を合わせることの重要性
+        * やならいことリストを作ったら衝突が送るが、衝突を起こすならなるべく早いうちに起こして、解決した上で前に進もう。
+        * 合意形成
+        * 解決案を描く
+        * 後戻りがきかない
+        * 手ごわい質問は先に済ませておこう。覚悟が必要。面白くないことを言われる。衝突を生むような質問は先に済ませる。
+        * お客さんからするとこんなものを作る意味が分からない
+
+    * 手ごわい質問ってできるものなのか？
+        * やっておかないとそのプロジェクトが延々と終わらなかったり、要望を満たすことができなかったりする。手ごわい質問をする目的を共有しておくと、進めやすいと思います。目的を共有していないと、自分達の開発コストを削りたいからじゃないかと疑われてしまう。
+    * 受託開発だとお客さんの為と言えるか、社内のプロジェクトだと言いにくいですね。
+
 <a href="http://www.flickr.com/photos/javubax/6520188963/" title="IMG_0385 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7013/6520188963_43693b7cd6.jpg" width="500" height="375" alt="IMG_0385"></a>
 <a href="http://www.flickr.com/photos/javubax/6520189047/" title="IMG_0407 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7172/6520189047_a3f155b5c6.jpg" width="500" height="375" alt="IMG_0407"></a>
 <a href="http://www.flickr.com/photos/javubax/6520189151/" title="IMG_0408 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7008/6520189151_1d049685cb.jpg" width="500" height="375" alt="IMG_0408"></a>
 
+----
 #### 高尾藩
 * 2.3と2.4
     * 如何にお客さんを巻き込むかが課題でその解決方法
@@ -52,11 +65,29 @@ AgilityPointを使っての藩決め。
 <a href="http://www.flickr.com/photos/javubax/6520193713/" title="IMG_0375 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7148/6520193713_8d353e3e81.jpg" width="500" height="375" alt="IMG_0375"></a>
 
 ----
+* 3章
+    * インセプションデッキについて
+        * パッケージデザインは経験したことがある方がいた。
+        * パッケージデザインを作ることで、関係者がプロダクトに対して愛着やモチベーションが湧く
+        * 手ごわい質問は途中でもできる。信頼貯金を貯めておいて切り崩しながら…。
+        * 本に書かれているような手ごわい質問は手ごわくない。当たり前の質問。
+        * やらないことリストを仕様書に書くというルールを決めているプロジェクトもある
+
 <a href="http://www.flickr.com/photos/javubax/6520193851/" title="IMG_0393 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7167/6520193851_41f0aac81a.jpg" width="500" height="375" alt="IMG_0393"></a>  
 <a href="http://www.flickr.com/photos/javubax/6520193987/" title="IMG_0410 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7010/6520193987_9a4db88b8f.jpg" width="375" height="500" alt="IMG_0410"></a>
 <a href="http://www.flickr.com/photos/javubax/6520194093/" title="IMG_0411 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7018/6520194093_9a10f3d798.jpg" width="375" height="500" alt="IMG_0411"></a>
 
+----
 #### 板垣藩
+* 3章
+    * バスに乗せるということ
+        * 同じゴールに向かって
+        * 目的をひとつにするということだと解釈しました。
+        * 参加の気持ちを一致させる
+    * 手ごわい質問
+        * ほんとにできるのだろうか
+    * やらないことリスト
+        * 上流の状態でできるといいね。営業は「何でもできます」と言ってしまいがち…。
 
 <a href="http://www.flickr.com/photos/javubax/6520196425/" title="IMG_0402 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7026/6520196425_45d33cb9a9.jpg" width="500" height="375" alt="IMG_0402"></a>
 <a href="http://www.flickr.com/photos/javubax/6520196523/" title="IMG_0413 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7001/6520196523_816bac101b.jpg" width="375" height="500" alt="IMG_0413"></a>
