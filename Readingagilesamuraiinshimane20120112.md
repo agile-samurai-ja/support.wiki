@@ -126,4 +126,4 @@
 ### SAPA ~ ShimaneAgilityPointAverage ~
 12.3 → 第4回読書会 → 13.3
 
-← [[Readingagilesamuraiinshimane20111215]] [[Readingagilesamuraiinshimane20120126]] →
+[[Readingagilesamuraiinshimane20111215]] ← → [[Readingagilesamuraiinshimane20120126]]
