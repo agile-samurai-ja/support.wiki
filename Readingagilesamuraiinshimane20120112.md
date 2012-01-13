@@ -23,22 +23,17 @@
     * 大きな意味での「何のために」を忘れないため
     * 現場の人の気持ちを理解することを忘れないため
     * 一方でコストや時間的にそばに行きたくても行けないこともあるよね
-
 * エレベーターピッチ
     * 端的に説明できるようにする
         * お客さんと自分達の間で、ある物事を指していても、ほんとにあっているのか？歩調が合わなくなることもある
-
 * パッケージデザイン
     * 分かりにくい効果の時はどうしよう
         * RubyとかAgileとかって割と分かりにくい概念なので、時には誇張も必要だよね
-
 * やらないことリストをつくる
     * 後で決めるリストが多すぎる場合はどうメンテしよう
     * 後で決めるにしても期限をきめよう
-
 * ご近所さんを探せ
     * 本人の意識、率先していろんなつながりを見つけて行く気持ちが大事
-
 * RubyとかAgileとかってフィーチャーなのかもしれない
     * 人によって説明を使い分ける
     * Rubyを使うことが目的だろうか…。
@@ -47,7 +42,16 @@
 
 ##### 第5章 5.1 - 5.3
 
-
+* 解決案
+    * 認識の共有
+    * 色々な解決策があると思うが、それを共有する方法を明確にしておく必要があるのでは
+* 良いチームメイトを集めるには
+    * 母数が大きい企業は選択の余地があり自由度が高いが小規模な企業だとどうすんだろう。現実的には決められたメンバーでスタートするだろう
+* それぞれが思っているリスク、不安に思っていることを共有するだけでも違うが、リスクの度合いについても話し合おう。また、リスクに対しての責任者も決めておこう
+* 期間ありきで考えると取捨選択もしやすいだろう
+* 対応責任者とは？リスクの度合いを決める人？対応する人？
+    * 責任者を決めておいた方が進めやすい
+* リスクの重要度は顧客に与える影響度で決めるべき。そのプロセスが知りたい
 
 <a href="http://www.flickr.com/photos/javubax/6685000505/" title="IMG_0052 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7021/6685000505_45e2d865e3_m.jpg" width="240" height="180" alt="IMG_0052"></a> <a href="http://www.flickr.com/photos/javubax/6685002217/" title="IMG_0060 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7031/6685002217_8ba7638e69_m.jpg" width="180" height="240" alt="IMG_0060"></a> <a href="http://www.flickr.com/photos/javubax/6685002953/" title="IMG_0061 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7024/6685002953_8d616b2717_m.jpg" width="180" height="240" alt="IMG_0061"></a>
 
@@ -59,19 +63,15 @@
 * 現場で確かめる、感じることが大事
 * 司令官ってだれだろう
     * 顧客の意思決定をする人
-
 * スポンサーって面白いね
     * 我々技術者が技術を練磨するためにお金を出してもらえるそういう考え方もできますね
-
 * 名前やパッケージデザインを作ることで、プロダクトに命が吹き込まれる。そして、愛着が湧く
-
 * 石の絵が面白い
     * 言いたいことを端的に表している
     * やること
         * 整理されている→きれいに積んである石
     * やらないこと
         * 整理されていない→散らばっている石
-
 * ご近所さん
     * 顔が分からないと話にくいので挨拶から始めよう
 
@@ -79,9 +79,10 @@
 
 ##### 第5章 5.1 - 5.3
 
-* だ
-    * 中
-        * 小
+* 4章はなぜ、5章はどうやって の内容だと思う
+* 確かめるんだ！はいい言葉。能動的。
+* 大きな金槌の話
+    * そうなんだけど、チームのメンバーが決まったらアーキテクチャが決めるということ。この会社を選んだからにはRubyでいくんだと解釈すること。それでいいと思う。アーキテクチャーは俗人的なものだと理解する。
 
 <a href="http://www.flickr.com/photos/javubax/6684882081/" title="IMG_0055 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7163/6684882081_5d7dd6a737_m.jpg" width="240" height="180" alt="IMG_0055"></a> <a href="http://www.flickr.com/photos/javubax/6684883703/" title="IMG_0063 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7008/6684883703_ab61237131_m.jpg" width="240" height="180" alt="IMG_0063"></a> <a href="http://www.flickr.com/photos/javubax/6684884739/" title="IMG_0064 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7155/6684884739_afccd77208_m.jpg" width="240" height="180" alt="IMG_0064"></a>
 
@@ -95,7 +96,6 @@
         * お客さんに近づくことができる。
     * やらないことリスト
         *なぜを知ることでやらないことリストを作りやすくなる
-
 * フィーチャーの効能
     * 機能を説明した方がインパクトがある場合もあるのではないか。
     * 説明する相手にもよる
@@ -104,9 +104,10 @@
 
 ##### 第5章 5.1 - 5.3
 
-* 大
-    * 中
-        * 小
+* 小さく考える事
+    * しばりがある位が良い
+        * 時間が短いとプロダクトがイメージしやすくなる
+        * 時間が限られているとやるやらないを精査する目が養われる
 
 <a href="http://www.flickr.com/photos/javubax/6684816997/" title="IMG_0058 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7025/6684816997_06a84c7005_m.jpg" width="240" height="180" alt="IMG_0058"></a> <a href="http://www.flickr.com/photos/javubax/6684817987/" title="IMG_0066 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7159/6684817987_40035a7a79_m.jpg" width="240" height="180" alt="IMG_0066"></a> <a href="http://www.flickr.com/photos/javubax/6684818935/" title="IMG_0067 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7012/6684818935_b0c96da82d_m.jpg" width="240" height="180" alt="IMG_0067"></a>
 ### 発起人ふりかえり
