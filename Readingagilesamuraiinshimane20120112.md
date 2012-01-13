@@ -1,8 +1,6 @@
 ← [[Readingagilesamuraiinshimane]]
 
-### アイスブレイク
-
-#### 島根のアジャイル<strike>女子</strike>女志
+### 島根のアジャイル女志 初LT登壇！
 
 ### 第3回読書会ふりかえり
 
