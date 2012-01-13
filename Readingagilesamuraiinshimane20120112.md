@@ -47,6 +47,15 @@
 
 ##### 第5章 5.1 - 5.3
 
+
+
+<a href="http://www.flickr.com/photos/javubax/6685000505/" title="IMG_0052 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7021/6685000505_45e2d865e3_m.jpg" width="240" height="180" alt="IMG_0052"></a> <a href="http://www.flickr.com/photos/javubax/6685002217/" title="IMG_0060 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7031/6685002217_8ba7638e69_m.jpg" width="180" height="240" alt="IMG_0060"></a> <a href="http://www.flickr.com/photos/javubax/6685002953/" title="IMG_0061 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7024/6685002953_8d616b2717_m.jpg" width="180" height="240" alt="IMG_0061"></a>
+
+#### 脱獄藩
+<a href="http://www.flickr.com/photos/javubax/6684846629/" title="IMG_0027 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7157/6684846629_ed04af2fcf_m.jpg" width="240" height="180" alt="IMG_0027"></a>
+
+##### 第4章
+
 * 現場で確かめる、感じることが大事
 * 司令官ってだれだろう
     * 顧客の意思決定をする人
@@ -66,22 +75,11 @@
 * ご近所さん
     * 顔が分からないと話にくいので挨拶から始めよう
 
-<a href="http://www.flickr.com/photos/javubax/6685000505/" title="IMG_0052 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7021/6685000505_45e2d865e3_m.jpg" width="240" height="180" alt="IMG_0052"></a> <a href="http://www.flickr.com/photos/javubax/6685002217/" title="IMG_0060 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7031/6685002217_8ba7638e69_m.jpg" width="180" height="240" alt="IMG_0060"></a> <a href="http://www.flickr.com/photos/javubax/6685002953/" title="IMG_0061 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7024/6685002953_8d616b2717_m.jpg" width="180" height="240" alt="IMG_0061"></a>
-
-#### 脱獄藩
-<a href="http://www.flickr.com/photos/javubax/6684846629/" title="IMG_0027 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7157/6684846629_ed04af2fcf_m.jpg" width="240" height="180" alt="IMG_0027"></a>
-
-##### 第4章
-
-* 大
-    * 中
-        * 小
-
 <a href="http://www.flickr.com/photos/javubax/6684848305/" title="IMG_0035 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7014/6684848305_1fd21e5c6a_m.jpg" width="240" height="180" alt="IMG_0035"></a> <a href="http://www.flickr.com/photos/javubax/6684878685/" title="IMG_0045 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7021/6684878685_e4b3086c6d_m.jpg" width="240" height="180" alt="IMG_0045"></a> <a href="http://www.flickr.com/photos/javubax/6684879785/" title="IMG_0046 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7150/6684879785_a391826a3a_m.jpg" width="240" height="180" alt="IMG_0046"></a>
 
 ##### 第5章 5.1 - 5.3
 
-* 大
+* だ
     * 中
         * 小
 
@@ -92,9 +90,15 @@
 
 ##### 第4章
 
-* 大
-    * 中
-        * 小
+* 良かったこと
+    * 自分自身が現場で確かめる
+        * お客さんに近づくことができる。
+    * やらないことリスト
+        *なぜを知ることでやらないことリストを作りやすくなる
+
+* フィーチャーの効能
+    * 機能を説明した方がインパクトがある場合もあるのではないか。
+    * 説明する相手にもよる
 
 <a href="http://www.flickr.com/photos/javubax/6684812411/" title="IMG_0037 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7018/6684812411_9911525f9a_m.jpg" width="240" height="180" alt="IMG_0037"></a> <a href="http://www.flickr.com/photos/javubax/6684814195/" title="IMG_0048 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7032/6684814195_e7d185636a_m.jpg" width="180" height="240" alt="IMG_0048"></a> <a href="http://www.flickr.com/photos/javubax/6684815081/" title="IMG_0049 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7023/6684815081_930f634f84_m.jpg" width="180" height="240" alt="IMG_0049"></a>
 
