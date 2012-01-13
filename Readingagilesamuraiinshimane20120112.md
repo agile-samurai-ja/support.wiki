@@ -19,9 +19,29 @@
 
 ##### 第4章
 
-* 大
-    * 中
-        * 小
+* 我々はなぜここにいるのか
+    * 大きな意味での「何のために」を忘れないため
+    * 現場の人の気持ちを理解することを忘れないため
+    * 一方でコストや時間的にそばに行きたくても行けないこともあるよね
+
+* エレベーターピッチ
+    * 端的に説明できるようにする
+        * お客さんと自分達の間で、ある物事を指していても、ほんとにあっているのか？歩調が合わなくなることもある
+
+* パッケージデザイン
+    * 分かりにくい効果の時はどうしよう
+        * RubyとかAgileとかって割と分かりにくい概念なので、時には誇張も必要だよね
+
+* やらないことリストをつくる
+    * 後で決めるリストが多すぎる場合はどうメンテしよう
+    * 後で決めるにしても期限をきめよう
+
+* ご近所さんを探せ
+    * 本人の意識、率先していろんなつながりを見つけて行く気持ちが大事
+
+* RubyとかAgileとかってフィーチャーなのかもしれない
+    * 人によって説明を使い分ける
+    * Rubyを使うことが目的だろうか…。
 
 <a href="http://www.flickr.com/photos/javubax/6684996315/" title="IMG_0032 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7165/6684996315_e4f471b5d1_m.jpg" width="240" height="180" alt="IMG_0032"></a> <a href="http://www.flickr.com/photos/javubax/6684997981/" title="IMG_0041 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7145/6684997981_2a023dfea9_m.jpg" width="180" height="240" alt="IMG_0041"></a> <a href="http://www.flickr.com/photos/javubax/6684998705/" title="IMG_0042 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7004/6684998705_8272f6e709_m.jpg" width="180" height="240" alt="IMG_0042"></a>
 
