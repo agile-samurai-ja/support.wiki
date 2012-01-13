@@ -148,3 +148,5 @@ AgilityPointを使っての藩決め。
 
 ### SAPA ~ ShimaneAgilityPointAverage ~
 13.5 → 第3回読書会 → 19.4
+
+[[Readingagilesamuraiinshimane20111201]] ← → [[Readingagilesamuraiinshimane20120126]]
