@@ -3,7 +3,7 @@
 # 第1回(2012/01/17)
 
 <div style="background-color:#0f0f0f;"></div>
-## _*【開催概要】*_ 
+## _【開催概要】_ 
 　<a href="http://kokucheese.com/event/index/24571/" target="_blank">1月17日 アジャイルサムライ読書会 横浜道場 第1回</a>
 
 ## ＜ワールドカフェで扱うテーマについて＞
