@@ -1,5 +1,6 @@
 [←[横浜道場TOP]へ戻る](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama)
 
+<div style="border:1px solid black;">第1回(2012/01/17)</a>
 # _*第1回(2012/01/17)*_ 
 
 
