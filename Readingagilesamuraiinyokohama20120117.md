@@ -43,8 +43,21 @@
 
 
 
+## 【ふりかえり(KPT)】
+
+
 ## 【ギャラリー】
 
 
 
 ## 【ブログ・レポート等】
+### つぶやきまとめ
+- [アジャイルサムライ読書会 横浜道場 Vol.1 #agilesamurai #横浜道場 - Togetter](http://togetter.com/li/225109)
+- [第1回 アジャイルサムライ読書会 #横浜道場 - Yukarin'Note](https://yukar.in/note/ckFpYM)
+
+[←[横浜道場TOP]へ戻る](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama)
+
+### 参戦ブログ
+--<span style="font-weight:bold;">[http://d.hatena.ne.jp/takubon/20120117/p1:title=第一回が無事終了しました。 - 起きている時間は１８時間かも]</span>
+--<span style="font-weight:bold;">[http://fakestarbaby.hatenablog.com/entry/2012/01/18/113428:title=アジャイルサムライ横浜道場に参加した！ - SCRABBLE NOTE]</span>
+--<span style="font-weight:bold;">[http://d.hatena.ne.jp/grimrose/20120118/1326893909:title=アジャイルサムライ読書会に参加してきました #agilesamurai #横浜道場 - grimroseの日記]</span>
