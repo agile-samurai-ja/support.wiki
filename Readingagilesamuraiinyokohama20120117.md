@@ -51,13 +51,14 @@
 
 
 ## 【ブログ・レポート等】
+※情報は随時追加していきます。参加者の皆さんも『書いたよ！』『見つけたよ！』ってのがあればご自由に更新してください。
 ### つぶやきまとめ
 - [アジャイルサムライ読書会 横浜道場 Vol.1 #agilesamurai #横浜道場 - Togetter](http://togetter.com/li/225109)
 - [第1回 アジャイルサムライ読書会 #横浜道場 - Yukarin'Note](https://yukar.in/note/ckFpYM)
 
-[←[横浜道場TOP]へ戻る](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama)
 
 ### 参戦ブログ
---<span style="font-weight:bold;">[http://d.hatena.ne.jp/takubon/20120117/p1:title=第一回が無事終了しました。 - 起きている時間は１８時間かも]</span>
---<span style="font-weight:bold;">[http://fakestarbaby.hatenablog.com/entry/2012/01/18/113428:title=アジャイルサムライ横浜道場に参加した！ - SCRABBLE NOTE]</span>
---<span style="font-weight:bold;">[http://d.hatena.ne.jp/grimrose/20120118/1326893909:title=アジャイルサムライ読書会に参加してきました #agilesamurai #横浜道場 - grimroseの日記]</span>
+- [第一回が無事終了しました。 - 起きている時間は１８時間かも](http://d.hatena.ne.jp/takubon/20120117/p1)
+- [アジャイルサムライ横浜道場に参加した！ - SCRABBLE NOTE](http://fakestarbaby.hatenablog.com/entry/2012/01/18/113428)
+- [アジャイルサムライ読書会に参加してきました #agilesamurai #横浜道場 - grimroseの日記](http://d.hatena.ne.jp/grimrose/20120118/1326893909)
+- [アジャイルサムライ読書会(横浜道場) 第1回に参加してきた #agilesamurai #横浜道場 - Shinya’s Daily Report](http://d.hatena.ne.jp/absj31/20120117/1326840687)
