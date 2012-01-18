@@ -44,6 +44,16 @@
 
 
 ## 【ふりかえり(KPT)】
+<img src="http://cdn-ak.f.st-hatena.com/images/fotolife/a/absj31/20120117/20120117215803.jpg">
+
+### K(Keep)
+<img src="http://cdn-ak.f.st-hatena.com/images/fotolife/a/absj31/20120117/20120117220010.jpg?1326920580">
+
+### P(Problem)
+<img src="http://cdn-ak.f.st-hatena.com/images/fotolife/a/absj31/20120117/20120117220046.jpg?1326920612">
+
+### T(Try)
+<img src="http://cdn-ak.f.st-hatena.com/images/fotolife/a/absj31/20120117/20120117220110.jpg?1326920627">
 
 
 ## 【ギャラリー】
