@@ -48,6 +48,7 @@
 
 ### K(Keep)
 <img src="http://cdn-ak.f.st-hatena.com/images/fotolife/a/absj31/20120117/20120117220010.jpg?1326920580">
+
 - 開場ありがとうございます！ 
 - 横浜開催ありがたい。 
 - やっぱり横浜が良い。 
