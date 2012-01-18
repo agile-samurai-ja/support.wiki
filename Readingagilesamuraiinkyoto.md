@@ -30,3 +30,4 @@
     * [＠PosaueのBlogにまとめました](http://d.hatena.ne.jp/posaunehm/20120102)
 * 第5回
     * [＠PosaueのBlogにまとめました](http://d.hatena.ne.jp/posaunehm/20120106/1325864542)
+* 第6回
