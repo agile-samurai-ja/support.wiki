@@ -23,7 +23,9 @@ h2. +各回の開催に関して+
 
 |_. 開催 |_. 開催日 |_. 対象範囲 |_. 募集 |_. まとめ |
 | 第一回 |2011年11月29日|第I部| "ATNDでの募集ページ":http://atnd.org/events/21949 | [[ReadingAgileSamuraiInAteam20111129]]|
-| 第一回 |2011年12月20日|第II部| "ATNDでの募集ページ":http://atnd.org/events/23149 | [[ReadingAgileSamuraiInAteam20111220]]|
+| 第二回 |2011年12月20日|第II部| "ATNDでの募集ページ":http://atnd.org/events/23149 | [[ReadingAgileSamuraiInAteam20111220]]|
+| 第三回 |2012年2月9日|第III部(前半)| ATNDでの募集ページ | [[ReadingAgileSamuraiInAteam20120209]]|
+
 
 h2. +FAQ+
 
