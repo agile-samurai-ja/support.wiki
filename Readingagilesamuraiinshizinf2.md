@@ -33,6 +33,7 @@
 ### ふりかえり
 * 次回までに何をすべきか。
 * 反省（今日の良かったこと気がついたことやってみること）
+[http://cdn-ak.f.st-hatena.com/images/fotolife/k/kiwofusi/20111227/20111227203812.jpg](http://cdn-ak.f.st-hatena.com/images/fotolife/k/kiwofusi/20111227/20111227203812.jpg)
 
 ## その他メモ
 * 自分の「どんなSNSを作るか」の立場を明確にしたい
