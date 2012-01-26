@@ -11,16 +11,16 @@ Akita.m(開催地秋田)内で開催するアジャイルサムライの読書�
 
 
 ### 開催予定
-* 第5回 ：2012/2の何処かの水曜日
+* 第5回 ：2012/2/8(水) 14:00～  [[ReadingAgileSamuraiInAkitam20120208]]
     * 読書範囲  
         * 第7章 見積り:当てずっぽうの奥義
-    * 募集 : まだしていません  
+    * 募集 : [Akita.m 第30回(秋田県)](http://kokucheese.com/event/index/26677/)   
 
 ### 開催記録
 * 第4回 ：2012/1/11(水) 14:00～  [[ReadingAgileSamuraiInAkitam20120111]]
     * 読書範囲  
         * 第6章 ユーザーストーリーを集める
-    * 募集(終了しました) : [こちらで準備中](http://kokucheese.com/event/index/24866/)  
+    * 募集(終了しました) : [Akita.m 第29回(秋田県)](http://kokucheese.com/event/index/24866/)  
 * 第3回 ：2011/12/7(水) 14:00～  [[ReadingAgileSamuraiInAkitam20111207]]
     * 読書範囲  
         * 第5章 具現化させる  
