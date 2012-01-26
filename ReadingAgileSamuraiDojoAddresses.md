@@ -175,6 +175,14 @@
 <td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInShizInf</td>
 </tr>
 
+<tr>
+<td>岡山県岡山市北区西崎本町1-8</td>
+<td>岡山道場</td>
+<td></td>
+<td>地域道場</td>
+<td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInOkayama</td>
+</tr>
+
 </table>
 
  
