@@ -113,6 +113,8 @@ sousk3さんが第5回読書会についてまとめて下さいました！　[
 ### 発起人ふりかえり
 
 #### Keep
+<a href="http://www.flickr.com/photos/javubax/6815237033/" title=". by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7001/6815237033_d7433d7964_m.jpg" width="240" height="202" alt="."></a>
+
 * 時間を機械的に設定した。
     * 黙読は1ページ1分
     * 討論は1ページ1.5分
