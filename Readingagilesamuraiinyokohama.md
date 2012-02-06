@@ -57,7 +57,7 @@
 <tr>
 <td>1</td>
 <td>2012/01/17(火) 20:00～</td>
-<td rowspan="2">第1章 ざっくりわかるアジャイル開発<br />第2章 アジャイルチームのご紹介</td>
+<td rowspan="1">第1章 ざっくりわかるアジャイル開発<br />第2章 アジャイルチームのご紹介</td>
 <td>読書会</td>
 <td><a href="http://kokucheese.com/event/index/24571/">告知</a></td>
 <td><a href="https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117">詳細</a></td>
@@ -66,6 +66,7 @@
 <!-- No.2 2012/02/xx(火) -->
 <tr>
 <td>2</td>
+<td rowspan="1">第1章 ざっくりわかるアジャイル開発<br />第2章 アジャイルチームのご紹介</td>
 <td>2012/02/xx(火)</td>
 <td>ワークショップ</td>
 <td></td>
