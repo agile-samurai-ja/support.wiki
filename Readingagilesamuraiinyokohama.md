@@ -58,7 +58,7 @@
 <td>1</td>
 <td>2012/01/17(火) 20:00～</td>
 <td rowspan="1">第1章 ざっくりわかるアジャイル開発<br />第2章 アジャイルチームのご紹介</td>
-<td>読書会</td>
+<td>ワールドカフェ</td>
 <td><a href="http://kokucheese.com/event/index/24571/">告知</a></td>
 <td><a href="https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117">詳細</a></td>
 </tr>
@@ -68,7 +68,7 @@
 <td>2</td>
 <td>2012/02/23(木) 20:00～</td>
 <td rowspan="1">第1章 ざっくりわかるアジャイル開発</td>
-<td>読書会</td>
+<td>輪読＆ディスカッション</td>
 <td><a href="">告知</a></td>
 <td><a href="https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120223">詳細</a></td>
 </tr>
