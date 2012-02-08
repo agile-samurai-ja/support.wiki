@@ -69,7 +69,7 @@
 <td>2012/02/23(木) 20:00～</td>
 <td rowspan="1">第1章 ざっくりわかるアジャイル開発</td>
 <td>輪読＆ディスカッション</td>
-<td><a href="">告知</a></td>
+<td><a href="http://kokucheese.com/event/index/27269/">告知</a></td>
 <td><a href="https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120223">詳細</a></td>
 </tr>
 
