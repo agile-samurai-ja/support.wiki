@@ -48,9 +48,9 @@ sousk3さんが第5回読書会についてまとめて下さいました！　[
         * Face to Face 顔を見て話をすることと、図（絵）を交えて話をすると理解度が高まるだろう
         * それで全て理解できるわけではないが、会話をした感覚と図が残って入れば思い出せるよね。
 * ユーザーストーリーは誰が書くの？
-        * どちらでもいいよね。誰が書くかより何を書くかが重要！
-        * ビジネスの観点からユーザーストーリーを評価できないといけない。
-        * 「第４章：フィーチャーと効能」に繋がる
+    * どちらでもいいよね。誰が書くかより何を書くかが重要！
+    * ビジネスの観点からユーザーストーリーを評価できないといけない。
+    * 「第４章：フィーチャーと効能」に繋がる
 
 <a href="http://www.flickr.com/photos/javubax/6814740593/" title="P1000389 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7169/6814740593_9dcedc9216_m.jpg" width="240" height="180" alt="P1000389"></a>
 <a href="http://www.flickr.com/photos/javubax/6814741299/" title="P1000394 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7144/6814741299_ea140f0eaa_m.jpg" width="180" height="240" alt="P1000394"></a>
