@@ -90,4 +90,7 @@
 ### SAPA ~ ShimaneAgilityPointAverage ~
 19.2 → 第6回読書会 → 22.3
 
+### 今週の"彩鮮酒楽 やぁ"
+<a href="http://www.flickr.com/photos/javubax/6849300585/" title="P1000458 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7169/6849300585_8345d27403_z.jpg" width="640" height="480" alt="P1000458"></a>
+
 [[Readingagilesamuraiinshimane20120126]] ← → [[Readingagilesamuraiinshimane20120223]]
