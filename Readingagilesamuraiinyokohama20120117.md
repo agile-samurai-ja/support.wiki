@@ -180,4 +180,9 @@
 - [第一回が無事終了しました。 - 起きている時間は１８時間かも](http://d.hatena.ne.jp/takubon/20120117/p1)
 - [アジャイルサムライ横浜道場に参加した！ - SCRABBLE NOTE](http://fakestarbaby.hatenablog.com/entry/2012/01/18/113428)
 - [アジャイルサムライ読書会に参加してきました #agilesamurai #横浜道場 - grimroseの日記](http://d.hatena.ne.jp/grimrose/20120118/1326893909)
+
+- [月曜日までに考えておきます　 アジャイルサムライ横浜道場に参加してきました](http://ryonext.blog85.fc2.com/blog-entry-625.html)
+- [アジャイルサムライ 横浜道場（１回目）に参加してきました #agilesamurai #横浜道場 - natsu_nananaの日記](http://d.hatena.ne.jp/natsu_nanana/20120121/1327161583)
+- [これからソフトを作る人は絶対にアジャイルサムライを読むべき。 | YRL（Yuri Research Lab.)](http://yuri.b.sourceforge.jp/2012/01/22/%e3%81%93%e3%82%8c%e3%81%8b%e3%82%89%e3%82%bd%e3%83%95%e3%83%88%e3%82%92%e4%bd%9c%e3%82%8b%e4%ba%ba%e3%81%af%e7%b5%b6%e5%af%be%e3%81%ab%e3%82%a2%e3%82%b8%e3%83%a3%e3%82%a4%e3%83%ab%e3%82%b5%e3%83%a0/)
+- [アジャイルサムライ読書会 in 横浜道場(1回目)に参加した。#agilesamurai #横浜道場 | 薄まる自分](http://aeg.jugem.jp/?eid=205)
 - [アジャイルサムライ読書会(横浜道場) 第1回に参加してきた #agilesamurai #横浜道場 - Shinya’s Daily Report](http://d.hatena.ne.jp/absj31/20120117/1326840687)
