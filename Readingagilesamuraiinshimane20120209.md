@@ -6,28 +6,50 @@
 ### 各藩　討論の内容
 
 #### カルタ藩
+<a href="http://www.flickr.com/photos/javubax/6849257909/" title="P1000430 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7035/6849257909_d47f81e2f9_m.jpg" width="240" height="180" alt="P1000430"></a>
+<a href="http://www.flickr.com/photos/javubax/6849251653/" title="P1000413 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7150/6849251653_968eb25f83_m.jpg" width="240" height="180" alt="P1000413"></a>
+<a href="http://www.flickr.com/photos/javubax/6849259505/" title="P1000432 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7014/6849259505_252358a983_m.jpg" width="240" height="180" alt="P1000432"></a>
 
 ##### 第6章 P.112 - P.123
 
 * 
     * 
 
+<a href="http://www.flickr.com/photos/javubax/6849253191/" title="P1000415 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7173/6849253191_ea8fc536f2_m.jpg" width="240" height="180" alt="P1000415"></a>
+<a href="http://www.flickr.com/photos/javubax/6849254917/" title="P1000424 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7070/6849254917_77f153f097_m.jpg" width="180" height="240" alt="P1000424"></a>
+<a href="http://www.flickr.com/photos/javubax/6849256609/" title="P1000425 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7157/6849256609_bb4593913f_m.jpg" width="180" height="240" alt="P1000425"></a>
+
 ##### 第7章
 
 * 
     * 
+
+<a href="http://www.flickr.com/photos/javubax/6849260979/" title="P1000434 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7153/6849260979_26bae74d6d_m.jpg" width="240" height="180" alt="P1000434"></a>
+<a href="http://www.flickr.com/photos/javubax/6849262603/" title="P1000445 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7054/6849262603_cab607cb77_m.jpg" width="180" height="240" alt="P1000445"></a>
+<a href="http://www.flickr.com/photos/javubax/6849264257/" title="P1000446 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7057/6849264257_b05190c57f_m.jpg" width="180" height="240" alt="P1000446"></a>
 
 #### やくも藩
+<a href="http://www.flickr.com/photos/javubax/6849283553/" title="P1000431 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7021/6849283553_8dd3185d91_m.jpg" width="240" height="180" alt="P1000431"></a>
+<a href="http://www.flickr.com/photos/javubax/6849276947/" title="P1000411 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7187/6849276947_38c6ee736d_m.jpg" width="240" height="180" alt="P1000411"></a>
+<a href="http://www.flickr.com/photos/javubax/6849285157/" title="P1000437 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7070/6849285157_65e6d840a0_m.jpg" width="240" height="180" alt="P1000437"></a>
 
 ##### 第6章 P.112 - P.123
 
 * 
     * 
 
+<a href="http://www.flickr.com/photos/javubax/6849278517/" title="P1000421 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7018/6849278517_dde2fe5d9c_m.jpg" width="240" height="180" alt="P1000421"></a>
+<a href="http://www.flickr.com/photos/javubax/6849280265/" title="P1000427 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7015/6849280265_fdceb26159_m.jpg" width="180" height="240" alt="P1000427"></a>
+<a href="http://www.flickr.com/photos/javubax/6849281897/" title="P1000428 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7045/6849281897_ae03800036_m.jpg" width="240" height="180" alt="P1000428"></a>
+
 ##### 第7章
 
 * 
     * 
+
+<a href="http://www.flickr.com/photos/javubax/6849286953/" title="P1000440 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7179/6849286953_bbf26f0fe8_m.jpg" width="240" height="180" alt="P1000440"></a>
+<a href="http://www.flickr.com/photos/javubax/6849288857/" title="P1000451 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7004/6849288857_e393019d05_m.jpg" width="240" height="180" alt="P1000451"></a>
+<a href="http://www.flickr.com/photos/javubax/6849290553/" title="P1000453 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7007/6849290553_c7f40f171f_m.jpg" width="180" height="240" alt="P1000453"></a>
 
 ### 発起人ふりかえり
 
@@ -36,6 +58,8 @@
 * 今週のTRYが実践された。討論に入る時、全ての付箋をホワイトボードに貼って共有した後、テーマ毎にグループピングし、議論を深堀するというやり方。
 
 #### Problem
+<a href="http://www.flickr.com/photos/javubax/6849301655/" title="P1000463 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7188/6849301655_2ab0d93aa4_m.jpg" width="240" height="236" alt="P1000463"></a>
+
 * 5分ぐらい時間オーバー。これだけは絶対避けねばならぬ。時間は制約ですぞ。
 
 #### Try
