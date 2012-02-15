@@ -183,6 +183,14 @@
 <td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInOkayama</td>
 </tr>
 
+<tr>
+<td>広島県広島市</td>
+<td>広島道場</td>
+<td></td>
+<td>地域道場</td>
+<td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInHiroshima</td>
+</tr>
+
 </table>
 
  
