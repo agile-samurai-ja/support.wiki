@@ -24,6 +24,7 @@
 * [[ReadingAgileSamuraiInYokohama]] ... 横浜道場での読書会
 * [[ReadingAgileSamuraiInShizInf]] ... 静岡大学での読書会
 * [[ReadingAgileSamuraiInOkayama]] ... 岡山での読書会
+* [[ReadingAgileSamuraiInSaitama]] ... 埼玉道場での読書会
 
 ### 道場一覧情報(Google Maps)
 
