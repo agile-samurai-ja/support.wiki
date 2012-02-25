@@ -1,0 +1,79 @@
+← [[Readingagilesamuraiinshimane]]
+
+### 各藩　討論の内容
+
+#### たけしま藩
+<a href="http://www.flickr.com/photos/javubax/6927844799/" title="P1000810 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7053/6927844799_0ef2237693_m.jpg" width="240" height="180" alt="P1000810"></a>
+<a href="http://www.flickr.com/photos/javubax/6927843343/" title="P1000778 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7047/6927843343_fe52f05eb1_m.jpg" width="240" height="180" alt="P1000778"></a>
+<a href="http://www.flickr.com/photos/javubax/6781723572/" title="P1000782 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7069/6781723572_cb613bf7b2_m.jpg" width="240" height="180" alt="P1000782"></a>
+
+##### 第8章 8.1 - 8.4
+
+* 
+    * 
+
+<a href="http://www.flickr.com/photos/javubax/6927840875/" title="P1000757 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7053/6927840875_c4096bb927_m.jpg" width="240" height="180" alt="P1000757"></a>
+<a href="http://www.flickr.com/photos/javubax/6781721380/" title="P1000774 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7068/6781721380_028ac777ab_m.jpg" width="180" height="240" alt="P1000774"></a>
+<a href="http://www.flickr.com/photos/javubax/6927842943/" title="P1000775 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7067/6927842943_776f3f3a4c_m.jpg" width="180" height="240" alt="P1000775"></a>
+
+##### 第8章 8.5 - 8.7
+
+* 
+    * 
+
+<a href="http://www.flickr.com/photos/javubax/6781725234/" title="P1000785 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7059/6781725234_5f8c579d1d_m.jpg" width="240" height="180" alt="P1000785"></a>
+<a href="http://www.flickr.com/photos/javubax/6781723832/" title="P1000802 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7045/6781723832_739c65a994_m.jpg" width="240" height="180" alt="P1000802"></a>
+<a href="http://www.flickr.com/photos/javubax/6781724776/" title="P1000803 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7180/6781724776_4d0e97b7b2_m.jpg" width="240" height="180" alt="P1000803"></a>
+
+#### OFC ~ Osim Futsal Club ~
+<a href="http://www.flickr.com/photos/javubax/6927848255/" title="P1000809 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7180/6927848255_d326b0f862_m.jpg" width="240" height="180" alt="P1000809"></a>
+<a href="http://www.flickr.com/photos/javubax/6927849161/" title="P1000779 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7203/6927849161_deddfccbbc_m.jpg" width="240" height="180" alt="P1000779"></a>
+<a href="http://www.flickr.com/photos/javubax/6927849573/" title="P1000798 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7065/6927849573_279d0a43ff_m.jpg" width="240" height="180" alt="P1000798"></a>
+
+##### 第8章 8.1 - 8.4
+
+* 
+    * 
+
+<a href="http://www.flickr.com/photos/javubax/6781728862/" title="P1000758 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7047/6781728862_e6411ae7f6_m.jpg" width="240" height="180" alt="P1000758"></a>
+<a href="http://www.flickr.com/photos/javubax/6927848711/" title="P1000772 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7209/6927848711_cef06d9570_m.jpg" width="180" height="240" alt="P1000772"></a>
+<a href="http://www.flickr.com/photos/javubax/6927848943/" title="P1000773 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7066/6927848943_f8317b6e55_m.jpg" width="180" height="240" alt="P1000773"></a>
+
+##### 第8章 8.5 - 8.7
+
+* 
+    * 
+
+<a href="http://www.flickr.com/photos/javubax/6927849365/" title="P1000795 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7210/6927849365_d0a71525e4_m.jpg" width="240" height="180" alt="P1000795"></a>
+<a href="http://www.flickr.com/photos/javubax/6781730226/" title="P1000804 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7197/6781730226_1ed6c87b9d_m.jpg" width="180" height="240" alt="P1000804"></a>
+<a href="http://www.flickr.com/photos/javubax/6781730460/" title="P1000805 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7047/6781730460_17f08a2603_m.jpg" width="180" height="240" alt="P1000805"></a>
+<a href="http://www.flickr.com/photos/javubax/6927850329/" title="P1000806 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7065/6927850329_59d835c83b_m.jpg" width="180" height="240" alt="P1000806"></a>
+
+### 発起人ふりかえり
+
+#### Keep
+* 
+
+#### Problem
+* 
+
+#### Try
+* 
+### 参加者ふりかえり
+
+#### Keep
+* 新参者現る。
+
+#### Problem
+* 本を持ってない orz
+
+#### Try
+* Keep the smile!!
+
+### SAPA ~ ShimaneAgilityPointAverage ~
+xx.x → 第7回読書会 → xx.x
+
+### 今週の"彩鮮酒楽 やぁ"
+<a href="http://www.flickr.com/photos/javubax/6927854027/" title="P1000829 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7209/6927854027_28b90b2cd0_z.jpg" width="640" height="384" alt="P1000829"></a>
+
+[[Readingagilesamuraiinshimane20120209]] ← → [[Readingagilesamuraiinshimane20120308]]
