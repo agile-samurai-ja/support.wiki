@@ -12,10 +12,20 @@ Here's the wiki dedicated to support "The Agile Samurai" Japanese Edition reader
 
 [[AgileSamuraiDojo]] ... 各地で開催される『アジャイルサムライ』読書会
 
-### 他流試合
+## Agile Samurai Dojo Gathering 2012
 
-* [[ReadingAgileSamuraiMixed]] ... 9/18(日)に道場同士の合同イベントを企画中
+* 2012/03/24(土) http://agile-samurai-ja.github.com/dojo-gathering/2012/
+    * "他流試合"がパワーアップして帰ってきた!
 
+## 他流試合
+
+* [[ReadingAgileSamuraiMixed]] ... 2011/9/18(日)に開催された、道場同士の合同イベント
+
+## トレーニング
+
+有料の研修コースを開催しています:
+
+* http://agile-samurai-ja.github.com/training/
 
 ## リソース
 
