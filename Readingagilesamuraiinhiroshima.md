@@ -46,7 +46,7 @@
 ***
 
 第一回　2012/02/28　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
-　　　　ATND: http://atnd.org/events/25489<br>
+　　　　ATND: http://atnd.org/events/25489　記録: <br>
 
 ### 注意事項  
 
