@@ -50,7 +50,12 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 
     - [第7回まとめ（ReadingAgileSamuraiInShimane20120223）](Readingagilesamuraiinshimane20120223)   
 
-* 第8回 3月8日(木) [19:00〜21:00](http://atnd.org/events/25758)
+* 第8回 3月8日(木) 19:00〜21:00
+[Done](http://atnd.org/events/25758)
+
+    - [第8回まとめ（ReadingAgileSamuraiInShimane20120308）](Readingagilesamuraiinshimane20120308)   
+
+* 第9回 3月22日(木) [19:00〜21:00](http://atnd.org/events/26357)
 
 ## 参加者のポジションペーパー
 自己紹介や参加の動機など、伝えたいことを自由に記載してください。当日の挨拶で使いましょう。
