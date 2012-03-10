@@ -144,7 +144,7 @@
 * 分析力を高めていきたい
 
 ### SAPA ~ ShimaneAgilityPointAverage ~
-xx.x → 第8回読書会 → xx.x
+15.5 → 第8回読書会 → 25.0
 
 ### 今週の"彩鮮酒楽 やぁ"
 
