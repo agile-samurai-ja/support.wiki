@@ -48,7 +48,7 @@
 第一回　2012/02/28　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
 　　　　ATND: http://atnd.org/events/25489<br>
 　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120228<br>
-第二回　2012/03/13　19:30~　場所：八丁堀界わい<br>
+第二回　2012/03/13　19:30~　場所：タリーズコーヒー中央通り店　２階<br>
 　　　　ATND: http://atnd.org/events/25904<br>
 　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120313<br>
 
