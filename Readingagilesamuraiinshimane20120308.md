@@ -6,27 +6,34 @@
 ### 各藩　討論の内容
 
 #### AndroidAppricationAward2012藩
-<a href="http://www.flickr.com/photos/javubax/6849257909/" title="P1000430 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7035/6849257909_d47f81e2f9_m.jpg" width="240" height="180" alt="P1000430"></a>
-<a href="http://www.flickr.com/photos/javubax/6849251653/" title="P1000413 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7150/6849251653_968eb25f83_m.jpg" width="240" height="180" alt="P1000413"></a>
-<a href="http://www.flickr.com/photos/javubax/6849259505/" title="P1000432 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7014/6849259505_252358a983_m.jpg" width="240" height="180" alt="P1000432"></a>
 
 ##### 第9章 9.1 - 9.4
 
 * 
+
 
 ##### 第9章 9.5 - 9.7
 
 * 
 
 #### 大賞藩
+<a href="http://www.flickr.com/photos/javubax/6849593142/" title="P1000982 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7049/6849593142_c5914623e2_m.jpg" width="240" height="180" alt="P1000982"></a>
+<a href="http://www.flickr.com/photos/javubax/6995717769/" title="P1000990 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7094/6995717769_6b04e42c78_m.jpg" width="240" height="180" alt="P1000990"></a>
+<a href="http://www.flickr.com/photos/javubax/6995718257/" title="P1010015 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7073/6995718257_7b91583d38_m.jpg" width="240" height="180" alt="P1010015"></a>
 
 ##### 第9章 9.1 - 9.4
 
 * 
 
+<a href="http://www.flickr.com/photos/javubax/6849594442/" title="P1010020 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7044/6849594442_1a72bd05c9_m.jpg" width="240" height="180" alt="P1010020"></a>
+<a href="http://www.flickr.com/photos/javubax/6995719323/" title="P1010044 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6035/6995719323_108eaf9072_m.jpg" width="240" height="180" alt="P1010044"></a>
+
 ##### 第9章 9.5 - 9.7
 
 * 
+
+<a href="http://www.flickr.com/photos/javubax/6849595480/" title="P1010138 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7083/6849595480_7da6482c4f_m.jpg" width="240" height="180" alt="P1010138"></a><a href="http://www.flickr.com/photos/javubax/6849596086/" title="P1010152 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6217/6849596086_94c7a6acb2_m.jpg" width="180" height="240" alt="P1010152"></a>
+<a href="http://www.flickr.com/photos/javubax/6849596652/" title="P1010153 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7230/6849596652_8d2c61f53e_m.jpg" width="180" height="240" alt="P1010153"></a>
 
 #### 893円藩
 
@@ -109,5 +116,6 @@
 15.5 → 第8回読書会 → 25.0
 
 ### 今週の"彩鮮酒楽 やぁ"
+<a href="http://www.flickr.com/photos/javubax/6995734779/" title="P1010175 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6041/6995734779_896c208fa3_z.jpg" width="480" height="640" alt="P1010175"></a>
 
 [[Readingagilesamuraiinshimane20120223]] ← → [[Readingagilesamuraiinshimane20120322]]
