@@ -7,14 +7,22 @@
 
 #### AndroidAppricationAward2012藩
 
+<a href="http://www.flickr.com/photos/javubax/6995688749/" title="P1010052 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6232/6995688749_31991943e9_m.jpg" width="240" height="180" alt="P1010052"></a>
+<a href="http://www.flickr.com/photos/javubax/6995686395/" title="P1000994 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7073/6995686395_1a190b670f_m.jpg" width="240" height="180" alt="P1000994"></a>
+<a href="http://www.flickr.com/photos/javubax/6995687159/" title="P1010040 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7252/6995687159_927e82f0d9_m.jpg" width="240" height="180" alt="P1010040"></a>
+
 ##### 第9章 9.1 - 9.4
 
 * 
-
+<a href="http://www.flickr.com/photos/javubax/6849562280/" title="P1010031 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6105/6849562280_0945bce6e9_m.jpg" width="240" height="180" alt="P1010031"></a>
+<a href="http://www.flickr.com/photos/javubax/6995687567/" title="P1010043 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7262/6995687567_04ed093c22_m.jpg" width="240" height="180" alt="P1010043"></a>
 
 ##### 第9章 9.5 - 9.7
 
 * 
+
+<a href="http://www.flickr.com/photos/javubax/6995688369/" title="P1010145 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6219/6995688369_d7a07129d4_m.jpg" width="240" height="180" alt="P1010145"></a>
+<a href="http://www.flickr.com/photos/javubax/6849563540/" title="P1010149 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6217/6849563540_af0555a846_m.jpg" width="240" height="180" alt="P1010149"></a>
 
 #### 大賞藩
 <a href="http://www.flickr.com/photos/javubax/6849593142/" title="P1000982 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7049/6849593142_c5914623e2_m.jpg" width="240" height="180" alt="P1000982"></a>
@@ -32,18 +40,28 @@
 
 * 
 
-<a href="http://www.flickr.com/photos/javubax/6849595480/" title="P1010138 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7083/6849595480_7da6482c4f_m.jpg" width="240" height="180" alt="P1010138"></a><a href="http://www.flickr.com/photos/javubax/6849596086/" title="P1010152 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6217/6849596086_94c7a6acb2_m.jpg" width="180" height="240" alt="P1010152"></a>
+<a href="http://www.flickr.com/photos/javubax/6849595480/" title="P1010138 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7083/6849595480_7da6482c4f_m.jpg" width="240" height="180" alt="P1010138"></a>
+<a href="http://www.flickr.com/photos/javubax/6849596086/" title="P1010152 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6217/6849596086_94c7a6acb2_m.jpg" width="180" height="240" alt="P1010152"></a>
 <a href="http://www.flickr.com/photos/javubax/6849596652/" title="P1010153 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7230/6849596652_8d2c61f53e_m.jpg" width="180" height="240" alt="P1010153"></a>
 
 #### 893円藩
+<a href="http://www.flickr.com/photos/javubax/6849540268/" title="P1010054 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7136/6849540268_c5769d4907_m.jpg" width="240" height="180" alt="P1010054"></a>
+<a href="http://www.flickr.com/photos/javubax/6849540638/" title="P1010081 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6101/6849540638_a0b22cb86d_m.jpg" width="240" height="180" alt="P1010081"></a>
+<a href="http://www.flickr.com/photos/javubax/6995665205/" title="P1010116 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7110/6995665205_c3f3f6b439_m.jpg" width="240" height="180" alt="P1010116"></a>
 
 ##### 第9章 9.1 - 9.4
 
 * 
+<a href="http://www.flickr.com/photos/javubax/6849542918/" title="P1010004 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7099/6849542918_8d957a44ef_m.jpg" width="240" height="180" alt="P1010004"></a>
+<a href="http://www.flickr.com/photos/javubax/6849539262/" title="P1010049 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7274/6849539262_96a576a461_m.jpg" width="180" height="240" alt="P1010049"></a>
+<a href="http://www.flickr.com/photos/javubax/6849539798/" title="P1010050 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7057/6849539798_a2f19a576d_m.jpg" width="180" height="240" alt="P1010050"></a>
 
 ##### 第9章 9.5 - 9.7
 
 * 
+<a href="http://www.flickr.com/photos/javubax/6995665549/" title="P1010121 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6111/6995665549_85da58c2ff_m.jpg" width="240" height="180" alt="P1010121"></a>
+<a href="http://www.flickr.com/photos/javubax/6849541988/" title="P1010155 by jaVuBax, on Flickr"><img src="http://farm7.staticflickr.com/6221/6849541988_c157ca9543_m.jpg" width="180" height="240" alt="P1010155"></a>
+<a href="http://www.flickr.com/photos/javubax/6995666523/" title="P1010158 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7243/6995666523_37eb923c6d_m.jpg" width="180" height="240" alt="P1010158"></a>
 
 ### 発起人ふりかえり
 
