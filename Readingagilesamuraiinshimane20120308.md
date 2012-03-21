@@ -123,7 +123,16 @@ WFでも全然できます。リーダーとユーザーがちゃんと話をし
 
 ##### 第9章 9.1 - 9.4
 
-* 
+* ジャストインタイム分析
+    * 必要な分だけを必要な時にアウトプットする時に必要。
+    * お客さんの要求も絶えず変わるものということをお互い理解したうえで分析できたらいいね。
+    * どれだけの時間を分析に費やすのか。
+        *経験談として、イテレーションの中で分析するより、イテレーションの合間に１日掛けて分析している。お客様を交えて、いっしょにニーズを引き出しながら分析してました。
+* 質疑応答
+    * いつ、どれだけ時間をかけるか、経験をお持ちの方、教えて下さい。
+        * 本の中では、次のイテレーションの分析は、前のイテレーションの最中にすると書いてあったが、僕はお勧めしない。お客様としてはそのイテレーションに集中してもらいたいから。
+        * 大雑把な分析は最初にやっておいて、細かい分析をイテレーションの合間に行うと、分析に時間を取られる必要がないかもしれません。
+
 <a href="http://www.flickr.com/photos/javubax/6849542918/" title="P1010004 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7099/6849542918_8d957a44ef_m.jpg" width="240" height="180" alt="P1010004"></a>
 <a href="http://www.flickr.com/photos/javubax/6849539262/" title="P1010049 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7274/6849539262_96a576a461_m.jpg" width="180" height="240" alt="P1010049"></a>
 <a href="http://www.flickr.com/photos/javubax/6849539798/" title="P1010050 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7057/6849539798_a2f19a576d_m.jpg" width="180" height="240" alt="P1010050"></a>
