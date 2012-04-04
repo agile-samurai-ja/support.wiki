@@ -40,6 +40,10 @@
         * 時間が無いので失敗しましただけでは淋しい。失敗したことを明らかにするのももちろん大事だが、どうして失敗したのかの理由がもっと大事だと思う。
     * コミットメントの表明
         * これはやりますと同じぐらい、これはやりませんを表明することも大事では？
+* 質疑応答
+    * チームのベロシティとユーザーストーリーの選定について
+        * もちろんチームが決めたことに従う。例えば、ブレ幅を設けて入れ込むだとか、ちょっと多めのストーリーを選んでおいて、タスク出しをしてから削る調整をするとか。
+        * _ベロシティだってブレるし、単なる指標の一つでしかないので、あくまでも対話にネタに使う程度で考えれば気が楽かなと思う。_
 
 <a href="http://www.flickr.com/photos/javubax/7041795219/" title="P1010367 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7275/7041795219_a6ffd46918_m.jpg" width="240" height="180" alt="P1010367"></a>
 <a href="http://www.flickr.com/photos/javubax/7041791745/" title="P1010381 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7236/7041791745_b667bd0937_m.jpg" width="180" height="240" alt="P1010381"></a>
