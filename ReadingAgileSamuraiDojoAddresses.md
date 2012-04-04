@@ -191,6 +191,14 @@
 <td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInHiroshima</td>
 </tr>
 
+<tr>
+<td>東京都港区赤坂9-7-1</td>
+<td>Yahoo! JAPAN 道場</td>
+<td></td>
+<td>企業内道場</td>
+<td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInYahoo%21</td>
+</tr>
+
 </table>
 
  
