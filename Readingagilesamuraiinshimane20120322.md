@@ -54,6 +54,17 @@
 <a href="http://www.flickr.com/photos/javubax/6895715762/" title="P1010379 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7036/6895715762_b54869d5f2_m.jpg" width="240" height="180" alt="P1010379"></a>
 
 ##### 第9章 前半
+* プロジェクトのリズムを刻んで行く
+    * 思いがけないことが多い中でいいリズムを刻むのは難しいですよね。
+* 分析を終えていないストーチーには着手しない。準備、絶対大事！！
+* やったことがいいと思ったことをやればいい
+    * 何をどこまでやるのか決めることは難しい。まずは朝会を使って提案してみよう！
+* 成果物はいつでもリリースできる状態にしておくことについて
+    * １．自分は詰めが甘い。いつでもリリースできるコードを目指したい。
+    * ２．それをお客さんが使うところを観察してニーズを把握したい。
+* この二つができればいいリズムを継続することに繋がるのではと思いました。
+* メンバーの良いおこないを褒めること、出来てないです。
+    * 相手に興味を持って、観察することが大事。
 
 <a href="http://www.flickr.com/photos/javubax/6895714452/" title="P1010276 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7045/6895714452_295501e274_m.jpg" width="240" height="180" alt="P1010276"></a>
 <a href="http://www.flickr.com/photos/javubax/6895710642/" title="P1010313 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7083/6895710642_81323a2006_m.jpg" width="180" height="240" alt="P1010313"></a>
