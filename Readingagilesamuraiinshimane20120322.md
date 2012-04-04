@@ -71,6 +71,20 @@
 <a href="http://www.flickr.com/photos/javubax/6895712016/" title="P1010317 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7096/6895712016_1ef38d9e6b_m.jpg" width="180" height="240" alt="P1010317"></a>
 
 ##### 第9章 後半
+* 朝会の時にチームの速度を下げる要因があればなんでも挙げていいよ…
+   * 逆に、チームの速度を上げることも挙げてはどうだ！
+       * うまくいったこと
+       * 開発中に引っかかってしまったこと
+* やることを宣言する意味
+    * やれなかった時に理由をチームお客様に説明できるようにする為
+* 全員が目的に向かうことの大切さ♪
+    * 素敵だな。
+* ストーリーが完了したかどうかについて
+    * ゴールをはっきりさせる、何をもって完了とするか。
+    * 完了したかしていないかの２択で良い？ほんの僅かでも未完了とする？
+        * ほんのあと僅かは人の主観。人によってさまざまで曖昧。そのわずかで何が起こるか分からないので、２択がよい。
+* 価値に繋がる習慣を死守する
+* めがね藩の横に家紋が入りました。
 
 <a href="http://www.flickr.com/photos/javubax/6895713394/" title="P1010375 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7192/6895713394_8961e14963_m.jpg" width="240" height="180" alt="P1010375"></a>
 <a href="http://www.flickr.com/photos/javubax/7041806085/" title="P1010383 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7047/7041806085_4efc18c124_m.jpg" width="180" height="240" alt="P1010383"></a>
