@@ -22,7 +22,7 @@
         * KeepもProblemも深堀すること（なぜを５回繰り返す）
     * Agileじゃなくてもできるよねー♪
 * 質疑応答
-        * My NGwords are "じゃなくて…" and "それよりも…"
+    * My NGwords are "じゃなくて…" and "それよりも…"
 
 <a href="http://www.flickr.com/photos/javubax/6895699480/" title="P1010291 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7122/6895699480_a2578d0988_m.jpg" width="240" height="180" alt="P1010291"></a>
 <a href="http://www.flickr.com/photos/javubax/7041792929/" title="P1010309 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7193/7041792929_77e2634ea7_m.jpg" width="180" height="240" alt="P1010309"></a>
@@ -30,8 +30,16 @@
 
 ##### 第9章 後半
 
-* 必要な時に必要な分だけ分析するについて
-    * 意外と難しいよね。
+* ９の１藩だけど男でスイマセン…
+* 盛り上がった話
+    * イテレーション計画時、ベロシティが6だったの場合、2と3をやるとして、残り1をどうするか
+        * 2と3が終わった時点でイテレーションを終えるのか
+        * 次のストーリーを分割して入れるのか、分割しないで入れるのか
+    * 失敗を受け入れる
+        * 勇気がいること
+        * 時間が無いので失敗しましただけでは淋しい。失敗したことを明らかにするのももちろん大事だが、どうして失敗したのかの理由がもっと大事だと思う。
+    * コミットメントの表明
+        * これはやりますと同じぐらい、これはやりませんを表明することも大事では？
 
 <a href="http://www.flickr.com/photos/javubax/7041795219/" title="P1010367 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7275/7041795219_a6ffd46918_m.jpg" width="240" height="180" alt="P1010367"></a>
 <a href="http://www.flickr.com/photos/javubax/7041791745/" title="P1010381 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7236/7041791745_b667bd0937_m.jpg" width="180" height="240" alt="P1010381"></a>
@@ -45,6 +53,7 @@
 #### Problem
 * アジャイルジャパンの報告、時間内で出来なかった。
 * 近づく終わり
+* ストーリーの再見積もりについて紹介した方がいいかも。
 
 #### Try
 * 読書会の次、自分は何がしたいかということを考える。
