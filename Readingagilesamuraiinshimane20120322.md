@@ -48,6 +48,37 @@
 <a href="http://www.flickr.com/photos/javubax/7041795219/" title="P1010367 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7275/7041795219_a6ffd46918_m.jpg" width="240" height="180" alt="P1010367"></a>
 <a href="http://www.flickr.com/photos/javubax/7041791745/" title="P1010381 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7236/7041791745_b667bd0937_m.jpg" width="180" height="240" alt="P1010381"></a>
 
+#### ほぼめがね藩
+<a href="http://www.flickr.com/photos/javubax/7041814999/" title="P1010241 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7050/7041814999_d4302aa51f_m.jpg" width="240" height="180" alt="P1010241"></a>
+<a href="http://www.flickr.com/photos/javubax/6895717044/" title="P1010268 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7054/6895717044_5997c85bfd_m.jpg" width="240" height="180" alt="P1010268"></a>
+<a href="http://www.flickr.com/photos/javubax/6895715762/" title="P1010379 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7036/6895715762_b54869d5f2_m.jpg" width="240" height="180" alt="P1010379"></a>
+
+##### 第9章 前半
+
+<a href="http://www.flickr.com/photos/javubax/6895714452/" title="P1010276 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7045/6895714452_295501e274_m.jpg" width="240" height="180" alt="P1010276"></a>
+<a href="http://www.flickr.com/photos/javubax/6895710642/" title="P1010313 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7083/6895710642_81323a2006_m.jpg" width="180" height="240" alt="P1010313"></a>
+<a href="http://www.flickr.com/photos/javubax/6895712016/" title="P1010317 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7096/6895712016_1ef38d9e6b_m.jpg" width="180" height="240" alt="P1010317"></a>
+
+##### 第9章 後半
+
+<a href="http://www.flickr.com/photos/javubax/6895713394/" title="P1010375 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7192/6895713394_8961e14963_m.jpg" width="240" height="180" alt="P1010375"></a>
+<a href="http://www.flickr.com/photos/javubax/7041806085/" title="P1010383 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7047/7041806085_4efc18c124_m.jpg" width="180" height="240" alt="P1010383"></a>
+<a href="http://www.flickr.com/photos/javubax/6895708038/" title="P1010385 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7070/6895708038_7eeaab40cd_m.jpg" width="180" height="240" alt="P1010385"></a>
+
+#### できるかなゴン太くんンゴンゴ藩
+<a href="http://www.flickr.com/photos/javubax/6895731610/" title="P1010243 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7251/6895731610_ffcecb6b93_m.jpg" width="240" height="180" alt="P1010243"></a>
+<a href="http://www.flickr.com/photos/javubax/7041826967/" title="P1010342 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7198/7041826967_2fb22d3f6f_m.jpg" width="240" height="180" alt="P1010342"></a>
+<a href="http://www.flickr.com/photos/javubax/7041825961/" title="P1010353 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7247/7041825961_0a10d64fa1_m.jpg" width="240" height="180" alt="P1010353"></a>
+
+##### 第9章 前半
+<a href="http://www.flickr.com/photos/javubax/6895727616/" title="P1010299 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7085/6895727616_b9daec36d7_m.jpg" width="240" height="180" alt="P1010299"></a>
+<a href="http://www.flickr.com/photos/javubax/7041820895/" title="P1010322 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7238/7041820895_3c619b13dc_m.jpg" width="180" height="240" alt="P1010322"></a>
+<a href="http://www.flickr.com/photos/javubax/6895725648/" title="P1010324 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7093/6895725648_4c51ae2b5e_m.jpg" width="180" height="240" alt="P1010324"></a>
+
+##### 第9章 後半
+<a href="http://www.flickr.com/photos/javubax/6895726572/" title="P1010357 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7104/6895726572_27e018b3ed_m.jpg" width="240" height="180" alt="P1010357"></a>
+<a href="http://www.flickr.com/photos/javubax/7041819451/" title="P1010389 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7264/7041819451_a72c7141db_m.jpg" width="240" height="180" alt="P1010389"></a>
+
 ### 発起人ふりかえり
 
 #### Keep
