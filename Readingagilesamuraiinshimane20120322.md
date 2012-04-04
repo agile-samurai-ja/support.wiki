@@ -96,6 +96,12 @@
 <a href="http://www.flickr.com/photos/javubax/7041825961/" title="P1010353 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7247/7041825961_0a10d64fa1_m.jpg" width="240" height="180" alt="P1010353"></a>
 
 ##### 第9章 前半
+* 次回のイテレーション計画ミーティングとストーリー計画ミーティングの違いが分からなかった。
+    * まとめてやってもいいと思う。
+* KPTのKを先にやるのはいいね。ミニふりかえりの時間はもう少し長い方がいいな。
+* 質疑応答
+    * 僕が経験しAgileな開発では、イテレーションとイテレーションの間に丸1日掛けて、ショーケース、ミニふりかえり、ストーリー計画ミーティング、イテレーション計画ミーティングを行っていました。
+
 <a href="http://www.flickr.com/photos/javubax/6895727616/" title="P1010299 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7085/6895727616_b9daec36d7_m.jpg" width="240" height="180" alt="P1010299"></a>
 <a href="http://www.flickr.com/photos/javubax/7041820895/" title="P1010322 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7238/7041820895_3c619b13dc_m.jpg" width="180" height="240" alt="P1010322"></a>
 <a href="http://www.flickr.com/photos/javubax/6895725648/" title="P1010324 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7093/6895725648_4c51ae2b5e_m.jpg" width="180" height="240" alt="P1010324"></a>
@@ -185,8 +191,7 @@
 * 発表の時、もう少し周りを見ることができるようにする
 
 ### SAPA ~ ShimaneAgilityPointAverage ~
-14.3 → 第8回読書会 → 13.0
-
-### 今週の"彩鮮酒楽 やぁ"
+14.3 → 第9回読書会 → 13.0
+下がってるね…。
 
 [[Readingagilesamuraiinshimane20120308]] ← → [[Readingagilesamuraiinshimane20120405]]
