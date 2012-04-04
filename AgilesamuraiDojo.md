@@ -28,6 +28,7 @@
 * [[ReadingAgileSamuraiInHiroshima]] ... 広島道場での読書会
 * [[ReadingAgileSamuraiInFancs]] ... ファンコミュニケーションズでの読書会
 * [[ReadingAgileSamuraiInChiba]] ... 千葉道場での読書会
+* [[ReadingAgileSamuraiInYahoo!]] ... Yahoo! JAPAN での読書会
 
 ### 道場一覧情報(Google Maps)
 
