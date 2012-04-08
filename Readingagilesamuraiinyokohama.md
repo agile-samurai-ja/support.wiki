@@ -49,35 +49,13 @@
 > ※タイムスケジュール及び懇親会形式については今後の展開次第で変わる可能性もあります。
 
 ### 【開催予定】
-<table>
-<tr>
-<th>No.</th>
-<th>開催日時</th>
-<th>対象範囲</th>
-<th>種類</th>
-<th>告知</th>
-<th>詳細</th>
-</tr>
+  No. | 開催日時                | 対象範囲                                                     | 種類 | 告知 | 詳細 
+ -----|-----------------------|-------------------------------------------------------------|-----|-----|-----
+  1   | 2012/01/17(火) 20:00～ | 第1章 ざっくりわかるアジャイル開発<br />第2章 アジャイルチームのご紹介 | ワールドカフェ | [告知][01_kokuch] | [詳細][01_detail] 
+  2   | 2012/02/23(木) 20:00～ | 第1章 ざっくりわかるアジャイル開発                               | 輪読＆ディスカッション | [告知][02_kokuch] | [詳細][02_detail] 
 
-<!-- No.1 2012/01/17(火) -->
-<tr>
-<td>1</td>
-<td>2012/01/17(火) 20:00～</td>
-<td rowspan="1">第1章 ざっくりわかるアジャイル開発<br />第2章 アジャイルチームのご紹介</td>
-<td>ワールドカフェ</td>
-<td><a href="http://kokucheese.com/event/index/24571/">告知</a></td>
-<td><a href="https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117">詳細</a></td>
-</tr>
-
-<!-- No.2 2012/02/xx(火) -->
-<tr>
-<td>2</td>
-<td>2012/02/23(木) 20:00～</td>
-<td rowspan="1">第1章 ざっくりわかるアジャイル開発</td>
-<td>輪読＆ディスカッション</td>
-<td><a href="http://kokucheese.com/event/index/27269/">告知</a></td>
-<td><a href="https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120223">詳細</a></td>
-</tr>
-
-</table>
-
+[01_kokuch]: http://kokucheese.com/event/index/24571
+[01_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117
+[02_kokuch]: http://kokucheese.com/event/index/27269
+[02_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120223
+ 
