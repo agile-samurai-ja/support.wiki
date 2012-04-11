@@ -55,7 +55,8 @@
 　　　　ATND: http://atnd.org/events/26710<br>
 　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120327<br>
 第四回　2012/04/10　19:30~　場所：タリーズコーヒー中央通り店　２階<br>
-　　　　ATND: http://atnd.org/events/27121br>
+　　　　ATND: http://atnd.org/events/27121<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120410<br>
 
 第五回　2012/04/24　19:30~　場所：未定<br>
 
