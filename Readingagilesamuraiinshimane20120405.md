@@ -5,7 +5,7 @@
 
 ### 各藩　討論の内容
 
-#### くろぶちめがね藩
+#### 黒ブチメガネ藩
 <a href="http://www.flickr.com/photos/javubax/7091898893/" title="P1010394 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7133/7091898893_a740f4487e_m.jpg" width="240" height="180" alt="P1010394"></a>
 <a href="http://www.flickr.com/photos/javubax/6945831718/" title="P1010409 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7246/6945831718_1fab295c88_m.jpg" width="240" height="180" alt="P1010409"></a>
 <a href="http://www.flickr.com/photos/javubax/7091899865/" title="P1010419 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7042/7091899865_e33408b80b_m.jpg" width="240" height="180" alt="P1010419"></a>
@@ -72,7 +72,7 @@ _日本の文化に合わせた名付をしてみて、お客様や上司に理�
         * 日本語名を付けるには横文字の意味が分かってないとはじまらない。まずはチームでその単語の意味や役割についてディスカッションしてもらって、アジャイルを知らない人にもわかる言葉に置き換えてもらう
     * チーム毎に発表
 
-##### くろぶちめがね藩
+##### 黒ブチメガネ藩の名付け
 <a href="http://www.flickr.com/photos/javubax/7091901681/" title="P1010464 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7221/7091901681_0ffb82e692_m.jpg" width="240" height="180" alt="P1010464"></a>
 <a href="http://www.flickr.com/photos/javubax/7091902105/" title="P1010497 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7213/7091902105_e3c9b93902_m.jpg" width="240" height="180" alt="P1010497"></a>
 <a href="http://www.flickr.com/photos/javubax/6945835306/" title="P1010535 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5456/6945835306_a50da9577b_m.jpg" width="240" height="180" alt="P1010535"></a>
@@ -103,7 +103,7 @@ _日本の文化に合わせた名付をしてみて、お客様や上司に理�
     * 速太郎的な
         * 形容詞だからね
 
-##### 春二番藩
+##### 春二番藩の名付け
 <a href="http://www.flickr.com/photos/javubax/6946399730/" title="P1010454 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5280/6946399730_6065db3117_m.jpg" width="240" height="180" alt="P1010454"></a>
 <a href="http://www.flickr.com/photos/javubax/6946400094/" title="P1010531 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7265/6946400094_93b6cc5b76_m.jpg" width="240" height="180" alt="P1010531"></a>
 <a href="http://www.flickr.com/photos/javubax/6946400562/" title="P1010542 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7219/6946400562_310a11677b_m.jpg" width="180" height="240" alt="P1010542"></a>
