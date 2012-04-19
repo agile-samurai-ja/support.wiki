@@ -6,6 +6,10 @@
 ### 各藩　討論の内容
 
 #### くろぶちめがね藩
+<a href="http://www.flickr.com/photos/javubax/7091898893/" title="P1010394 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7133/7091898893_a740f4487e_m.jpg" width="240" height="180" alt="P1010394"></a>
+<a href="http://www.flickr.com/photos/javubax/6945831718/" title="P1010409 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7246/6945831718_1fab295c88_m.jpg" width="240" height="180" alt="P1010409"></a>
+<a href="http://www.flickr.com/photos/javubax/7091899865/" title="P1010419 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7042/7091899865_e33408b80b_m.jpg" width="240" height="180" alt="P1010419"></a>
+
 ##### 第11章
 * 仕事の透明性は上げるべきか？という問題提起から始まった
     * 現実的なところ…
@@ -24,7 +28,12 @@
         * コードもそう。テストが無いクラスもそう。書かないのが当たり前になってしまう。
     * はい喜んで！
 
+<a href="http://www.flickr.com/photos/javubax/6945832452/" title="P1010424 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5114/6945832452_00133f7765_m.jpg" width="240" height="180" alt="P1010424"></a>
+<a href="http://www.flickr.com/photos/javubax/6945832902/" title="P1010471 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5193/6945832902_2d279bef2e_m.jpg" width="180" height="240" alt="P1010471"></a>
+<a href="http://www.flickr.com/photos/javubax/6945833460/" title="P1010472 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5330/6945833460_ed83659816_m.jpg" width="180" height="240" alt="P1010472"></a>
+
 #### もりもり藩
+
 ##### 第11章
 * 貼りもの
     * 道場主による付箋の剥がし方講座
@@ -38,6 +47,8 @@
 
 ### 島根道場初のワークショップ
 #### 名付けのワークショップ ~ 馴染みの無い横文字に日本語名を付けよう ~
+<a href="http://www.flickr.com/photos/javubax/6946404770/" title="P1010453 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7086/6946404770_d687f0bdc4_m.jpg" width="240" height="180" alt="P1010453"></a>
+
 * 標的
     * アジャイルな知識に乏しい経営層や上司お客様
 * 目的
@@ -55,6 +66,10 @@ _日本の文化に合わせた名付をしてみて、お客様や上司に理�
     * チーム毎に発表
 
 ##### くろぶちめがね藩
+<a href="http://www.flickr.com/photos/javubax/7091901681/" title="P1010464 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7221/7091901681_0ffb82e692_m.jpg" width="240" height="180" alt="P1010464"></a>
+<a href="http://www.flickr.com/photos/javubax/7091902105/" title="P1010497 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7213/7091902105_e3c9b93902_m.jpg" width="240" height="180" alt="P1010497"></a>
+<a href="http://www.flickr.com/photos/javubax/6945835306/" title="P1010535 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5456/6945835306_a50da9577b_m.jpg" width="240" height="180" alt="P1010535"></a>
+
 * （名付したい横文字）
     * （命名した日本語名）
         * （由来）
@@ -81,6 +96,8 @@ _日本の文化に合わせた名付をしてみて、お客様や上司に理�
     * 速太郎的な
         * 形容詞だからね
 ##### もりもり藩
+
+
 * （名付したい横文字）
     * （命名した日本語名）
         * （由来）
