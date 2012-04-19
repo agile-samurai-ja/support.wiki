@@ -10,7 +10,7 @@
 <a href="http://www.flickr.com/photos/javubax/6945831718/" title="P1010409 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7246/6945831718_1fab295c88_m.jpg" width="240" height="180" alt="P1010409"></a>
 <a href="http://www.flickr.com/photos/javubax/7091899865/" title="P1010419 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7042/7091899865_e33408b80b_m.jpg" width="240" height="180" alt="P1010419"></a>
 
-##### 第11章
+##### 第11章 現場の状況を目に見えるようにする
 * 仕事の透明性は上げるべきか？という問題提起から始まった
     * 現実的なところ…
         * ネガティブなことを表に出すことに必要性を感じない
@@ -37,7 +37,7 @@
 <a href="http://www.flickr.com/photos/javubax/7092467379/" title="P1010414 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7257/7092467379_585bccfd36_m.jpg" width="240" height="180" alt="P1010414"></a>
 <a href="http://www.flickr.com/photos/javubax/6946398012/" title="P1010434 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5315/6946398012_c9c997131b_m.jpg" width="240" height="180" alt="P1010434"></a>
 
-##### 第11章
+##### 第11章 現場の状況を目に見えるようにする
 * 貼りもの
     * 道場主による付箋の剥がし方講座
 * 共通の用語
