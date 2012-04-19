@@ -33,6 +33,9 @@
 <a href="http://www.flickr.com/photos/javubax/6945833460/" title="P1010472 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5330/6945833460_ed83659816_m.jpg" width="180" height="240" alt="P1010472"></a>
 
 #### もりもり藩
+<a href="http://www.flickr.com/photos/javubax/7092466915/" title="P1010397 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5197/7092466915_31fe638b70_m.jpg" width="240" height="180" alt="P1010397"></a>
+<a href="http://www.flickr.com/photos/javubax/7092467379/" title="P1010414 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7257/7092467379_585bccfd36_m.jpg" width="240" height="180" alt="P1010414"></a>
+<a href="http://www.flickr.com/photos/javubax/6946398012/" title="P1010434 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5315/6946398012_c9c997131b_m.jpg" width="240" height="180" alt="P1010434"></a>
 
 ##### 第11章
 * 貼りもの
@@ -44,6 +47,10 @@
 * チームの約束
     * 簡潔で簡単な約束なら守れるかも。
     * はい喜んでと言っておけば社長も喜ぶ！
+
+<a href="http://www.flickr.com/photos/javubax/6946398444/" title="P1010440 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7250/6946398444_a9647b56ff_m.jpg" width="240" height="180" alt="P1010440"></a>
+<a href="http://www.flickr.com/photos/javubax/7092468567/" title="P1010479 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5320/7092468567_6edd843379_m.jpg" width="180" height="240" alt="P1010479"></a>
+<a href="http://www.flickr.com/photos/javubax/7092469001/" title="P1010480 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7213/7092469001_68c66d1385_m.jpg" width="180" height="240" alt="P1010480"></a>
 
 ### 島根道場初のワークショップ
 #### 名付けのワークショップ ~ 馴染みの無い横文字に日本語名を付けよう ~
@@ -95,8 +102,12 @@ _日本の文化に合わせた名付をしてみて、お客様や上司に理�
 * アジャイル
     * 速太郎的な
         * 形容詞だからね
-##### もりもり藩
 
+##### 春二番藩
+<a href="http://www.flickr.com/photos/javubax/6946399730/" title="P1010454 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5280/6946399730_6065db3117_m.jpg" width="240" height="180" alt="P1010454"></a>
+<a href="http://www.flickr.com/photos/javubax/6946400094/" title="P1010531 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7265/6946400094_93b6cc5b76_m.jpg" width="240" height="180" alt="P1010531"></a>
+<a href="http://www.flickr.com/photos/javubax/6946400562/" title="P1010542 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7219/6946400562_310a11677b_m.jpg" width="180" height="240" alt="P1010542"></a>
+<a href="http://www.flickr.com/photos/javubax/7092470591/" title="P1010544 by jaVuBax, on Flickr"><img src="http://farm6.staticflickr.com/5193/7092470591_a197b17c04_m.jpg" width="180" height="240" alt="P1010544"></a>
 
 * （名付したい横文字）
     * （命名した日本語名）
