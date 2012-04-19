@@ -133,13 +133,13 @@ _日本の文化に合わせた名付をしてみて、お客様や上司に理�
 ### 発起人ふりかえり
 
 #### Keep
-* 島根道場初のワークショップ
+* 島根道場初のワークショップ。皆さんに楽しみながら熱心にワークして頂けた
 
 #### Problem
-* 
+* 毎回ワークを入れたいがお題探しが難しいな。
 
 #### Try
-* 
+* 次回はインセプションデッキをする。お題探しは他の道場のwikiからヒントを頂こう
 
 ### 参加者ふりかえり
 
@@ -192,6 +192,10 @@ _日本の文化に合わせた名付をしてみて、お客様や上司に理�
 
 ### SAPA ~ ShimaneAgilityPointAverage ~
 6.9 → 第10回読書会 → 5.2
-下がってるって！
+
+### 今週の"彩鮮酒楽 やぁ"
+<a href="http://www.flickr.com/photos/javubax/7092475149/" title="P1010551 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7181/7092475149_ef6451a980_m.jpg" width="240" height="180" alt="P1010551"></a>
+<a href="http://www.flickr.com/photos/javubax/7092474809/" title="P1010549 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7040/7092474809_5b43e60296_m.jpg" width="240" height="180" alt="P1010549"></a>
+<a href="http://www.flickr.com/photos/javubax/7092475503/" title="P1010558 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7186/7092475503_d4393120d1_m.jpg" width="180" height="240" alt="P1010558"></a>
 
 [[Readingagilesamuraiinshimane20120322]] ← → [[Readingagilesamuraiinshimane20120419]]
