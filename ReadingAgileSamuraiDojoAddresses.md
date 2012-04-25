@@ -199,6 +199,14 @@
 <td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInYahoo%21</td>
 </tr>
 
+<tr>
+<td>愛媛県松山市一番町1-14-10</td>
+<td>愛媛道場</td>
+<td></td>
+<td>地域道場</td>
+<td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInEhime</td>
+</tr>
+
 </table>
 
  
