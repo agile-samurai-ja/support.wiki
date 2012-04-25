@@ -207,6 +207,14 @@
 <td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInEhime</td>
 </tr>
 
+<tr>
+<td>広島県福山市西町2-12-8</td>
+<td>アクトシステムズ道場</td>
+<td></td>
+<td>企業内道場</td>
+<td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInActsystems</td>
+</tr>
+
 </table>
 
  
