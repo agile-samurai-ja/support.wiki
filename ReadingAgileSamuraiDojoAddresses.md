@@ -215,6 +215,14 @@
 <td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInActsystems</td>
 </tr>
 
+<tr>
+<td>大阪府大阪市北区堂島1-6-20</td>
+<td>大阪道場</td>
+<td></td>
+<td>地域道場</td>
+<td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInOsaka</td>
+</tr>
+
 </table>
 
  
