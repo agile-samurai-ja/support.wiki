@@ -30,6 +30,7 @@
 * [[ReadingAgileSamuraiInChiba]] ... 千葉道場での読書会
 * [[ReadingAgileSamuraiInYahoo!]] ... Yahoo! JAPAN での読書会
 * [[ReadingAgileSamuraiInEhime]] ... 愛媛道場での読書会
+* [[ReadingAgileSamuraiInActSystems]] ... アクトシステムズでの読書会
 
 ### 道場一覧情報(Google Maps)
 
