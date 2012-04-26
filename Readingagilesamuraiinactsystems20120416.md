@@ -105,4 +105,4 @@
 <a href="https://picasaweb.google.com/lh/photo/4XmZUzrlXyOA2ErbexT_B34fpo_Yj5CoQvpzJjjX3jY?feat=embedwebsite"><img src="https://lh3.googleusercontent.com/-GMSwEnducc0/T5Vlmn5neqI/AAAAAAAAAA4/XA65n67646E/s288/DSC_0319.JPG" height="162" width="288" /></a>
 
 ---
-###### [次回 2012年5月1日(火) 12:05～12:55](ReadingAgileSamuraiInActSystems20120501)
+###### [次回 2012年5月7日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120507)
