@@ -56,7 +56,8 @@
   3   | 2012/03/08(木) 20:00～ | 第2章 ざっくりわかるアジャイル開発                               | 輪読＆ディスカッション | [告知][03_kokuch] | [詳細][03_detail] 
   4   | 2012/03/22(木) 20:00～ | 第2章 ざっくりわかるアジャイル開発                               | 輪読＆ディスカッション | [告知][04_kokuch] | [詳細][04_detail] 
   5   | 2012/04/12(木) 20:00～ | 第3章 みんなをバスにのせる                                     | 輪読＆ディスカッション | [告知][05_kokuch] | [詳細][05_detail]
-
+  6   | 2012/04/26(木) 20:00～ | 特別編 First ワークショップ＆LT大会                              | 特別編 | [告知][01_tkokuch] | [詳細][01_tdetail]
+ 
 [01_kokuch]: http://kokucheese.com/event/index/24571
 [01_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117
 [02_kokuch]: http://kokucheese.com/event/index/27269
