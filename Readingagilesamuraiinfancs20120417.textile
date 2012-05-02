@@ -1,6 +1,6 @@
 h1. 第1回 アジャイルサムライ読書会inファンコミュニケーションズ道場
 
-← [[AgilesamuraiDojo]]
+← [[Readingagilesamuraiinfancs]]
 
 h2. 開催概要
 
