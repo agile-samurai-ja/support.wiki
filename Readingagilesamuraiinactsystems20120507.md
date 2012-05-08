@@ -70,10 +70,12 @@ _時間切れです。次回は、つづきからです。_
 
 ***
 ## ホワイトボード画像
-準備中
+<a href="https://picasaweb.google.com/lh/photo/NqjLEXGpgf8Regra5TBoMMjKJbplqZlHGFAi6JZY63U?feat=embedwebsite">
+<img src="https://lh3.googleusercontent.com/-Ea56a8sx5tA/T6iUD4r38VI/AAAAAAAAAC4/UEJBHAgjFbw/s144/2012-05-07%252012.56.22.jpg" height="86" width="144" />
 
 ## 読書会風景
-準備中
+<a href="https://picasaweb.google.com/lh/photo/IMg4T1jJD0ONLYhWFwd_v8jKJbplqZlHGFAi6JZY63U?feat=embedwebsite">
+<img src="https://lh6.googleusercontent.com/-0AVt-pxBRPY/T6iUEIotyVI/AAAAAAAAAC4/VlUjLqiy9Hw/s144/DSC_0384.JPG" height="108" width="144" />
 
 ---
 ###### [次回 2012年5月21日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120521)
