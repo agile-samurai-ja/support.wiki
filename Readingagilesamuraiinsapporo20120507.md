@@ -49,6 +49,7 @@
      * BDD: 最初に振る舞い（ストーリー）だけを考える -> コードを書く -> ソースコードを書くまでにワンクッションある
 
 ### BDDとTDD
+ * この辺りの解釈は色々ある
  * BDD
      * Feture: 計算機
      * spec: 足し算ができる
@@ -56,3 +57,7 @@
              -> ここから更に分割したり、exampleをTDDに落として実装したり
  * TDD
      * assertThat(calc.add(3,4), is(7))
+ * RSpecはどちらかというとTDD寄りのテスティングフレームワークなのかなーという話 http://rspec.info/
+     * BDDをやるためにはRSpecが必要という考え方もある
+     * フレームワークではなくて環境という言い方もある
+     * RSpec is testing tool for the Ruby programming language. Born under the banner of Behaviour-Driven Development, it is designed to make Test-Driven Development a productive and enjoyable experience with features.
