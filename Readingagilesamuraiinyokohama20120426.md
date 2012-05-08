@@ -1,4 +1,4 @@
-[←[横浜道場TOP]へ戻る](https://github.com/agile-samurai-ja/support/wiki/
+[←[横浜道場TOP]へ戻る](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama)
 # 特別編　第1回(2012/04/26)
 ## 【開催概要】 
 　<a href="http://kokucheese.com/event/index/33220/" target="_blank">04月26日 アジャイルサムライ読書会　横浜道場　特別編 First
