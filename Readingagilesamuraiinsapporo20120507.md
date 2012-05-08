@@ -61,3 +61,4 @@
      * BDDをやるためにはRSpecが必要という考え方もある
      * フレームワークではなくて環境という言い方もある
      * RSpec is testing tool for the Ruby programming language. Born under the banner of Behaviour-Driven Development, it is designed to make Test-Driven Development a productive and enjoyable experience with features.
+     * Cucumberができた背景（RSpecはBDDを行うには不十分なところがある）
