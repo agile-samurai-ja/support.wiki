@@ -18,4 +18,4 @@
  * [[Readingagilesamuraiinsapporo20120327]]・・・第17回読書会
  * [[Readingagilesamuraiinsapporo20120410]]・・・第18回読書会
  * [[Readingagilesamuraiinsapporo20120424]]・・・第19回読書会
- * [[Readingagilesamuraiinsapporo20120507]]・・・第20回読書会
+ * [[Readingagilesamuraiinsapporo20120508]]・・・第20回読書会
