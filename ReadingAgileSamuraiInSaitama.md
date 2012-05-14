@@ -37,7 +37,12 @@
 
  #agilesamurai #埼玉道場  
   
-  
+### 読書スケジュール
+
+***
+
+http://indare.hateblo.jp/entry/2012/05/08/125702
+
 ### 開催予定  
 
 ***
