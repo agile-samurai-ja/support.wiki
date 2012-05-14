@@ -223,6 +223,13 @@
 <td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInOsaka</td>
 </tr>
 
+<tr>
+<td>埼玉県さいたま市浦和区高砂3-15-1</td>
+<td>埼玉道場</td>
+<td></td>
+<td>地域道場</td>
+<td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInSaitama</td>
+</tr>
 </table>
 
  
