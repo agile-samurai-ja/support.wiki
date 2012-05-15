@@ -71,8 +71,8 @@
 [05_kokuch]: http://kokucheese.com/event/index/32574/
 [05_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120412
 [06_kokuch]: http://kokucheese.com/event/index/36142/
-[06_detail]:
+[06_detail]: 
 [01_tkokuch]: http://kokucheese.com/event/index/33220/
 [01_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120426
 [02_tkokuch]: http://kokucheese.com/event/index/33598/
-[02_tdetail]: 
+[02_tdetail]:  
