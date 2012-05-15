@@ -1,4 +1,4 @@
-← [[Readingagilesamuraiinactsystems]]
+← [[ReadingAgileSamuraiInActSystems]]
 
 # 第2回 アジャイルサムライ読書会 in アクトシステムズ道場
 
