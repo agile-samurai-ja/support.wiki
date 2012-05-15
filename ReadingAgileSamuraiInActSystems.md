@@ -1,4 +1,4 @@
-← [[AgilesamuraiDojo]]
+← [[AgileSamuraiDojo]]
 # アジャイルサムライ読書会 in アクトシステムズ道場
 ## 開催趣旨
 
