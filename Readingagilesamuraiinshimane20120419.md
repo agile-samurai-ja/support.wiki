@@ -1,36 +1,39 @@
+← [[Readingagilesamuraiinshimane]]
+
+### 前回読書会ふりかえり
+[第10回](https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInShimane20120419) 読書会の藩のまとめをプロジェクターに写しながら、発起人の考えを述べさせて頂きました。
+
+### 討論の内容
 <a href="http://www.flickr.com/photos/javubax/7191954066/" title="P1020021 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7240/7191954066_f18199849c_m.jpg" width="240" height="180" alt="P1020021"></a>
 <a href="http://www.flickr.com/photos/javubax/7191953006/" title="P1020023 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7093/7191953006_a9a4f55a7e_m.jpg" width="240" height="180" alt="P1020023"></a>
+
+#### 第12章 ユニットテスト：動くことが分かる
+* エンジニアリングプラクティスが実践できていてアジャイルは支えられているということを再認識したので、もっと技術を磨いて実践したい。品質保証とか、どこまでテストするの？といったところを、お客様とチームが明確にし、お客様に合意を得ながら進めるすることがコツだと思う。
+
+* 色々な人の意見を聞いて、テストの重要性を再認識した。社長のお導きでテスト駆動を実践している。グリーンになった時はすごく快感。それが好きでテストを書いている。テストが楽しいと感じれるようになったので、皆さんにもお勧めです。
+
+* 個人的に遊びでプログラムを書いているが、テストは難しい。テストコードを書くことでプロダクトコードの勉強になるので、テストコードを積極的に書いていきたい。
+
+* 私は以前、テストの自動化を実践してとん挫した経験がある。なぜだめだったのかを片隅において討論していた。前提知識や目的意識をチームがしっかり持つことで初めてうまくいくんだと感じた。
+
+* 開発チームの自信の為にテストがある。そうやっていることをお客さんに理解してもらうことが私の役目だと感じた。ミスしないように頑張ります w
+
+* TDD未経験。テスト忘れとかよくあるので、明日からTDDを実践しようと思います！
+
+* さっきは分かっているような説明をしたが、中々、テストに関しては批判的な意見もあったりして何が正解なのか判断がつかないところがある。改めて、割とこの本にはしっかりと書いてあるし、皆さんの疑問点が聞けて参考になりました。
+
 <a href="http://www.flickr.com/photos/javubax/7191952120/" title="P1020028 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7226/7191952120_587ed7ecab_m.jpg" width="180" height="240" alt="P1020028"></a>
 <a href="http://www.flickr.com/photos/javubax/7191951214/" title="P1020031 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8028/7191951214_c4fbeece8e_m.jpg" width="180" height="240" alt="P1020031"></a>
+
+### ワークショップ ~ インセプションデッキをつくろう ~
+
+#### アジャイルサムライ読書会というコミュニティについて
+
 <a href="http://www.flickr.com/photos/javubax/7191950360/" title="P1020032 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7081/7191950360_eb17e3d0d4_m.jpg" width="240" height="180" alt="P1020032"></a>
 <a href="http://www.flickr.com/photos/javubax/7191949464/" title="P1020045 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7244/7191949464_5da88b179f_m.jpg" width="180" height="240" alt="P1020045"></a>
 <a href="http://www.flickr.com/photos/javubax/7191947302/" title="P1020055 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7073/7191947302_b4fd2dcbc6_m.jpg" width="240" height="180" alt="P1020055"></a>
 <a href="http://www.flickr.com/photos/javubax/7191948098/" title="P1020054 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8146/7191948098_9b4d2e24eb_m.jpg" width="240" height="180" alt="P1020054"></a>
 
-エンジニアリングプラクティスが実践できていてアジャイルは支えられているということを再認識したので、もっと技術を磨いて実践したい。
-品質保証とか、どこまでテストするの？といったところを、お客様とチームが明確にし、お客様に合意を得ながら進めるすることがコツだと思う。
-
-色々な人の意見を聞いて、テストの重要性を再認識した。
-社長のお導きでテスト駆動を実践している。
-グリーンになった時はすごく快感。それが好きでテストを書いている。
-テストが楽しいと感じれるようになったので、皆さんにもお勧めです。
-
-個人的に遊びでプログラムを書いているが、テストは難しい。
-テストコードを書くことでプロダクトコードの勉強になるので、テストコードを積極的に書いていきたい。
-
-私は以前、テストの自動化を実践してとん挫した経験がある。
-なぜだめだったのかを片隅において聞いていた。
-前提知識や目的意識をチームがしっかり持つことで初めてうまくいくんだと感じた。
-
-開発チームの自信の為にテストがある。
-そうやっていることをお客さんに理解してもらうことが私の役目だと感じた。ミスしないように頑張ります w
-
-TDD未経験。テスト忘れとかよくあるので、
-明日からTDDを実践しようと思います！
-
-さっきは分かっているような説明をしたが、
-中々、テストに関しては批判的な意見もあったりして何が正解なのか判断がつかないところがある。
-改めて、割とこの本にはしっかりと書いてあるし、皆さんの疑問点が聞けて参考になりました。
 
 ### Keep
 * 参加する
