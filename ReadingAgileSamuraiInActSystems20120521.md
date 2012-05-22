@@ -98,4 +98,4 @@
   * → ムードメーカが必要、誰かが作る。自然にはできない。
 
 ---
-###### [次回 2012年5月21日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120521)
+###### [次回 2012年6月4日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120604)
