@@ -98,4 +98,9 @@
   * → ムードメーカが必要、誰かが作る。自然にはできない。
 
 ---
+## ホワイトボード画像
+<a href="https://picasaweb.google.com/lh/photo/s85VcD-8zvipF3d3tnFFKUcZIUYh1fvuLAGMhZHig_k?feat=embedwebsite">
+<img src="https://lh4.googleusercontent.com/-jQQgEgGi4fs/T7xZZ59A8CI/AAAAAAAAAFY/6vaGyvXeMkw/s400/2012-05-21%252012.52.31.jpg" height="300" width="400" /></a>
+
+---
 ###### [次回 2012年6月4日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120604)
