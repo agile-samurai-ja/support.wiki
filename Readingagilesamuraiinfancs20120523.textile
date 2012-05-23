@@ -47,7 +47,7 @@ h3. +ディスカッションテーマ+
 
 h3. +ディスカッション内容+
 テーブル①
-!http://farm8.staticflickr.com/7094/7253752412_bd14175162_b.jpg/(テーブル１)!
+!http://farm8.staticflickr.com/7094/7253752412_bd14175162_b.jpg(テーブル1)!
 テーブル②
 !http://www.flickr.com/photos/79127069@N04/7253756644/(テーブル2)!
 テーブル③
