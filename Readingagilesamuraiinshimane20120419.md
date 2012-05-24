@@ -31,10 +31,32 @@
 <a href="http://www.flickr.com/photos/javubax/7191950360/" title="P1020032 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7081/7191950360_eb17e3d0d4_m.jpg" width="240" height="180" alt="P1020032"></a>
 
 ##### 『我々はなぜここにいるのか』
+* 開発者の想い
+    * よいソフトウェアを作るため
+    * 島根のソフトウェア業界を良くしたいと思っている人と出会いたい
+
+* 開発者以外の人の想い
+    * 開発チームと共通の言語を持ちたい（営業部門）
+    * アジャイル手法の良いところ悪いところをユーザーに説明できるようになりたい（営業部門）
+    * 顧客側からもやれることがあるのではという期待（IT利用者）
+
+* この読書会を通じて
+    * アジャイルを理解したい。
+    * 異文化、異業種と接することで視野を広げたり、常識や価値観の再構築がしたい。
 
 <a href="http://www.flickr.com/photos/javubax/7191949464/" title="P1020045 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7244/7191949464_5da88b179f_m.jpg" width="180" height="240" alt="P1020045"></a>
 
 ##### 『エレベーターピッチ』
+
+<pre>
+アジャイルを学びたい
+ソフトウェアに関わる人向けの
+アジャイルサムライ島根道場は、
+読書会です。
+この道場は、アジャイルについて議論することができ、
+本やネットの情報とは違って、
+直接、他の人の生の声を聞くことができる場が備わっています。
+</pre>
 
 <a href="http://www.flickr.com/photos/javubax/7191947302/" title="P1020055 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7073/7191947302_b4fd2dcbc6_m.jpg" width="240" height="180" alt="P1020055"></a>  
 <a href="http://www.flickr.com/photos/javubax/7191948098/" title="P1020054 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8146/7191948098_9b4d2e24eb_m.jpg" width="240" height="180" alt="P1020054"></a>
@@ -72,6 +94,6 @@
 * 今回以降は開発者よりの内容になっていくので予習しておく
 
 ### SAPA ~ ShimaneAgilityPointAverage ~
-x.x → 第11回読書会 → x.x
+13.8 → 第11回読書会 → 17.7
 
 [[Readingagilesamuraiinshimane20120405]] ← → [[Readingagilesamuraiinshimane20120517]]
