@@ -70,7 +70,12 @@ AgileSamuraiという一つのコンテンツを通じて自分の思いを参�
 
     - [第11回まとめ（ReadingAgileSamuraiInShimane20120419）](Readingagilesamuraiinshimane20120419)   
 
-* 第12回 5月17日(木) [19:00〜21:00](http://atnd.org/events/28766)
+* 第12回 5月17日(木) 19:00〜21:00
+[Done](http://atnd.org/events/28766)
+
+    - [第12回まとめ（ReadingAgileSamuraiInShimane20120517）](Readingagilesamuraiinshimane20120517)   
+
+* 第13回 5月31日(木) [19:00〜21:00](http://atnd.org/events/29477)
 
 ## 参加者のポジションペーパー
 自己紹介や参加の動機など、伝えたいことを自由に記載してください。当日の挨拶で使いましょう。
