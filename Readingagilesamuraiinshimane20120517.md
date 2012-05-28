@@ -55,14 +55,14 @@
 ### 発起人ふりかえり
 
 #### Keep
-* 
+* 新規参加者、ありがたい。
 
 #### Problem
 * お題が曖昧すぎて、期待していた結果に結びつけることができなかった。
 * お題探し、相変わらず難しい。
 
 #### Try
-* 
+* ワークショップの準備を入念して、的外れな議論にならないようにする
 
 ### 参加者ふりかえり
 
@@ -120,6 +120,6 @@
 * 活発な議論
 
 ### SAPA ~ ShimaneAgilityPointAverage ~
-x.x → 第12回読書会 → x.x
+10.8 → 第12回読書会 → 12.6
 
 [[Readingagilesamuraiinshimane20120419]] ← → [[Readingagilesamuraiinshimane20120531]]
