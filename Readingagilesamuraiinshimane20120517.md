@@ -4,6 +4,8 @@
 
 [@tsurur](http://twitter.com/tsurur)  による[アクトシステムズでの読書会](https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInActSystems) の紹介
 
+<a href="http://www.flickr.com/photos/javubax/7287325110/" title="IMG_0709 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7071/7287325110_5ef12fca6e_n.jpg" width="320" height="240" alt="IMG_0709"></a>
+
 ### 各藩　討論の内容
 
 #### 第13章 リファクタリング
