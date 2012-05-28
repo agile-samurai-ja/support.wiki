@@ -53,11 +53,10 @@
 * 実際にコードレビューした後リファクタリングするのは、コードレビューの意味が無いのでは？
     * リファクタリングはコードの振る舞いを変えないことが前提なのでレビューの後でもしていいんじゃないと個人的に思う。
         * 振る舞いが変わらないことを保証しないといけない。
-        * 　→　テストコードがあるから安心じゃない。
-        * 　　→　修正した後でレビューするんじゃない、普通は？
+        * 　→　テストコードがあるから安心♪
+        * 　　→　現実では、修正した後でレビューするんじゃない、普通は？
 
 * コードレビューとリファクタリングとテストを弛まなく繰り返すことを推奨しているのではないでしょうか。
-
 
 <a href="http://www.flickr.com/photos/javubax/7271083170/" title="IMG_0737 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7074/7271083170_1f966af0b1_m.jpg" width="240" height="180" alt="IMG_0737"></a>
 <a href="http://www.flickr.com/photos/javubax/7271080700/" title="IMG_0764 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7094/7271080700_8ea8e38ae3_m.jpg" width="180" height="240" alt="IMG_0764"></a>
