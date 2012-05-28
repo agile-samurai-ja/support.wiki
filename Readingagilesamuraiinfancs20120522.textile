@@ -92,7 +92,7 @@ h3. +Try+
 * マスターが欲しい
 * アジャイル開発の導入事例
 * F@Nの話
-**A8.netの紹介
+** A8.netの紹介
 
 h2. リンク
 * "YukarinNote ～第2回 アジャイルサムライ読書会 in ファンコミュニケーションズ道場～":https://yukar.in/note/ckF3Ym
