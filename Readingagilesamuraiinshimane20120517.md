@@ -41,8 +41,23 @@
 <a href="http://www.flickr.com/photos/javubax/7271076460/" title="IMG_0777 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8003/7271076460_02393cebfa_m.jpg" width="240" height="180" alt="IMG_0777"></a>
 <a href="http://www.flickr.com/photos/javubax/7271085936/" title="IMG_0734 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7231/7271085936_d0a9bbf602_m.jpg" width="240" height="180" alt="IMG_0734"></a>
 
-* 
-    * 
+* 機能追加がまったくわくわくしない。
+* 実際に古いシステムだと負債しかないのではないかというレベル。カスタマイズが苦痛だぁ。
+* なので、毎分リファクタリングするというのはワクワクする。
+* でも、知識が無いとできないよね。オブジェクト指向とか。
+* でも、手を止めちゃだめ。あきらめないで！コードを打ちながら成長するんだ。
+
+* リファクタリングをする為にその規約が必要なのではないか。例えば名前付けとか。
+* 日常でもファイル名とか、同じ人でも時間が経てば違う付け方をしたりとか。後で後悔するよね。
+
+* 実際にコードレビューした後リファクタリングするのは、コードレビューの意味が無いのでは？
+    * リファクタリングはコードの振る舞いを変えないことが前提なのでレビューの後でもしていいんじゃないと個人的に思う。
+        * 振る舞いが変わらないことを保証しないといけない。
+        * 　→　テストコードがあるから安心じゃない。
+        * 　　→　修正した後でレビューするんじゃない、普通は？
+
+* コードレビューとリファクタリングとテストを弛まなく繰り返すことを推奨しているのではないでしょうか。
+
 
 <a href="http://www.flickr.com/photos/javubax/7271083170/" title="IMG_0737 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7074/7271083170_1f966af0b1_m.jpg" width="240" height="180" alt="IMG_0737"></a>
 <a href="http://www.flickr.com/photos/javubax/7271080700/" title="IMG_0764 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7094/7271080700_8ea8e38ae3_m.jpg" width="180" height="240" alt="IMG_0764"></a>
