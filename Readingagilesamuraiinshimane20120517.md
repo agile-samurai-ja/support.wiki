@@ -9,18 +9,44 @@
 #### 第13章 リファクタリング
 ##### 虚構藩
 
+<a href="http://www.flickr.com/photos/javubax/7271063052/" title="IMG_0714 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7227/7271063052_afd4fef0e6_m.jpg" width="240" height="180" alt="IMG_0714"></a>
+<a href="http://www.flickr.com/photos/javubax/7271051340/" title="IMG_0767 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7231/7271051340_6e4bca2ca5_m.jpg" width="240" height="180" alt="IMG_0767"></a>
+<a href="http://www.flickr.com/photos/javubax/7271060622/" title="IMG_0749 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7100/7271060622_c49bafd79e_m.jpg" width="240" height="180" alt="IMG_0749"></a>
+
 * 
     * 
+
+<a href="http://www.flickr.com/photos/javubax/7271058342/" title="IMG_0755 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8022/7271058342_7e6a494a9b_m.jpg" width="240" height="180" alt="IMG_0755"></a>
+<a href="http://www.flickr.com/photos/javubax/7271055976/" title="IMG_0757 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7230/7271055976_5671be8c3d_m.jpg" width="180" height="240" alt="IMG_0757"></a>
+<a href="http://www.flickr.com/photos/javubax/7271053630/" title="IMG_0758 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7218/7271053630_9635e480e9_m.jpg" width="180" height="240" alt="IMG_0758"></a>
+
 
 ##### スズキ藩
 
+<a href="http://www.flickr.com/photos/javubax/7271120618/" title="IMG_0715 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7243/7271120618_7c83c8cf69_m.jpg" width="240" height="180" alt="IMG_0715"></a>
+<a href="http://www.flickr.com/photos/javubax/7271117204/" title="IMG_0730 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7077/7271117204_8a0d5c7945_m.jpg" width="240" height="180" alt="IMG_0730"></a>
+<a href="http://www.flickr.com/photos/javubax/7271108944/" title="IMG_0790 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7097/7271108944_9873fba0b0_m.jpg" width="240" height="180" alt="IMG_0790"></a>
+
 * 
     * 
+
+<a href="http://www.flickr.com/photos/javubax/7271114698/" title="IMG_0743 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8028/7271114698_1f8ff798b1_m.jpg" width="240" height="180" alt="IMG_0743"></a>
+<a href="http://www.flickr.com/photos/javubax/7271112856/" title="IMG_0761 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7242/7271112856_9d5a1a962a_m.jpg" width="180" height="240" alt="IMG_0761"></a>
+<a href="http://www.flickr.com/photos/javubax/7271111100/" title="IMG_0762 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7238/7271111100_788969f01e_m.jpg" width="180" height="240" alt="IMG_0762"></a>
+
 
 ##### １－２藩
 
+<a href="http://www.flickr.com/photos/javubax/7271088718/" title="IMG_0716 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7215/7271088718_035651f349_m.jpg" width="240" height="180" alt="IMG_0716"></a>
+<a href="http://www.flickr.com/photos/javubax/7271076460/" title="IMG_0777 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8003/7271076460_02393cebfa_m.jpg" width="240" height="180" alt="IMG_0777"></a>
+<a href="http://www.flickr.com/photos/javubax/7271085936/" title="IMG_0734 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7231/7271085936_d0a9bbf602_m.jpg" width="240" height="180" alt="IMG_0734"></a>
+
 * 
     * 
+
+<a href="http://www.flickr.com/photos/javubax/7271083170/" title="IMG_0737 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7074/7271083170_1f966af0b1_m.jpg" width="240" height="180" alt="IMG_0737"></a>
+<a href="http://www.flickr.com/photos/javubax/7271080700/" title="IMG_0764 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7094/7271080700_8ea8e38ae3_m.jpg" width="180" height="240" alt="IMG_0764"></a>
+<a href="http://www.flickr.com/photos/javubax/7271078464/" title="IMG_0765 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8146/7271078464_92552314b9_m.jpg" width="180" height="240" alt="IMG_0765"></a>
 
 ### ワークショップ
 #### アジャイルの一歩手前 ~ なぜ我々はアジャイルになりたいのか ~
@@ -40,17 +66,29 @@
     * 
         * 
 
+<a href="http://www.flickr.com/photos/javubax/7271048306/" title="IMG_0806 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7083/7271048306_bb41472a6d_m.jpg" width="240" height="180" alt="IMG_0806"></a>
+<a href="http://www.flickr.com/photos/javubax/7271046048/" title="IMG_0812 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7085/7271046048_60d583266d_m.jpg" width="180" height="240" alt="IMG_0812"></a>
+<a href="http://www.flickr.com/photos/javubax/7271044142/" title="IMG_0813 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7212/7271044142_c9696b9211_m.jpg" width="180" height="240" alt="IMG_0813"></a>
+
 ##### スズキ藩の道しるべ
 
 * 
     * 
         * 
 
+<a href="http://www.flickr.com/photos/javubax/7271106820/" title="IMG_0795 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7081/7271106820_1c7d0bc731_m.jpg" width="240" height="180" alt="IMG_0795"></a>
+<a href="http://www.flickr.com/photos/javubax/7271104466/" title="IMG_0815 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7080/7271104466_36aaed2c65_m.jpg" width="180" height="240" alt="IMG_0815"></a>
+<a href="http://www.flickr.com/photos/javubax/7271102708/" title="IMG_0816 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7105/7271102708_3c322be6fc_m.jpg" width="180" height="240" alt="IMG_0816"></a>
+
 ##### １－２藩の道しるべ
 
 * 
     * 
         * 
+
+<a href="http://www.flickr.com/photos/javubax/7271074228/" title="IMG_0787 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7234/7271074228_d80169fdcf_m.jpg" width="240" height="180" alt="IMG_0787"></a>
+<a href="http://www.flickr.com/photos/javubax/7271072208/" title="IMG_0818 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7101/7271072208_855a197ab5_m.jpg" width="180" height="240" alt="IMG_0818"></a>
+<a href="http://www.flickr.com/photos/javubax/7271070362/" title="IMG_0820 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7244/7271070362_fda78574f7_m.jpg" width="180" height="240" alt="IMG_0820"></a>
 
 ### 発起人ふりかえり
 
