@@ -27,4 +27,5 @@
 各回は以下の日程を予定しております。募集はATNDにて実施予定です。  
 * 第1回：2012/04/21(Sat) 18:30 - 21:00 http://atnd.org/events/27350 
  * [[Readingagilesamuraiinchiba20120421]]・・・第1回読書会の議事録
-* 第2回：2012/05/26(Sat) 13:00（仮） - http://atnd.org/events/28265
+* 第2回：2012/05/26(Sat) 13:00 - 16:00 - http://atnd.org/events/28265
+ * [[Readingagilesamuraiinchiba20120526]]・・・第2回読書会の議事録
