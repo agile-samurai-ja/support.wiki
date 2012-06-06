@@ -107,14 +107,15 @@ Agile Nightやろう！
 
 ---
 ## ホワイトボード画像
-<a href="https://picasaweb.google.com/lh/photo/0TrS-Eh5l9nj8R8Hdv32P0IaeM_FTphc2pXezSRfgIE?feat=embedwebsite">
-<img src="https://lh5.googleusercontent.com/-zH_cA5PahUs/T83LIdXSS9I/AAAAAAAAAFs/gbNviWJONOc/s144/DSC_0430.JPG" height="108" width="144" /></a>
+
+<a href="https://picasaweb.google.com/lh/photo/9b_hP9esVcTbRDgu5Du2qkIaeM_FTphc2pXezSRfgIE?feat=embedwebsite">
+<img src="https://lh5.googleusercontent.com/-4VB3mHBVsvg/T83LIhFBlYI/AAAAAAAAAFw/lsco44tMWZo/s144/DSC_0431.JPG" height="108" width="144" /></a>
 
 ---
 ## 読書会風景
 
-<a href="https://picasaweb.google.com/lh/photo/9b_hP9esVcTbRDgu5Du2qkIaeM_FTphc2pXezSRfgIE?feat=embedwebsite">
-<img src="https://lh5.googleusercontent.com/-4VB3mHBVsvg/T83LIhFBlYI/AAAAAAAAAFw/lsco44tMWZo/s144/DSC_0431.JPG" height="108" width="144" /></a>
+<a href="https://picasaweb.google.com/lh/photo/0TrS-Eh5l9nj8R8Hdv32P0IaeM_FTphc2pXezSRfgIE?feat=embedwebsite">
+<img src="https://lh5.googleusercontent.com/-zH_cA5PahUs/T83LIdXSS9I/AAAAAAAAAFs/gbNviWJONOc/s144/DSC_0430.JPG" height="108" width="144" /></a>
 
 ---
 ###### [次回 2012年6月18日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120618)
