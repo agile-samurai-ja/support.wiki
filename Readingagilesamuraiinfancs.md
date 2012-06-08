@@ -10,9 +10,9 @@
 * ファンコミュニケーションズ道場のハッシュタグは、「#agilesamurai #FAN道場」とさせて頂きます。
 
 ## 予定と実績
-第1回　2012年4月17日(火) 19:00〜21:00　（第Ⅰ部）　[ATNDでの告知ページ](http://atnd.org/events/27012) / [実績まとめ（編集中）](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinfancs20120417)<BR>
+第1回　2012年4月17日(火) 19:00〜21:00　（第Ⅰ部）　[ATNDでの告知ページ](http://atnd.org/events/27012) / [実績まとめ](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinfancs20120417)<BR>
 第2回　2012年5月22日(火) 19:00〜21:00　（第Ⅱ部）　[ATNDでの告知ページ](http://atnd.org/events/28011) / [実績まとめ](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinfancs20120522)<BR>
-第3回　2012年6月19日(火) 19:00〜21:00　（第Ⅲ部）　[ATNDでの告知ページ](http://atnd.org/events/29385)<BR>
+第3回　2012年6月19日(火) 19:00〜21:30　（第Ⅲ部）　[ATNDでの告知ページ](http://atnd.org/events/29385)<BR>
 
 ## FAQ
 Q. 社外の人でも参加できますか？
