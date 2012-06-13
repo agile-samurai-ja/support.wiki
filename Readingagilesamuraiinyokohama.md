@@ -59,6 +59,8 @@
   6   | 2012/04/26(木) 20:00～ | 特別編 First ワークショップ＆LT大会                              | 特別編 | [告知][01_tkokuch] | [詳細][01_tdetail]
   7   | 2012/05/10(木) 20:00～ | アジャイルサムライ読書会 横浜道場 「全体像を捉える」                                     | 輪読＆ディスカッション | [告知][06_kokuch] | [詳細][06_detail]
   8   | 2012/05/25(金) 19:30～ | 横浜道場 特別編 「アジャイル開発 基本のキ」                              | 特別編 | [告知][02_tkokuch] | [詳細][02_tdetail]
+  9   | 2012/06/07(木) 20:00～ | アジャイルサムライ読書会 横浜道場 「具現化させる」                         | 輪読＆ディスカッション | [告知][07_kokuch] | [詳細][07_detail]
+  10   | 2012/06/21(木) 20:00～ | アジャイルサムライ読書会 横浜道場 「荒ぶる四天王」                         | 輪読＆ディスカッション | [告知][08_kokuch] | [詳細][08_detail]
  
 [01_kokuch]: http://kokucheese.com/event/index/24571
 [01_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117
@@ -76,3 +78,9 @@
 [01_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120426
 [02_tkokuch]: http://kokucheese.com/event/index/33598/
 [02_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120525
+
+[07_kokuch]: http://kokucheese.com/event/index/39780/
+[07_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120607
+
+[08_kokuch]: http://kokucheese.com/event/index/41309/
+[08_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120621
