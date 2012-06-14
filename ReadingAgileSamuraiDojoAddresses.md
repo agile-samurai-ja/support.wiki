@@ -230,6 +230,14 @@
 <td>地域道場</td>
 <td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInSaitama</td>
 </tr>
+
+<tr>
+<td>福岡県福岡市中央区大名1丁目14-28 第一松村ビル 302</td>
+<td>福岡道場</td>
+<td></td>
+<td>地域道場</td>
+<td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInFukuoka</td>
+</tr>
 </table>
 
  
