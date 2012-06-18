@@ -4,6 +4,8 @@
 
 [@takaokouji](http://twitter.com/takaokouji) による **勉強会をはじめよう**
 
+<a href="http://www.flickr.com/photos/javubax/7172476655/" title="P1020710 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8012/7172476655_ca2f2e0a49_m.jpg" width="240" height="180" alt="P1020710"></a>
+
 ### 各藩　討論の内容
 
 #### 第14章 TDD
@@ -12,7 +14,15 @@
 ##### RCMP藩
 
 ##### Silver小学生藩
-
+<a href="http://www.flickr.com/photos/javubax/7172458299/" title="P1020741 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7102/7172458299_9000c4493e_m.jpg" width="240" height="180" alt="P1020741"></a>
+<a href="http://www.flickr.com/photos/javubax/7357667432/" title="P1020777 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7075/7357667432_24d46eb070_m.jpg" width="240" height="180" alt="P1020777"></a>
+<a href="http://www.flickr.com/photos/javubax/7357678148/" title="P1020729 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8164/7357678148_3dcd2922e9_m.jpg" width="240" height="180" alt="P1020729"></a>
+<a href="http://www.flickr.com/photos/javubax/7172454899/" title="P1020746 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8014/7172454899_8e436cae58_m.jpg" width="240" height="180" alt="P1020746"></a>
+<a href="http://www.flickr.com/photos/javubax/7172448239/" title="P1020791 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7214/7172448239_895c0855eb_m.jpg" width="180" height="240" alt="P1020791"></a>
+<a href="http://www.flickr.com/photos/javubax/7357660882/" title="P1020792 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7238/7357660882_87e82c008f_m.jpg" width="180" height="240" alt="P1020792"></a>
+<a href="http://www.flickr.com/photos/javubax/7172441305/" title="P1020803 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7071/7172441305_16e8edcd46_m.jpg" width="240" height="180" alt="P1020803"></a>
+<a href="http://www.flickr.com/photos/javubax/7172438071/" title="P1020825 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7236/7172438071_2c0953ffac_m.jpg" width="180" height="240" alt="P1020825"></a>
+<a href="http://www.flickr.com/photos/javubax/7357650648/" title="P1020826 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7243/7357650648_c23f82700a_m.jpg" width="180" height="240" alt="P1020826"></a>
 ### ワークショップ
 #### 実行可能なプラクティス produced by [@takaokouji](http://twitter.com/takaokouji)
 
