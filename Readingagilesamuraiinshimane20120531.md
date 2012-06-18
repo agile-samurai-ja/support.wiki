@@ -14,6 +14,9 @@
 <a href="http://www.flickr.com/photos/javubax/7172372467/" title="P1020736 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7103/7172372467_c4f2598e8d_m.jpg" width="240" height="180" alt="P1020736"></a>
 <a href="http://www.flickr.com/photos/javubax/7357584576/" title="P1020759 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7217/7357584576_54eff07f7a_m.jpg" width="240" height="180" alt="P1020759"></a>
 
+* 
+    * 
+        * 
 
 
 
@@ -40,6 +43,28 @@
 <a href="http://www.flickr.com/photos/javubax/7172458299/" title="P1020741 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7102/7172458299_9000c4493e_m.jpg" width="240" height="180" alt="P1020741"></a>
 <a href="http://www.flickr.com/photos/javubax/7357678148/" title="P1020729 by jaVuBax, on Flickr"><img 
 src="http://farm9.staticflickr.com/8164/7357678148_3dcd2922e9_m.jpg" width="240" height="180" alt="P1020729"></a>
+
+* テストを繰り返すとあるが、どこまでサイクルを繰り返すのか。
+    * 全てのストーリーの受け入れ条件を満たすまで繰り返す。
+    * 危なっかしいところはテストする。全てをテストするわけではない。なぜか？
+        * このプロダクトコードにはどういう意図があるのかということを共有する為のテストファースト。自分がこう考えているということを示すことが大事。また、自分だけの考えで進めるのではなくて、他人にレビューしてもらうことが大事。
+
+* TDDで複雑さに立ち向かうけど、TDDは後から効いてくるもの。初めから定量的な効果を示すことはできないから顧客の理解を得ることが難しい。
+
+* 質疑応答
+    * 全機能に対してテストを書くことに対してどう思いますか？
+        * 最初から全て書くことはむずかしい。テストコードを書いてアプリケーションのやりたいことを明確にしたうえで他人と共有して、
+テストコードの正しさをカバーしていく。それを目の前のストーリーに対して集中して行う。そういった活動を繰り返しながら、プロダクトを育てて行くことが正しいと思います。
+
+
+
+
+
+
+
+
+
+
 
 
 <a href="http://www.flickr.com/photos/javubax/7172454899/" title="P1020746 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8014/7172454899_8e436cae58_m.jpg" width="240" height="180" alt="P1020746"></a>
