@@ -10,19 +10,47 @@
 
 #### 第14章 TDD
 ##### テクノオールスターズ藩
+<a href="http://www.flickr.com/photos/javubax/7172375559/" title="P1020722 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7105/7172375559_2794f1dabb_m.jpg" width="240" height="180" alt="P1020722"></a>
+<a href="http://www.flickr.com/photos/javubax/7172372467/" title="P1020736 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7103/7172372467_c4f2598e8d_m.jpg" width="240" height="180" alt="P1020736"></a>
+<a href="http://www.flickr.com/photos/javubax/7357584576/" title="P1020759 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7217/7357584576_54eff07f7a_m.jpg" width="240" height="180" alt="P1020759"></a>
+
+
+
+
+<a href="http://www.flickr.com/photos/javubax/7172366569/" title="P1020769 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7231/7172366569_14a69dec69_m.jpg" width="240" height="180" alt="P1020769"></a>
+<a href="http://www.flickr.com/photos/javubax/7357579700/" title="P1020780 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8165/7357579700_37fa63226e_m.jpg" width="180" height="240" alt="P1020780"></a>
+<a href="http://www.flickr.com/photos/javubax/7172360811/" title="P1020781 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7080/7172360811_ec81c3b8fb_m.jpg" width="180" height="240" alt="P1020781"></a>
 
 ##### RCMP藩
+<a href="http://www.flickr.com/photos/javubax/7393382866/" title="P1020720 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7223/7393382866_9bc1fb6e82_m.jpg" width="240" height="180" alt="P1020720"></a>
+<a href="http://www.flickr.com/photos/javubax/7357634012/" title="P1020731 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8027/7357634012_6437e39411_m.jpg" width="240" height="180" alt="P1020731"></a>
+<a href="http://www.flickr.com/photos/javubax/7357617152/" title="P1020814 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8025/7357617152_fece0f8ec8_m.jpg" width="240" height="180" alt="P1020814"></a>
+
+
+
+
+<a href="http://www.flickr.com/photos/javubax/7357630550/" title="P1020757 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7231/7357630550_49ff000580_m.jpg" width="240" height="180" alt="P1020757"></a>
+<a href="http://www.flickr.com/photos/javubax/7357627234/" title="P1020786 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8167/7357627234_29c89b007e_m.jpg" width="180" height="240" alt="P1020786"></a>
+<a href="http://www.flickr.com/photos/javubax/7357623726/" title="P1020787 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7236/7357623726_e72a2e9598_m.jpg" width="180" height="240" alt="P1020787"></a>
+
+
 
 ##### Silver小学生藩
-<a href="http://www.flickr.com/photos/javubax/7172458299/" title="P1020741 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7102/7172458299_9000c4493e_m.jpg" width="240" height="180" alt="P1020741"></a>
 <a href="http://www.flickr.com/photos/javubax/7357667432/" title="P1020777 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7075/7357667432_24d46eb070_m.jpg" width="240" height="180" alt="P1020777"></a>
-<a href="http://www.flickr.com/photos/javubax/7357678148/" title="P1020729 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8164/7357678148_3dcd2922e9_m.jpg" width="240" height="180" alt="P1020729"></a>
+<a href="http://www.flickr.com/photos/javubax/7172458299/" title="P1020741 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7102/7172458299_9000c4493e_m.jpg" width="240" height="180" alt="P1020741"></a>
+<a href="http://www.flickr.com/photos/javubax/7357678148/" title="P1020729 by jaVuBax, on Flickr"><img 
+src="http://farm9.staticflickr.com/8164/7357678148_3dcd2922e9_m.jpg" width="240" height="180" alt="P1020729"></a>
+
+
 <a href="http://www.flickr.com/photos/javubax/7172454899/" title="P1020746 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8014/7172454899_8e436cae58_m.jpg" width="240" height="180" alt="P1020746"></a>
 <a href="http://www.flickr.com/photos/javubax/7172448239/" title="P1020791 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7214/7172448239_895c0855eb_m.jpg" width="180" height="240" alt="P1020791"></a>
 <a href="http://www.flickr.com/photos/javubax/7357660882/" title="P1020792 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7238/7357660882_87e82c008f_m.jpg" width="180" height="240" alt="P1020792"></a>
-<a href="http://www.flickr.com/photos/javubax/7172441305/" title="P1020803 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7071/7172441305_16e8edcd46_m.jpg" width="240" height="180" alt="P1020803"></a>
-<a href="http://www.flickr.com/photos/javubax/7172438071/" title="P1020825 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7236/7172438071_2c0953ffac_m.jpg" width="180" height="240" alt="P1020825"></a>
-<a href="http://www.flickr.com/photos/javubax/7357650648/" title="P1020826 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7243/7357650648_c23f82700a_m.jpg" width="180" height="240" alt="P1020826"></a>
+
+
+
+
+
+
 ### ワークショップ
 #### 実行可能なプラクティス produced by [@takaokouji](http://twitter.com/takaokouji)
 
@@ -36,10 +64,19 @@
     * チーム毎に発表
 
 ##### テクノオールスターズ藩
+<a href="http://www.flickr.com/photos/javubax/7172357839/" title="P1020820 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8145/7172357839_cb0aed134d_m.jpg" width="240" height="180" alt="P1020820"></a>
+<a href="http://www.flickr.com/photos/javubax/7172354879/" title="P1020821 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8149/7172354879_1f28a685d3_m.jpg" width="180" height="240" alt="P1020821"></a>
+<a href="http://www.flickr.com/photos/javubax/7172351359/" title="P1020822 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8141/7172351359_eb256ce3b7_m.jpg" width="180" height="240" alt="P1020822"></a>
 
 ##### RCMP藩
+<a href="http://www.flickr.com/photos/javubax/7172404247/" title="P1020813 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8160/7172404247_48039e401d_m.jpg" width="240" height="180" alt="P1020813"></a>
+<a href="http://www.flickr.com/photos/javubax/7172398029/" title="P1020823 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7072/7172398029_91d8cda55b_m.jpg" width="180" height="240" alt="P1020823"></a>
+<a href="http://www.flickr.com/photos/javubax/7172394275/" title="P1020824 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7238/7172394275_b8ceee48d5_m.jpg" width="180" height="240" alt="P1020824"></a>
 
 ##### Silver小学生藩
+<a href="http://www.flickr.com/photos/javubax/7172441305/" title="P1020803 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7071/7172441305_16e8edcd46_m.jpg" width="240" height="180" alt="P1020803"></a>
+<a href="http://www.flickr.com/photos/javubax/7172438071/" title="P1020825 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7236/7172438071_2c0953ffac_m.jpg" width="180" height="240" alt="P1020825"></a>
+<a href="http://www.flickr.com/photos/javubax/7357650648/" title="P1020826 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7243/7357650648_c23f82700a_m.jpg" width="180" height="240" alt="P1020826"></a>
 
 ### 発起人ふりかえり
 
