@@ -50,7 +50,7 @@ _解決策はひとつではないし、解決できない話しもあるかも�
 ## 開催実績
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
 * [第6回 2012年06月18日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120618)
- - 第4章 全体像を捉える
+ - 第4章 全体像を捉える _4.2 エレベータピッチを作る まで_
 
 * [第5回 2012年06月04日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120604)
  - 前回の「ふりかえり」
