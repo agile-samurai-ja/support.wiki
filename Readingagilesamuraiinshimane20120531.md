@@ -138,6 +138,20 @@ src="http://farm9.staticflickr.com/8164/7357678148_3dcd2922e9_m.jpg" width="240"
 <a href="http://www.flickr.com/photos/javubax/7172398029/" title="P1020823 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7072/7172398029_91d8cda55b_m.jpg" width="180" height="240" alt="P1020823"></a>
 <a href="http://www.flickr.com/photos/javubax/7172394275/" title="P1020824 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7238/7172394275_b8ceee48d5_m.jpg" width="180" height="240" alt="P1020824"></a>
 
+* 既に取り組んでいるプラクティス
+    * ユーザーストーリー
+        * イニシャルコストがほぼ不要。デメリットが無い。
+        * 使い勝手の悪い機能が減った。
+    * カンバン
+        * 実現が容易
+        * ゴールが見えるようになった。
+* 実現が難しいプラクティス
+    * インセプションデッキ
+        * バックグラウンドや環境によってできるできないがあるから。
+        * → まずはできるものからやってみてはいかがでしょうか。
+* まとめ
+    * 自分自身のおかれている環境によってプラクティスを取捨選択することが大事。
+
 ##### Silver小学生藩
 
 * 既に取り組んでいるプラクティス
@@ -158,6 +172,7 @@ src="http://farm9.staticflickr.com/8164/7357678148_3dcd2922e9_m.jpg" width="240"
     * 常時やり取りできるということが甘えに繋がったりしないか？
         * あると思います。利害が一致しているが立場は違うので適度な緊張感がある。ただ、電話なら割り込みが入りそう。少し遅れても大丈夫という緩い感じがIRCのメリットとしてあると感じる。ロギングしとけば記録も残るし。
     * お客さんがIRCが得意だったからIRCが選択されただけであって、電話が良ければ電話を選択する。お客様が得意なツールに合わせることが重要。
+
 <a href="http://www.flickr.com/photos/javubax/7172441305/" title="P1020803 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7071/7172441305_16e8edcd46_m.jpg" width="240" height="180" alt="P1020803"></a>
 <a href="http://www.flickr.com/photos/javubax/7172438071/" title="P1020825 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7236/7172438071_2c0953ffac_m.jpg" width="180" height="240" alt="P1020825"></a>
 <a href="http://www.flickr.com/photos/javubax/7357650648/" title="P1020826 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7243/7357650648_c23f82700a_m.jpg" width="180" height="240" alt="P1020826"></a>
