@@ -11,12 +11,17 @@ Akita.m(開催地秋田)内で開催するアジャイルサムライの読書�
 
 
 ### 開催予定
+* 第8回 ：2012/6/20(水) 14:00～  [[ReadingAgileSamuraiInAkitam20120620]]
+    * 読書範囲  
+        * 第10章 アジャイルな意思疎通の作戦
+    * 募集 : [Akita.m 第34回(秋田県)](http://kokucheese.com/event/index/40472/)   
+
+### 開催記録
 * 第7回 ：2012/4/25(水) 14:00～  [[ReadingAgileSamuraiInAkitam20120425]]
     * 読書範囲  
         * 第9章 イテレーションの運営:現実させる
-    * 募集 : [Akita.m 第32回(秋田県)](http://kokucheese.com/event/index/34674/)   
+    * 募集(終了しました) : [Akita.m 第32回(秋田県)](http://kokucheese.com/event/index/34674/)   
 
-### 開催記録
 * 第6回 ：2012/3/7(水) 14:00～  [[ReadingAgileSamuraiInAkitam20120307]]
     * 読書範囲  
         * 第8章 アジャイルな計画づくり:現実と向き合う
