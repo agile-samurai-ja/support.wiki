@@ -129,15 +129,28 @@ src="http://farm9.staticflickr.com/8164/7357678148_3dcd2922e9_m.jpg" width="240"
     * チーム毎に発表
 
 ##### テクノオールスターズ藩
+* 採用しているプラクティス
+    * TDD
+        * ツールが充実している。テストデータの自動生成など。
+    * TiDD
+        * redmineを使っている。テスト駆動をチケットで管理することで、タスクが見えやすくなる。
+* 採用可能なプラクティス
+    * ItretionZERO
+        * これから新しいメンバーで新しい価値を創ろうとする時には準備作業が必要。
+        * 集まったメンバーが業務を理解しているか、技術的なレベルを確認する為。
+* 質疑応答
+    * TDDとTiDDの時間に余裕が無いとできない？
+        * テストコードを書くことが個人的には得意じゃない。プロダクトコードと同じぐらいテストを書くことに時間を費やしている。時間に余裕がないと難しいと感じています。
+    * TDDの中のテストコードを書いている時間は見えないコストだと思います。経営者としてそのコストをどう感じるか？
+        * 我々はシステム開発をしている。プロ集団としてある一定のレベルには達していないといけない。そういう意味で全てのテストコードを書く必要はない。複雑なところ不安な所にテストコードを入れて開発すればよい。ただ、最終的に品質のいいものを作らないと、返ってトータルコストが増えてしまうので必要なことだと思います。テストコードを作っているからといって生産性が落ちているという解釈はしていなくて、品質の高いものを作ろうしていると解釈しています。
+        * テストコードを書いているときは価値を生んでないように思えて不安。そういう言葉が経営層や営業から聞こえてくると担当としては仕事がしやすいなと思いました。
+        * 我々は行政のシステムを収めることが多い。行政からはしばしばテストのエビデンスを求められる。テスト仕様書とかテスト結果を添付するという納品物を作るだけの為の作業、これは無駄だと感じている。それに比べるとテストコードを書くことはとても生産的なことだと思います。
+
 <a href="http://www.flickr.com/photos/javubax/7172357839/" title="P1020820 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8145/7172357839_cb0aed134d_m.jpg" width="240" height="180" alt="P1020820"></a>
 <a href="http://www.flickr.com/photos/javubax/7172354879/" title="P1020821 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8149/7172354879_1f28a685d3_m.jpg" width="180" height="240" alt="P1020821"></a>
 <a href="http://www.flickr.com/photos/javubax/7172351359/" title="P1020822 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8141/7172351359_eb256ce3b7_m.jpg" width="180" height="240" alt="P1020822"></a>
 
 ##### RCMP藩
-<a href="http://www.flickr.com/photos/javubax/7172404247/" title="P1020813 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8160/7172404247_48039e401d_m.jpg" width="240" height="180" alt="P1020813"></a>
-<a href="http://www.flickr.com/photos/javubax/7172398029/" title="P1020823 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7072/7172398029_91d8cda55b_m.jpg" width="180" height="240" alt="P1020823"></a>
-<a href="http://www.flickr.com/photos/javubax/7172394275/" title="P1020824 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7238/7172394275_b8ceee48d5_m.jpg" width="180" height="240" alt="P1020824"></a>
-
 * 既に取り組んでいるプラクティス
     * ユーザーストーリー
         * イニシャルコストがほぼ不要。デメリットが無い。
@@ -151,6 +164,10 @@ src="http://farm9.staticflickr.com/8164/7357678148_3dcd2922e9_m.jpg" width="240"
         * → まずはできるものからやってみてはいかがでしょうか。
 * まとめ
     * 自分自身のおかれている環境によってプラクティスを取捨選択することが大事。
+
+<a href="http://www.flickr.com/photos/javubax/7172404247/" title="P1020813 by jaVuBax, on Flickr"><img src="http://farm9.staticflickr.com/8160/7172404247_48039e401d_m.jpg" width="240" height="180" alt="P1020813"></a>
+<a href="http://www.flickr.com/photos/javubax/7172398029/" title="P1020823 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7072/7172398029_91d8cda55b_m.jpg" width="180" height="240" alt="P1020823"></a>
+<a href="http://www.flickr.com/photos/javubax/7172394275/" title="P1020824 by jaVuBax, on Flickr"><img src="http://farm8.staticflickr.com/7238/7172394275_b8ceee48d5_m.jpg" width="180" height="240" alt="P1020824"></a>
 
 ##### Silver小学生藩
 
