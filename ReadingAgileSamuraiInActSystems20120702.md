@@ -50,7 +50,8 @@
 ---
 ## ホワイトボード画像
 
-準備中
+<a href="https://picasaweb.google.com/lh/photo/PD2Reip2HESt4XIVil357I1BopFAZ9XiNjvvR0ephfQ?feat=embedwebsite">
+<img src="https://lh4.googleusercontent.com/-V7Yr9ntvApY/T_O4InHiqkI/AAAAAAAAAHA/z2PEsd15Yhg/s144/DSC_0507.JPG" height="108" width="144" /></a>
 
 ---
 ###### [次回 2012年07月16日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120716)
