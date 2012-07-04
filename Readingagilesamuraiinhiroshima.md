@@ -75,6 +75,7 @@
 
 第八回(繰)2012/07/03　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
 　　　　ATND: http://atnd.org/events/30222<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120703<br>
 
 第九回　2012/07/17　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
 
