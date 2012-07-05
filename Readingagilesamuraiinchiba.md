@@ -29,3 +29,5 @@
  * [[Readingagilesamuraiinchiba20120421]]・・・第1回読書会の議事録
 * 第2回：2012/05/26(Sat) 13:00 - 16:00 - http://atnd.org/events/28265
  * [[Readingagilesamuraiinchiba20120526]]・・・第2回読書会の議事録
+* 第3回：2012/06/30(Sat) 13:00 - 16:00 - http://atnd.org/events/29982
+ * [[Readingagilesamuraiinchiba20120630]]・・・第3回読書会の議事録
