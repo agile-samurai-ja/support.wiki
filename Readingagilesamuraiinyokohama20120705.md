@@ -1,7 +1,7 @@
 [←[横浜道場TOP]へ戻る](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama)
 # アジャイルサムライ読書会 横浜道場 「ユーザーストーリーを集める」(2012/07/05)
 ## 【開催概要】 
-　<a href="http://kokucheese.com/event/index/42827/" target="_blank">06月21日 アジャイルサムライ読書会 横浜道場 「ユーザーストーリーを集める」
+　<a href="http://kokucheese.com/event/index/42827/" target="_blank">07月05日 アジャイルサムライ読書会 横浜道場 「ユーザーストーリーを集める」
 </a>
 
 
