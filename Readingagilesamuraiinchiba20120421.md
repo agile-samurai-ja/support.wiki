@@ -1,6 +1,8 @@
 # アジャイルサムライ読書会 千葉道場 第1回 議事録
-読書会の中で話題にあがったものを記録しました。
+読書会の中で話題にあがったものを記録しました。  
 参加者は、自由に編集してください。
+
+[アジャイルサムライ読書会 千葉道場 トップへ](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinchiba)
 
 ## ■ 参加人数
 * 4名
