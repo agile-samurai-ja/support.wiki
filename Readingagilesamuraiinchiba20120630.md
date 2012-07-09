@@ -1,6 +1,8 @@
 # アジャイルサムライ読書会 千葉道場 第3回 議事録 
 参加者は、自由に編集してください。
 
+[アジャイルサムライ読書会 千葉道場 トップへ](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinchiba)
+
 ## ■ 参加人数
 * 2名
 
