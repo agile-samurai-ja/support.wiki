@@ -34,6 +34,15 @@
 * [[ReadingAgileSamuraiInOsaka]] ... 大阪道場での読書会
 * [[ReadingAgileSamuraiInFukuoka]] ... 福岡道場での読書会
 
+### 主に道場主催者の人たち向け
+
+facebookにAgile Samurai Dojosというグループを作りました(だいぶ前につくったものを改名)。
+
+https://www.facebook.com/groups/253439108023391/
+
+closedなので、誰でも見れますが、postするには参加申請が必要です――とはいえ、お気軽に参加申請をどうぞ。
+
+
 ### 道場一覧情報(Google Maps)
 
 * [住所の入力で複数の場所を地図に表示 | BatchGeo](http://www.batchgeo.com/jp/) を利用して作成しました。(下記画像クリックでMapに遷移します)  
