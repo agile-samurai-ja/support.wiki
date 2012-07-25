@@ -45,6 +45,7 @@
   10   | 2012/06/21(木) 20:00～ | アジャイルサムライ読書会 横浜道場 「荒ぶる四天王」                         | 輪読＆ディスカッション | [告知][08_kokuch] | [詳細][08_detail]
    11   | 2012/07/5(木) 20:00～ | アジャイルサムライ読書会　横浜道場「ユーザーストーリーを集める」   | 輪読＆ディスカッション | [告知][09_kokuch] | [詳細][09_detail]
   12   | 2012/07/19(木) 19:30～ | アジャイルサムライ読書会 横浜道場 特別編 「アジャイルは組織を変えられるのか」   | 特別編 | [告知][03_tkokuch] | [詳細][03_tdetail]
+   13   | 2012/08/9(木) 20:00～ | アジャイルサムライ読書会　横浜道場「ストーリー収集ワークショップを開催しよう」   | 輪読＆ディスカッション | [告知][10_kokuch] | [詳細][10_detail]
 
 [01_kokuch]: http://kokucheese.com/event/index/24571
 [01_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117
@@ -75,3 +76,7 @@
 
 [03_tkokuch]: http://partake.in/events/8b888e57-e3d3-4703-a456-4c042bcaf429
 [03_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120719
+
+
+[10_kokuch]: http://connpass.com/event/834/
+[10_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120809
