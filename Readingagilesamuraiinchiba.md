@@ -32,3 +32,4 @@
 * 第3回：2012/06/30(Sat) 13:00 - 16:00 - http://atnd.org/events/29982
  * [[Readingagilesamuraiinchiba20120630]]・・・第3回読書会の議事録
 * 第4回：2012/07/28(Sat) 13:00 - 16:00 - http://atnd.org/events/30590
+ * [[Readingagilesamuraiinchiba20120728]]・・・第4回読書会の議事録
