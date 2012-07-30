@@ -14,7 +14,7 @@
 第2回　2012年5月22日(火) 19:00〜21:00　（第Ⅱ部）　[ATNDでの告知ページ](http://atnd.org/events/28011) / [実績まとめ](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinfancs20120522)<BR>
 第3回　2012年7月03日(火) 19:00〜21:30　（第Ⅲ部）　[ATNDでの告知ページ](http://atnd.org/events/30213) / [実績まとめ](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinfancs20120703)<BR>
 第4回　2012年7月24日(火) 19:30〜22:00　（第Ⅳ部）　[ATNDでの告知ページ](http://atnd.org/events/30552) / [実績まとめ](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinfancs20120724)<BR>
-第5回　2012年8月21日(火) 19:30〜22:00　（第Ⅴ部）　[ATNDでの告知ページ](http://atnd.org/events/31211)
+第5回　2012年8月21日(火) 19:30〜22:00　（第Ⅴ部・最終回）　[ATNDでの告知ページ](http://atnd.org/events/31211)
 
 ## FAQ
 Q. 社外の人でも参加できますか？
