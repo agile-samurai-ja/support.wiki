@@ -51,6 +51,8 @@ _解決策はひとつではないし、解決できない話しもあるかも�
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
 
 * [第9回 2012年08月06日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120806)
+ - 雑談
+ - ふりかえり
 
 * [第8回 2012年07月17日(火) 12:05～12:55](ReadingAgileSamuraiInActSystems20120717)
  - 第4章 全体像を捉える _4.5 「ご近所さん」を探せ_
