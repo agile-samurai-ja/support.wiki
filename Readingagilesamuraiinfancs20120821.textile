@@ -10,4 +10,4 @@ h2. 開催概要
 
 
 h2. リンク
-* "YukarinNote ～第4回 アジャイルサムライ読書会 in ファンコミュニケーションズ道場～":https://yukar.in/note/ckFkCP
+* "YukarinNote ～第5回 アジャイルサムライ読書会 in ファンコミュニケーションズ道場～":https://yukar.in/note/ckFkCP
