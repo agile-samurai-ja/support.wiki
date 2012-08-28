@@ -39,3 +39,5 @@
 
 ## マスターセンセイと熱心な弟子 p259
 
+# link
+[アジャイルサムライ読書会 in 廣島道場](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima)
