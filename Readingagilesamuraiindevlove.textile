@@ -20,7 +20,7 @@ h3. +概要・進行+
 |【第二回】<br />発展|2011/09/20|第6章～<br />第7章|ユーザーストーリー作り実践<br />タスク分割実践|nil|Facebook<br />グループ<br />上にて告知|"URL":ReadingAgileSamuraiInDevLOVE20110920|
 |【第三回】<br />深化|2011/10/20|第8章～<br />第11章|タスクカンバンとバーンダウンチャート実習<br />ストーリー計画ミーティング実践|通りすがりの<br />"@haradakiro":http://twitter.com/haradakiro さん|Facebook<br />グループ<br />上にて告知||
 |【第四回】<br />展開|2011/12/04|第12章～<br />第15章|開発Day（第V部実践）<br />第3回までの訓練を元に開発を行う|"@t_wada":http://twitter.com/t_wada さん|Facebook<br />グループ<br />上にて告知||
-|【第五回】<br />飛翔|2012/01/28|第15章8節|各チーム成果発表|"@kakutani":http://twitter.com/kakutani さん<br /> "@nawoto":http://twitter.com/nawoto さん|Facebook<br />グループ<br />上にて告知||
+|【第五回】<br />飛翔|2012/01/28|第15章8節|各チーム成果発表|"@kakutani":http://twitter.com/kakutani さん<br /> "@nawoto":http://twitter.com/nawoto さん|Facebook<br />グループ<br />上にて告知|"URL":ReadingAgileSamuraiInDevLOVE20120128|
 
 h2. *弐周目*
 
