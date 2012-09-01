@@ -1,0 +1,19 @@
+"【←DevLOVE道場TOPに戻る】":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindevlove
+
+h2. *アジャイルサムライ DevLOVE道場 第四回展開*
+
+h3. *開催概要*
+
+|_. Date |2011年12月04日 11:00~19:00|
+|_. At |市ヶ谷健保会館|
+|_. Master |"@t_wada":http://twitter.com/t_wada 師範代|
+|_. TimeTable|11:30 アイスブレイク<br />11:45 和田師範代によるセッション<br />12:45 休憩<br />14:00 開発<br />17:00 休憩<br />17:30 ふりかえり<br />19:00 2次会|
+
+h3. *関連Blogエントリ*
+
+h4. 個人Blogとか
+ * "アジャイルサムライ #devlove 道場第4回":http://d.hatena.ne.jp/takigawa401/20111204/1323008595
+
+h3. 発表結果
+
+h3. 実践風景
