@@ -1,0 +1,23 @@
+"【←DevLOVE道場TOPに戻る】":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindevlove
+
+h2. *アジャイルサムライ DevLOVE道場 第五回飛翔*
+
+h3. *開催概要*
+ * "アジャイルサムライDevLOVE道場最終回 おれたちの戦いはこれからだ":https://www.facebook.com/events/238549789556090/
+
+h3. *関連Blogエントリ*
+
+h4. DevLOVE Blog
+ * "アジャイルサムライ DevLOVE道場 #5 飛翔":http://devloveblog.wordpress.com/2012/02/27/ajilesamurai5/
+
+h4. 個人Blogとか
+ * "togetter":http://togetter.com/li/248786
+ * "アジャイルサムライ DevLOVE道場 #5 飛翔":http://studiosamente.wordpress.com/2012/01/28/devlove_as1_5/
+ * "アジャイルサムライdevLOVE道場 最終回「飛翔」 2012.1.28":http://d.hatena.ne.jp/zoo-mix/20120219/1329673517
+ * "アジャイルサムライDevLOVE道場が終わりました":http://d.hatena.ne.jp/Kechol/20120202/1328144374
+
+h3. 発表結果
+
+"DevLOVE Blog":http://devloveblog.wordpress.com/2012/02/27/ajilesamurai5/ を参照ください。
+
+h3. 実践風景
