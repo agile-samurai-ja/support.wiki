@@ -41,14 +41,19 @@ _解決策はひとつではないし、解決できない話しもあるかも�
 * 気になるワードでディスカッション
 
 ## 開催予定
-* [第10回 2012年08月20日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120820)
- - 「ふりかえり」
- - 未定
+* [第12回 2012年09月18日(火) 12:05～12:55](ReadingAgileSamuraiInActSystems20120918)
+ - 第5章 具現化させる _5.4 何を諦めるのかをはっきりさせる から_
 
 気になる言葉や疑問点を付箋紙に記入してお集まりください。
 
 ## 開催実績
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
+
+* [第11回 2012年09月03日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120903)
+ - 第5章 具現化させる _5.3 期間を見極める_
+
+* [第10回 2012年08月20日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120820)
+ - 第5章 具現化させる _5.2 夜も眠れなくなるような問題は何だろう？ まで_
 
 * [第9回 2012年08月06日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20120806)
  - 雑談
