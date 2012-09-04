@@ -83,4 +83,4 @@
 [10_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120809
 
 [04_tkokuch]: http://www.zusaar.com/event/355105
-[03_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120906
+[04_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120906
