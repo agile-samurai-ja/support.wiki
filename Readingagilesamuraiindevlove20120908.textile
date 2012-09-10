@@ -1,0 +1,29 @@
+"【←DevLOVE道場TOPに戻る】":https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiindevlove
+h2. +アジャイルサムライ DevLOVE道場 二週目 第一幕 韻瀬負諸夢出樹之壱+
+
+h3. 開催概要
+ * "zusaar参照":http://www.zusaar.com/event/368007
+「高齢者向けの旅行スマホサイト構築」をテーマに、インセプションデッキの作成を行いました。
+今回はその前編で、「われわれはなぜここにいるのか」「エレベーターピッチ」「やらないことリスト」を対象に4つのチームに分かれてワークショップを行いました。
+
+h3. 開催にあたって
+一周目における振り返りや、やりたかったことをDevLOVE裏方と一周目道場参加者から有志で見直しました。
+共通認識として挙ったのは、「時間が足りない」「POが不明で対象を練りにくい」「テーマは統一して比較できたほうがよい」でした。
+そのとして、1日がかりのワークショップを2日に分けて行い、前回は裏方も一参加者でしたが、今回はPOに徹し、全体的なテーマを設けることにしました。
+
+h3. 関連Blogエントリ/Web記事
+
+h4. Blogエントリ via DevLOVE Blog
+未
+
+h4. Blogエントリ 個人Blog
+ * "とげった":http://togetter.com/li/370059
+ * "アジャイルサムライDevLOVE道場二周目 第一回 インセプションデッキ（前編） に参加しました #DevLOVE":http://blog.livedoor.jp/ryu22e/archives/65707431.html
+
+h4. 裏方およびPO ※ ()内はチーム名
+司会進行/講義/社長 : "@papanda":http://twitter.com/papanda
+冒頭LT/会場提供/PO(いろはず) : "@banana_umai":http://twitter.com/banana_umai
+締めLT/受付/PO(しあわせサムライ) : "@_N_A_":https://twitter.com/_N_A_
+案内/PO(いろはず) : "@masasuz":http://twitter.com//masasuz
+案内/PO(特攻野郎Aチーム):"@jun116":https://twitter.com/jun116
+音楽/PO(武蔵小杉サムライ):"@crea_memo":https://twitter.com/crea_memo
