@@ -91,7 +91,7 @@
 
 第十二回　2012/09/11　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
 　　　　ATND: http://atnd.org/events/99999<br>
-　　　　記録になる予定のもの: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120911<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120911<br>
 
 第十三回　2012/09/25　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
 　　　　ATND: http://atnd.org/events/99999<br>
