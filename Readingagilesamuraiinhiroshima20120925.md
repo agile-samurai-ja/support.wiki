@@ -44,9 +44,9 @@
 
 ### もっと学ぶには p270
 
-* ケントベックのテスト駆動開発
-* Growing Object-Oriented Software, Guided by Tests
-* The Rspec book
+* [ケントベックのテスト駆動開発](http://www.amazon.co.jp/%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA%E5%85%A5%E9%96%80-%E3%82%B1%E3%83%B3%E3%83%88-%E3%83%99%E3%83%83%E3%82%AF/dp/4894717115)
+* [Growing Object-Oriented Software, Guided by Tests](http://www.amazon.co.jp/%E5%AE%9F%E8%B7%B5%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA-%E3%83%86%E3%82%B9%E3%83%88%E3%81%AB%E5%B0%8E%E3%81%8B%E3%82%8C%E3%81%A6%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E6%8C%87%E5%90%91%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%92%E8%82%B2%E3%81%A6%E3%82%8B-Object-Oriented-SELECTION/sim/4798124583/2)
+* [The Rspec book](http://www.amazon.co.jp/RSpec-Book-Professional-Ruby-Series/dp/4798121932/ref=sr_1_sc_1?s=books&ie=UTF8&qid=1348722498&sr=1-1-spell)
 
 ## マスターセンセイと熱心な弟子 p271
 * 必要なコードがすでにそこにあるようにテストコードを書くってことは、→プログラム仕様じゃないか
