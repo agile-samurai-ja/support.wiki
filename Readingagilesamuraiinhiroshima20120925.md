@@ -52,5 +52,13 @@
 * 必要なコードがすでにそこにあるようにテストコードを書くってことは、→プログラム仕様じゃないか
 * ＴＤＤがテストの技法と言うよりは設計の技法である。　すべてはこの文に集約されている。　
 
+## その他
+* SQUARE ENIX の プロジェクトマネジメント講座 http://www.jp.square-enix.com/info/library/dldata/PM/PM.pdf
+* 習熟できてないから判らないが、C#とかでVisualStudioを使って書く分には、以下の手順が現実的な気がする。
+  * ソース側でプロトタイプを書く
+  * VS の機能でテストメソッドを自動生成する。
+  * テストを書く
+  * 実装を書く
+
 # link
 [アジャイルサムライ読書会 in 廣島道場](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima)
