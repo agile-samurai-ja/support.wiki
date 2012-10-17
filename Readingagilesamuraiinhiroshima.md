@@ -99,7 +99,7 @@
 
 最 終 回　2012/10/16　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
 　　　　ATND: http://atnd.org/events/32630<br>
-　　　　記録になる予定のもの: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20121016<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20121016<br>
 
 ### 注意事項  
 
