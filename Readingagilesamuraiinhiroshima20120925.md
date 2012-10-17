@@ -7,7 +7,7 @@
 ***
 
 *   ふりかえり（約10分）
-*   Reading Time（約xx分）
+*   Reading Time（約30分）
 
 # 14 テスト駆動開発 p261
 
