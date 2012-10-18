@@ -49,6 +49,8 @@
   14   | 2012/09/06(木) 20:00～ | アジャイルサムライ横浜道場　特別編　パネルディスカッション   | 特別編 | [告知][04_tkokuch] | [詳細][04_tdetail]
    15   | 2012/09/20(木) 20:00～ | アジャイルサムライ読書会　横浜道場「当てずっぽうの奥義」   | 輪読＆ディスカッション | [告知][11_kokuch] | [詳細][11_detail]
    16   | 2012/10/11(木) 20:00～ | アジャイルサムライ読書会　横浜道場「現実と向き合う」   | 輪読＆ディスカッション | [告知][12_kokuch] | [詳細][12_detail]
+  17   | 2012/10/31(木) 19:30～ | 関東三道場共催 "先鋒、前へ！"   | 特別編 | [告知][05_tkokuch] | [詳細][05_tdetail]
+   18   | 2012/11/08(金) 20:00～ | アジャイルサムライ読書会　横浜道場「〇〇」   | 輪読＆ディスカッション | [告知][13_kokuch] | [詳細][13_detail]
 
 [01_kokuch]: http://kokucheese.com/event/index/24571
 [01_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117
@@ -93,3 +95,10 @@
 
 [12_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/1811
 [12_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121004
+
+[05_tkokuch]: http://partake.in/events/c58825a9-c0c0-4097-b853-2b15a1411fa4
+[05_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121031
+
+[13_kokuch]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
+[13_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121108
+
