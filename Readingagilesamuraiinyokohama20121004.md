@@ -3,8 +3,6 @@
 ## 【開催概要】 
 　<a href="http://yokohama-dojo.doorkeeper.jp/events/1811" target="_blank">10月11日 アジャイルサムライ読書会　横浜道場「現実と向き合う」</a>
 
-# 【模造紙】
-
 
 # 【ふりかえり(KPT)】
 
