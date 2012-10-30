@@ -50,7 +50,9 @@
    15   | 2012/09/20(木) 20:00～ | アジャイルサムライ読書会　横浜道場「当てずっぽうの奥義」   | 輪読＆ディスカッション | [告知][11_kokuch] | [詳細][11_detail]
    16   | 2012/10/11(木) 20:00～ | アジャイルサムライ読書会　横浜道場「現実と向き合う」   | 輪読＆ディスカッション | [告知][12_kokuch] | [詳細][12_detail]
   17   | 2012/10/31(木) 19:30～ | 関東三道場共催 "先鋒、前へ！"   | 特別編 | [告知][05_tkokuch] | [詳細][05_tdetail]
-   18   | 2012/11/08(金) 20:00～ | アジャイルサムライ読書会　横浜道場「〇〇」   | 輪読＆ディスカッション | [告知][13_kokuch] | [詳細][13_detail]
+   18   | 2012/11/08(金) 20:00～ | アジャイルサムライ読書会　横浜道場「バーンダウンチャート」   | 輪読＆ディスカッション | [告知][13_kokuch] | [詳細][13_detail]
+  19   | 2012/11/22(木) 20:00～ | 横浜道場 Cucumber Handson   | 特別編 | [告知][06_tkokuch] | [詳細][06_tdetail]
+  20   | 2012/12/6(木) 20:00～ | 横浜道場 忘年会  | 特別編 | [告知][07_tkokuch] | [詳細][07_tdetail]
 
 [01_kokuch]: http://kokucheese.com/event/index/24571
 [01_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117
@@ -99,6 +101,11 @@
 [05_tkokuch]: http://partake.in/events/c58825a9-c0c0-4097-b853-2b15a1411fa4
 [05_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121031
 
-[13_kokuch]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
+[13_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/1942
 [13_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121108
 
+[06_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
+[06_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121122
+
+[07_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
+[07_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121206
