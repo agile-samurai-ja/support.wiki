@@ -53,6 +53,8 @@
    18   | 2012/11/08(金) 20:00～ | アジャイルサムライ読書会　横浜道場「バーンダウンチャート」   | 輪読＆ディスカッション | [告知][13_kokuch] | [詳細][13_detail]
   19   | 2012/11/22(木) 20:00～ | 横浜道場 Cucumber Handson   | 特別編 | [告知][06_tkokuch] | [詳細][06_tdetail]
   20   | 2012/12/6(木) 20:00～ | 横浜道場 忘年会  | 特別編 | [告知][07_tkokuch] | [詳細][07_tdetail]
+     |  |  ２０１３年 |  |  | 
+
 
 [01_kokuch]: http://kokucheese.com/event/index/24571
 [01_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117
@@ -104,8 +106,8 @@
 [13_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/1942
 [13_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121108
 
-[06_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
+[06_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/1990
 [06_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121122
 
-[07_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
+[07_tkokuch]: http://kokucheese.com/event/index/60584/
 [07_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121206
