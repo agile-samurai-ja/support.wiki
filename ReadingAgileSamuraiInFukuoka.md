@@ -1,6 +1,6 @@
-*全国の [[AgilesamuraiDojo]] へ*
+# アジャイルサムライ 福岡道場
 
-**アジャイルサムライ 福岡道場**
+[[Home]] / [[AgilesamuraiDojo]] / [[ReadingAgileSamuraiInFukuoka]]
 
 ## 開催趣旨
 
