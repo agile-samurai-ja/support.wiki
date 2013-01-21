@@ -7,6 +7,8 @@
 人数が少なかったのでチーム分けはせず、全員で一つのインセプションデッキを作りました。
 やっぱり、手を動かしながら考えるのはとても楽しかったですよ〜。
 
+<a href="http://www.flickr.com/photos/61717225@N05/8401909292/" title="開始待ち by goking55, on Flickr"><img src="http://farm9.staticflickr.com/8496/8401909292_85af6114d4.jpg" width="375" height="500" alt="開始待ち"></a>
+
 ## データ
 
 * 日時: 2013/1/17(木) 19:30 - 21:30 
