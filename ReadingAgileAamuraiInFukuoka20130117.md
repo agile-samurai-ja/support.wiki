@@ -1,4 +1,6 @@
-[[Home]] / [[AgilesamuraiDojo]] / [[ReadingAgileSamuraiInFukuoka]] / [[Readingagilesamuraiinfukuoka20130117]]
+## アジャイルサムライ 福岡道場 四の巻
+
+[[Home]] / [[AgilesamuraiDojo]] / [[ReadingAgileSamuraiInFukuoka]] / [[ReadingAgileSamuraiInFukuoka20130117]]
 
 始めてのワークショップ形式で行うので張り切っていたのですが、この冬一番の雪に見舞われてしまいました。雪の影響で、車で来られていた方が参加できなくなったり、交通機関などの乱れで開始も少し遅れました。
 
