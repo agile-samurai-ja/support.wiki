@@ -44,7 +44,7 @@
  * 予習範囲: 1章、2章
 * [四の巻]() 2012/1/17(木) 19:30 - 21:30
  * 予習範囲: 3章、4章
- * [[開催まとめ|ReadingAgileSamuraiInFukuoka20120117]]
+ * [[開催まとめ|ReadingAgileSamuraiInFukuoka20130117]]
 
 ## 開催予定
 
