@@ -69,10 +69,10 @@
 * Jonathan Rasmusson著 西村直人・角谷信太郎監訳 近藤修平・角掛拓未訳
 * オーム社 刊
 
-オーム社のPDF版とのコンボパックがお勧めです。
+オーム社の [PDF版とのコンボパック](http://estore.ohmsha.co.jp/titles/978427406856P) がお勧めです。
+Amazonなら [こちら](http://www.amazon.co.jp/dp/4274068560) 。
 
-http://estore.ohmsha.co.jp/titles/978427406856P
+### お問い合わせなど
 
-Amazonならこちら。
-
-http://www.amazon.co.jp/dp/4274068560
+* 首謀者: [@goking](https://twitter.com/goking)
+* [Facebookグループ](http://www.facebook.com/groups/418667604845286/)
