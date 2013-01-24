@@ -54,6 +54,9 @@
   19   | 2012/11/22(木) 20:00～ | 横浜道場 Cucumber Handson   | 特別編 | [告知][06_tkokuch] | [詳細][06_tdetail]
   20   | 2012/12/6(木) 20:00～ | 横浜道場 忘年会  | 特別編 | [告知][07_tkokuch] | [詳細][07_tdetail]
      |  |  ２０１３年 |  |  | 
+  1   | 2013/1/22(火) 20:00～ | 横浜道場 特別編　ワールドカフェ再び  | 特別編 | [告知][08_tkokuch] | [詳細][08_tdetail]
+  2   | 2013/2/05(火) 20:00～ | アジャイルサムライ読書会　横浜道場「現場で実践する」   | 輪読＆ディスカッション | [告知][14_kokuch] | [詳細][14_detail]
+  3   | 2013/2/19(火) 20:00～ | 横浜道場 特別編　(仮)マシュマロ・チャレンジ  | 特別編 | [告知][09_tkokuch] | [詳細][09_tdetail]
 
 
 [01_kokuch]: http://kokucheese.com/event/index/24571
@@ -111,3 +114,9 @@
 
 [07_tkokuch]: http://kokucheese.com/event/index/60584/
 [07_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121206
+
+[08_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/2148
+[08_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130122
+
+[14_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/2590
+[14_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
