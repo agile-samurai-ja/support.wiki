@@ -38,6 +38,7 @@
   1   | 2013/1/22(火) 20:00〜 | 横浜道場 特別編　ワールドカフェ再び  | 特別編 | [告知][08_tkokuch] | [ふりかえり][08_tdetail]
   2   | 2013/2/05(火) 20:00〜 | アジャイルサムライ読書会　横浜道場「現場で実践する」   | 輪読＆ディスカッション | [告知][14_kokuch] | [ふりかえり][14_detail]
   3   | 2013/2/19(火) 20:00〜 | 横浜道場 特別編　(仮)マシュマロ・チャレンジ  | 特別編 | [告知][09_tkokuch] | [ふりかえり][09_tdetail]
+  4   | 2013/2/22(金) 20:00〜 | 横浜道場 番外編　「自分の価値観を見える化してみよう」  | 番外編 | [告知][01_bkokuch] | [ふりかえり][01_bdetail]
 
 
 ### 2012年
@@ -129,3 +130,6 @@
 
 [09_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/2592
 [09_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
+
+[01_bkokuch]: http://yokohama-dojo.doorkeeper.jp/events/2591
+[01_bdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
