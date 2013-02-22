@@ -42,7 +42,7 @@
   2   | 2013/2/05(火) 20:00〜 | アジャイルサムライ読書会　横浜道場「現場で実践する」   | 輪読＆ディスカッション | [告知][14_kokuch] | [ふりかえり][14_detail]
   1   | 2013/1/22(火) 20:00〜 | 横浜道場 特別編　ワールドカフェ再び  | 特別編 | [告知][08_tkokuch] | [ふりかえり][08_tdetail]
 
-[15_kokuch]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[15_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/2911
 [15_detail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [10_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [10_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
