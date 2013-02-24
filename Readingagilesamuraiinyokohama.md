@@ -44,7 +44,7 @@
 
 [15_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/2911
 [15_detail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
-[10_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[10_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/2912
 [10_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 
 
