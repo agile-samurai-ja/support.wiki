@@ -2,7 +2,7 @@
 
 # _**アジャイルサムライ読書会 横浜道場**_
 
-<img src="https://lh6.googleusercontent.com/-NYykXw-EhJg/UVQHaOX5_II/AAAAAAAAAMw/fDOOMNYbgpw/w633-h641-p-o-k/dojo_logo1.jpg" width="500" />  
+<img src="https://lh6.googleusercontent.com/-NYykXw-EhJg/UVQHaOX5_II/AAAAAAAAAMw/fDOOMNYbgpw/w633-h641-p-o-k/dojo_logo1.jpg" width="400" />  
 
 
 ### 【開催趣旨】
