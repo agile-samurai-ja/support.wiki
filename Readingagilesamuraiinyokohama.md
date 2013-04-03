@@ -47,9 +47,11 @@
 [17_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/3455
 [17_detail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [16_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/3267
-[16_detail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[16_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130402
 [15_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/2911
 [15_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130305
+
+
 
 [11_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/3449
 [11_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
