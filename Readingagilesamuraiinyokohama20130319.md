@@ -1,7 +1,7 @@
 [←[横浜道場TOP]へ戻る](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama)
 # アジャイルサムライ読書会　横浜道場 特別編「Domain-Specific Language としての魔法少女まどか☆マギカ入門」(2013/3/19)
 ## 【開催概要】 
-　<a href="http://yokohama-dojo.doorkeeper.jp/events/2911" target="_blank">アジャイルサムライ読書会　横浜道場　「イテレーションの運営：実現させる」</a>
+　<a href="http://yokohama-dojo.doorkeeper.jp/events/2912" target="_blank">アジャイルサムライ読書会　横浜道場 特別編「Domain-Specific Language としての魔法少女まどか☆マギカ入門」</a>
 
 
 # 【ふりかえり(KPT)】
