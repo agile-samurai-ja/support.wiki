@@ -41,13 +41,53 @@ _解決策はひとつではないし、解決できない話しもあるかも�
 * 気になるワードでディスカッション
 
 ## 開催予定
-* [第14回 2012年10月15日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20121015)
- - 第6章 ユーザーストーリを集める
 
 気になる言葉や疑問点を付箋紙に記入してお集まりください。
 
+* [第24回 2013年04月08日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130408)
+ - 第12章 ユニットテスト：動くことがわかる
+
+* [第25回 2013年04月15日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130415)
+ - 第13章 リファクタリング：技術的負債の返済
+
+* [第26回 2013年05月06日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130506)
+ - 第14章 テスト駆動開発
+
+* [最終回 2013年05月20日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130520)
+ - 第15章 継続的インテグレーション：リリースに備える
+
 ## 開催実績
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
+
+* [第23回 2013年03月17日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130317)
+ - 第11章 現状の状況を目に見えるようにする
+
+* [第22回 2013年03月04日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130304)
+ - 第10章 アジャイルな意思疎通の作成
+
+* [第21回 2013年02月18日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130218)
+ - 第9章 イテレーションの運営：実現させる
+
+* [第20回 2013年02月04日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130204)
+ - 第8章 アジャイルな計画づくり：現実と向きあう
+
+* [第19回 2013年01月21日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130121)
+ - 第7章 見積り：当てずっぽうの奥義
+
+* [第18回 2012年12月17日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20121217)
+ - 座談
+
+* [第17回 2012年12月03日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20121203)
+ - 第7章 見積り：当てずっぽうの奥義
+
+* [第16回 2012年11月19日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20121119)
+ - 座談
+
+* [第15回 2012年11月05日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20121105)
+ - 第6章 ユーザーストーリを集める
+
+* [第14回 2012年10月15日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20121015)
+ - 第6章 ユーザーストーリを集める
 
 * [第13回 2012年10月01日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20121001)
  - 第5章 具現化させる _5.5 何がどれだけ必要なのか_
