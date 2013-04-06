@@ -45,3 +45,6 @@ _これで第4章が終わりです。参加人数少ないし、キリがいい
 <a href="https://picasaweb.google.com/lh/photo/HweI36r54FGoOKbuUX_qQihn-ybj9qehmhCkp9-Fx2o?feat=embedwebsite">
 <img src="https://lh3.googleusercontent.com/--Ye7_9y09kw/UAfKy_FoaXI/AAAAAAAAAHY/hAsE-iAlhKo/s144/DSC_0537.JPG" height="108" width="144" />
 </a>
+
+---
+###### [次回 2012年08月06日(月) 12:05〜12:55](ReadingAgileSamuraiInActSystems20120806)
