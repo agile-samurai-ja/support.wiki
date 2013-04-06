@@ -54,4 +54,4 @@
 * スクラムブートキャンプやりたいね。
 
 ---
-###### [次回 2012年03月04日(月) 12:05〜12:55](ReadingAgileSamuraiInActSystems20130304)
+###### [次回 2013年03月04日(月) 12:05〜12:55](ReadingAgileSamuraiInActSystems20130304)
