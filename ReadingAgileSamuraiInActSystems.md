@@ -44,10 +44,7 @@ _解決策はひとつではないし、解決できない話しもあるかも�
 
 気になる言葉や疑問点を付箋紙に記入してお集まりください。
 
-* [第25回 2013年04月15日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130415)
- - 第13章 リファクタリング：技術的負債の返済
-
-* [第26回 2013年05月06日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130506)
+* [第26回 2013年05月07日(火) 12:05～12:55](ReadingAgileSamuraiInActSystems20130507)
  - 第14章 テスト駆動開発
 
 * [最終回 2013年05月20日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130520)
@@ -55,6 +52,9 @@ _解決策はひとつではないし、解決できない話しもあるかも�
 
 ## 開催実績
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
+
+* [第25回 2013年04月15日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130415)
+ - 第13章 リファクタリング：技術的負債の返済
 
 * [第24回 2013年04月08日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130408)
  - 第12章 ユニットテスト：動くことがわかる
