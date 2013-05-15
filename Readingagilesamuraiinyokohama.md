@@ -34,6 +34,7 @@
 ### 2013年
   No. | 開催日時                | タイトル                                                     | 種類               | 告知              | ふりかえり 
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------|-----
+  10   | 2013/5/28(火) 20:00〜 | 横浜道場　特別編 「システム設計の謎(ひみつ) ～ べ、別にあんたのために設計してるんじゃないんだからね/// ～」  | 特別編 | [告知][18_kokuch] | [ふりかえり][18_detail]
   9   | 2013/5/14(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「現場の状況を目に見えるようにする」  | 輪読＆ディスカッション | [告知][17_kokuch] | [ふりかえり][17_detail]
   8   | 2013/4/16(火) 20:00〜 | 横浜道場 特別編「宝探しアジャイルゲーム」   | 特別編 | [告知][11_tkokuch] | [ふりかえり][11_tdetail]
   7   | 2013/4/2(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「アジャイルな意思疎通の作戦」  | 輪読＆ディスカッション | [告知][16_kokuch] | [ふりかえり][16_detail]
@@ -44,6 +45,8 @@
   2   | 2013/2/05(火) 20:00〜 | アジャイルサムライ読書会　横浜道場「現場で実践する」   | 輪読＆ディスカッション | [告知][14_kokuch] | [ふりかえり][14_detail]
   1   | 2013/1/22(火) 20:00〜 | 横浜道場 特別編　ワールドカフェ再び  | 特別編 | [告知][08_tkokuch] | [ふりかえり][08_tdetail]
 
+[17_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/3959
+[17_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130528
 [17_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/3455
 [17_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130514
 [16_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/3267
