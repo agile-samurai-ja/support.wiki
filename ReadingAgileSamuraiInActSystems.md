@@ -42,16 +42,22 @@ _解決策はひとつではないし、解決できない話しもあるかも�
 
 ## 開催予定
 
-気になる言葉や疑問点を付箋紙に記入してお集まりください。
+途中くじけそうになりましたが、なんとか最後までやりきれました。<br>
+1年越しでしたが、みなさんお付き合いありがとうございました。<br>
+最後の締めくくりとして軽いノリで振り返っときましょう。
 
-* [第26回 2013年05月07日(火) 12:05～12:55](ReadingAgileSamuraiInActSystems20130507)
- - 第14章 テスト駆動開発
+* [番外編 2013年06月03日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130603)
+ - ふりかえり
+ - そして再び・・・
+
+## 開催実績
+凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
 
 * [最終回 2013年05月20日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130520)
  - 第15章 継続的インテグレーション：リリースに備える
 
-## 開催実績
-凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
+* [第26回 2013年05月13日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130513)
+ - 第14章 テスト駆動開発
 
 * [第25回 2013年04月15日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130415)
  - 第13章 リファクタリング：技術的負債の返済
