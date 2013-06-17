@@ -1,164 +1,46 @@
-[←[AgilesamuraiDojo]へ戻る](https://github.com/agile-samurai-ja/support/wiki/AgilesamuraiDojo)
+[←[横浜道場TOP]へ戻る](https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama)
+# アジャイルサムライ読書会　横浜道場　「現場の状況を目に見えるようにする」(2013/5/14)
+## 【開催概要】 
+　<a href="http://yokohama-dojo.doorkeeper.jp/events/3455" target="_blank">アジャイルサムライ読書会　横浜道場　「現場の状況を目に見えるようにする」</a>
 
-# _**アジャイルサムライ読書会 横浜道場**_
+# 【ふりかえり(KPT)】
+## 個人
+### Keep
+ * けっこうしゃべれた
+ * いつもよりホワイトシートに書けた
+ * レベルでチーム分けは良いと思う
+ * ギロンの時間がたくさんあった
+ * 参加継続中
+ * 貼りものの効用、目的をほりさげられた
+ * 発表時質問をふる
+ * 発表できた
 
-<img src="https://lh6.googleusercontent.com/-NYykXw-EhJg/UVQHaOX5_II/AAAAAAAAAMw/fDOOMNYbgpw/w633-h641-p-o-k/dojo_logo1.jpg" width="400" />  
+### Problem
+ * ネームプレートを失くしてしまった
+ * 人の発表に質問が少ない
+ * まとめがまとめで終わってしまい、ディスカッションのネタ提示までいけず
+ * 「ドメイン用語を定義する理由は何？」の議論のスッキリした結論がでなかった
+ * 話す人が偏ったかも？
+ * 話す前に考えをまとめる
+ * 発表話題の列挙になって議論にならない
 
+### Try
+ * 部屋の整理をする
+ * 職場で統一の用ゴを作る
+ * ハンカチを忘れず持ってかえる
+ * ディスカッションのテーマも提示したいな
+ * 用語集の作り方を考える
+ * 特別会も参加しよう！
+ * もっと質問をしよう
 
-### 【開催趣旨】
-
-都内で開催している道場はたくさんありますが、ここ横浜で開催している道場は、ありませんでした。
-アジャイルの裾野を広げるべく横浜道場は開催いたします。
-神奈川在住で都内で働いている方、横浜で働いている方、
-アジャイルサムライを通して、みなさんとディスカッションおよびワークショップをすることで、  
-「もっとうまくソフトウェアを届けるやり方を」探しだす。また共有できる場にしたいと考えています。
-
-### 【概要・進行】
-
-横浜道場は、月に1回から2回で、定期的に開催します。  
-各回ごとにテーマとする部/章/テーマを決め、読書会(座談会)、とワークショップを交互に実施していく予定です。  
-また、運営も都度ふりかえりを実施し、改善して進めていきます。
-
-### 【ハッシュタグ】
-\#agilesamurai #横浜道場
-
-#### タイムスケジュール
-平日開催については、勤務時間や場所等を考慮して以下のタイムスケジュールで進める事を検討しています。  
-
-> 本編：20:00〜22:00  
-> 懇親会(ビアバッシュ形式) 22:00〜  
-> ※タイムスケジュール及び懇親会形式については今後の展開次第で変わる可能性もあります。
-
-### 【開催内容】
-
-### 2013年
-  No. | 開催日時                | タイトル                                                     | 種類               | 告知              | ふりかえり 
- -----|-----------------------|-------------------------------------------------------------|--------------------|------------------|-----
-  13  | 2013/7/9(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「リファクタリング：技術的負債の返済」  | 輪読＆ディスカッション | [告知][19_kokuch] | [ふりかえり][19_detail]
-  12   | 2013/6/25(火) 19:30〜 | 横浜道場　番外編 「ビジネスリーダー育成研修」  | 番外編 | [告知][13_tkokuch] | [ふりかえり][13_tdetail]
-  11   | 2013/6/11(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「ユニットテスト：動く事がわかる」  | 輪読＆ディスカッション | [告知][18_kokuch] | [ふりかえり][18_detail]
-  10   | 2013/5/28(火) 20:00〜 | 横浜道場　特別編 「システム設計の謎(ひみつ) ～ べ、別にあんたのために設計してるんじゃないんだからね/// ～」  | 特別編 | [告知][12_tkokuch] | [ふりかえり][12_tdetail]
-  9   | 2013/5/14(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「現場の状況を目に見えるようにする」  | 輪読＆ディスカッション | [告知][17_kokuch] | [ふりかえり][17_detail]
-  8   | 2013/4/16(火) 20:00〜 | 横浜道場 特別編「宝探しアジャイルゲーム」   | 特別編 | [告知][11_tkokuch] | [ふりかえり][11_tdetail]
-  7   | 2013/4/2(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「アジャイルな意思疎通の作戦」  | 輪読＆ディスカッション | [告知][16_kokuch] | [ふりかえり][16_detail]
-  6   | 2013/3/19(火) 20:00〜 | 横浜道場 特別編「Domain-Specific Language としての魔法少女まどか☆マギカ入門」   | 特別編 | [告知][10_tkokuch] | [ふりかえり][10_tdetail]
-  5   | 2013/3/5(火) 20:00〜 | アジャイルサムライ読書会　横浜道場「イテレーションの運営」  | 輪読＆ディスカッション | [告知][15_kokuch] | [ふりかえり][15_detail]
-  4   | 2013/2/22(金) 20:00〜 | 横浜道場 番外編　「自分の価値観を見える化してみよう」  | 番外編 | [告知][01_bkokuch] | [ふりかえり][01_bdetail]
-  3   | 2013/2/19(火) 20:00〜 | 横浜道場 特別編　(仮)マシュマロ・チャレンジ  | 特別編 | [告知][09_tkokuch] | [ふりかえり][09_tdetail]
-  2   | 2013/2/05(火) 20:00〜 | アジャイルサムライ読書会　横浜道場「現場で実践する」   | 輪読＆ディスカッション | [告知][14_kokuch] | [ふりかえり][14_detail]
-  1   | 2013/1/22(火) 20:00〜 | 横浜道場 特別編　ワールドカフェ再び  | 特別編 | [告知][08_tkokuch] | [ふりかえり][08_tdetail]
-
-[19_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/4513
-[19_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130709
-[18_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/3963
-[18_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130611
-[17_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/3455
-[17_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130514
-[16_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/3267
-[16_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130402
-[15_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/2911
-[15_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130305
+## 運営
+### Keep
+ * ペンが書きやすくなっていた
+ * 第１２章からお願いします
 
 
-[13_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/4109
-[13_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
-[12_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/3959
-[12_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130528
-[11_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/3449
-[11_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130416
-[10_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/2912
-[10_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130319
+### Problem
+ * （挙げられた中には）なし
 
-
-### 2012年
-  No. | 開催日時                | タイトル                                                     | 種類               | 告知              | ふりかえり 
- -----|-----------------------|-------------------------------------------------------------|--------------------|------------------|-----
-20   | 2012/12/6(木) 20:00〜 | 横浜道場 忘年会  | 特別編 | [告知][07_tkokuch] | [ふりかえり][07_tdetail]
-19   | 2012/11/22(木) 20:00〜 | 横浜道場 Cucumber Handson   | 特別編 | [告知][06_tkokuch] | [ふりかえり][06_tdetail]
-18   | 2012/11/08(金) 20:00〜 | アジャイルサムライ読書会　横浜道場「バーンダウンチャート」   | 輪読＆ディスカッション | [告知][13_kokuch] | [ふりかえり][13_detail]
-  17   | 2012/10/31(木) 19:30〜 | 関東三道場共催 "先鋒、前へ！"   | 特別編 | [告知][05_tkokuch] | [ふりかえり][05_tdetail]
-   16   | 2012/10/11(木) 20:00〜 | アジャイルサムライ読書会　横浜道場「現実と向き合う」   | 輪読＆ディスカッション | [告知][12_kokuch] | [ふりかえり][12_detail]
-   15   | 2012/09/20(木) 20:00〜 | アジャイルサムライ読書会　横浜道場「当てずっぽうの奥義」   | 輪読＆ディスカッション | [告知][11_kokuch] | [ふりかえり][11_detail]
-  14   | 2012/09/06(木) 20:00〜 | アジャイルサムライ横浜道場　特別編　パネルディスカッション   | 特別編 | [告知][04_tkokuch] | [ふりかえり][04_tdetail]
-   13   | 2012/08/9(木) 20:00〜 | アジャイルサムライ読書会　横浜道場「ストーリー収集ワークショップを開催しよう」   | 輪読＆ディスカッション | [告知][10_kokuch] | [ふりかえり][10_detail]
-  12   | 2012/07/19(木) 19:30〜 | アジャイルサムライ読書会 横浜道場 特別編 「アジャイルは組織を変えられるのか」   | 特別編 | [告知][03_tkokuch] | [ふりかえり][03_tdetail]
-   11   | 2012/07/5(木) 20:00〜 | アジャイルサムライ読書会　横浜道場「ユーザーストーリーを集める」   | 輪読＆ディスカッション | [告知][09_kokuch] | [ふりかえり][09_detail]
-  10   | 2012/06/21(木) 20:00〜 | アジャイルサムライ読書会 横浜道場 「荒ぶる四天王」                         | 輪読＆ディスカッション | [告知][08_kokuch] | [ふりかえり][08_detail]
-  9   | 2012/06/07(木) 20:00〜 | アジャイルサムライ読書会 横浜道場 「具現化させる」                         | 輪読＆ディスカッション | [告知][07_kokuch] | [ふりかえり][07_detail]
-  8   | 2012/05/25(金) 19:30〜 | 横浜道場 特別編 「アジャイル開発 基本のキ」                              | 特別編 | [告知][02_tkokuch] | [ふりかえり][02_tdetail]
-  7   | 2012/05/10(木) 20:00〜 | アジャイルサムライ読書会 横浜道場 「全体像を捉える」                                     | 輪読＆ディスカッション | [告知][06_kokuch] | [ふりかえり][06_detail]
-  6   | 2012/04/26(木) 20:00〜 | 特別編 First ワークショップ＆LT大会                              | 特別編 | [告知][01_tkokuch] | [ふりかえり][01_tdetail]
-  5   | 2012/04/12(木) 20:00〜 | 第3章 みんなをバスにのせる                                     | 輪読＆ディスカッション | [告知][05_kokuch] | [ふりかえり][05_detail]
-  4   | 2012/03/22(木) 20:00〜 | 第2章 ざっくりわかるアジャイル開発                               | 輪読＆ディスカッション | [告知][04_kokuch] | [ふりかえり][04_detail] 
-  3   | 2012/03/08(木) 20:00〜 | 第2章 ざっくりわかるアジャイル開発                               | 輪読＆ディスカッション | [告知][03_kokuch] | [ふりかえり][03_detail] 
-  2   | 2012/02/23(木) 20:00〜 | 第1章 ざっくりわかるアジャイル開発                               | 輪読＆ディスカッション | [告知][02_kokuch] | [ふりかえり][02_detail] 
-  1   | 2012/01/17(火) 20:00〜 | 第1章 ざっくりわかるアジャイル開発<br />第2章 アジャイルチームのご紹介 | ワールドカフェ      | [告知][01_kokuch] | [ふりかえり][01_detail] 
-
-
-[01_kokuch]: http://kokucheese.com/event/index/24571
-[01_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120117
-[02_kokuch]: http://kokucheese.com/event/index/27269
-[02_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120223
-[03_kokuch]: http://kokucheese.com/event/index/29244/
-[03_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120308
-[04_kokuch]: http://kokucheese.com/event/index/30970/
-[04_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120322
-[05_kokuch]: http://kokucheese.com/event/index/32574/
-[05_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120412
-[06_kokuch]: http://kokucheese.com/event/index/36142/
-[06_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120510
-[01_tkokuch]: http://kokucheese.com/event/index/33220/
-[01_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120426
-[02_tkokuch]: http://kokucheese.com/event/index/33598/
-[02_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120525
-
-[07_kokuch]: http://kokucheese.com/event/index/39780/
-[07_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120607
-
-[08_kokuch]: http://kokucheese.com/event/index/41309/
-[08_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120621
-
-[09_kokuch]: http://kokucheese.com/event/index/42827/
-[09_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120705
-
-
-[03_tkokuch]: http://partake.in/events/8b888e57-e3d3-4703-a456-4c042bcaf429
-[03_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120719
-
-
-[10_kokuch]: http://connpass.com/event/834/
-[10_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120809
-
-[04_tkokuch]: http://www.zusaar.com/event/355105
-[04_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120906
-
-
-[11_kokuch]: http://kokucheese.com/event/index/52905/
-[11_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20120920
-
-[12_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/1811
-[12_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121004
-
-[05_tkokuch]: http://partake.in/events/c58825a9-c0c0-4097-b853-2b15a1411fa4
-[05_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121031
-
-[13_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/1942
-[13_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121108
-
-[06_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/1990
-[06_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121122
-
-[07_tkokuch]: http://kokucheese.com/event/index/60584/
-[07_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20121206
-
-[08_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/2148
-[08_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130122
-
-[14_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/2590
-[14_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
-
-[09_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/2592
-[09_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
-
-[01_bkokuch]: http://yokohama-dojo.doorkeeper.jp/events/2591
-[01_bdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama
+### Try
+ * （挙げられた中には）なし
