@@ -34,6 +34,7 @@
 ### 2013年
   No. | 開催日時                | タイトル                                                     | 種類               | 告知              | ふりかえり 
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------|-----
+  14   | 2013/7/23(火) 20:00〜 | 横浜道場　特別編 「ざっくりわかる DevOps ～ ビジネスよ！これがおれたちの力だ！」 | 特別編 | [告知][14_tkokuch] | [ふりかえり][14_tdetail]
   13  | 2013/7/9(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「リファクタリング：技術的負債の返済」  | 輪読＆ディスカッション | [告知][19_kokuch] | [ふりかえり][19_detail]
   12   | 2013/6/25(火) 19:30〜 | 横浜道場　番外編 「ビジネスリーダー育成研修」  | 番外編 | [告知][13_tkokuch] | [ふりかえり][13_tdetail]
   11   | 2013/6/11(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「ユニットテスト：動く事がわかる」  | 輪読＆ディスカッション | [告知][18_kokuch] | [ふりかえり][18_detail]
@@ -59,7 +60,8 @@
 [15_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/2911
 [15_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130305
 
-
+[14_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/4599
+[14_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [13_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/4109
 [13_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [12_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/3959
