@@ -33,6 +33,7 @@
 * [[ReadingAgileSamuraiInActSystems]] ... アクトシステムズでの読書会
 * [[ReadingAgileSamuraiInOsaka]] ... 大阪道場での読書会
 * [[ReadingAgileSamuraiInFukuoka]] ... 福岡道場での読書会
+* [[ReadingAgileSamuraiInHDE]] ... HDE での読書会
 
 ### 主に道場主催者の人たち向け
 
