@@ -46,12 +46,11 @@ _解決策はひとつではないし、解決できない話しもあるかも�
 1年越しでしたが、みなさんお付き合いありがとうございました。<br>
 最後の締めくくりとして軽いノリで振り返っときましょう。
 
-* [番外編 2013年06月03日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130603)
- - ふりかえり
- - そして再び・・・
-
 ## 開催実績
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
+
+* [番外編 2013年07月01日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130701)
+ - ふりかえり
 
 * [最終回 2013年05月20日(月) 12:05～12:55](ReadingAgileSamuraiInActSystems20130520)
  - 第15章 継続的インテグレーション：リリースに備える
