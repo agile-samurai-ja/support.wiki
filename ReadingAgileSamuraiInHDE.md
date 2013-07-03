@@ -6,7 +6,7 @@
 --------------------------------------
 PARTAKE を参照の事。  
 (第一回 7/2) <http://partake.in/events/d234aa46-ceab-40e9-9653-e33c5715f737>
-  * [[まとめ|ReadingAgileSamuraiInHDE20130702]]
+* [[まとめ|ReadingAgileSamuraiInHDE20130702]]
 (第二回 7/9) <http://partake.in/events/ab98e5ea-e6b3-4ee4-9838-c98974478de3>
 
 本読書会のゴール
