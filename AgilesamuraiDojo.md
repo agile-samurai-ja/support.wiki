@@ -49,7 +49,7 @@ closedなので、誰でも見れますが、postするには参加申請が必�
 
 * [住所の入力で複数の場所を地図に表示 | BatchGeo](http://www.batchgeo.com/jp/) を利用して作成しました。(下記画像クリックでMapに遷移します)  
 * [[ReadingAgileSamuraiDojoAddresses]]：下記Map作成用の住所一覧です。道場追加の際には反映宜しくお願いします。
-<a href="http://www.batchgeo.com/map/35d452188ed038109fba76373bd0f5f7"><img src="http://cdn-ak.f.st-hatena.com/images/fotolife/a/absj31/20111226/20111226224237.jpg" width="650" alt="2012.04.26 updated"/></a>  
+<a href="http://www.batchgeo.com/map/0f1f90fb1f0ab69a80d6dd544ebed67e"><img src="http://www.atware.co.jp/wp-content/uploads/2013/07/AgileSamuraiDojoMap.png" width="650" alt="2013.07.07 updated"/></a>  
 
 
 
