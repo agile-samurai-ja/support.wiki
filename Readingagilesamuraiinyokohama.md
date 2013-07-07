@@ -22,6 +22,10 @@
 ### 【ハッシュタグ】
 \#agilesamurai #横浜道場
 
+### 【Facebook/Twitter】
+* https://www.facebook.com/groups/yokohamadojo/
+* https://twitter.com/yokohama_dojo
+
 #### タイムスケジュール
 平日開催については、勤務時間や場所等を考慮して以下のタイムスケジュールで進める事を検討しています。  
 
