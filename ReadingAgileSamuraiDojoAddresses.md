@@ -238,6 +238,13 @@
 <td>地域道場</td>
 <td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInFukuoka</td>
 </tr>
-</table>
 
- 
+<tr>
+<td>函館市本町6-5 富士火災函館ビル 5F</td>
+<td>函館道場</td>
+<td></td>
+<td>地域道場</td>
+<td>https://github.com/agile-samurai-ja/support/wiki/ReadingAgileSamuraiInHakodate</td>
+</tr>
+
+</table>
