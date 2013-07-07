@@ -34,6 +34,10 @@
 ### 2013年
   No. | 開催日時                | タイトル                                                     | 種類               | 告知              | ふりかえり 
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------|-----
+  18   | 2013/10/1(火) 20:00〜 | 横浜道場　特別編 「ファシリテーション(仮)」 | 特別編 | [告知][17_tkokuch] | [ふりかえり][17_tdetail]
+  17  | 2013/9/17(火) 20:00〜 | アジャイルサムライ読書会最終回(仮)　横浜道場　「継続的インテグレーション：リリースに備える」  | 輪読＆ディスカッション | [告知][21_kokuch] | [ふりかえり][21_detail]
+  16   | 2013/9/3(火) 20:00〜 | 横浜道場　特別編 「BMG(仮)」 | 特別編 | [告知][16_tkokuch] | [ふりかえり][16_tdetail]
+  15  | 2013/8/20(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「テスト駆動開発」  | 輪読＆ディスカッション | [告知][20_kokuch] | [ふりかえり][20_detail]
   14   | 2013/7/23(火) 20:00〜 | 横浜道場　特別編 「ざっくりわかる DevOps ～ ビジネスよ！これがおれたちの力だ！」 | 特別編 | [告知][14_tkokuch] | [ふりかえり][14_tdetail]
   13  | 2013/7/9(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「リファクタリング：技術的負債の返済」  | 輪読＆ディスカッション | [告知][19_kokuch] | [ふりかえり][19_detail]
   13   | 2013/6/25(火) 19:30〜 | 横浜道場　番外編 「ビジネスリーダー育成研修」  | 番外編 | [告知][13_tkokuch] | [ふりかえり][13_tdetail]
@@ -50,6 +54,10 @@
   2   | 2013/2/05(火) 20:00〜 | アジャイルサムライ読書会　横浜道場「現場で実践する」   | 輪読＆ディスカッション | [告知][14_kokuch] | [ふりかえり][14_detail]
   1   | 2013/1/22(火) 20:00〜 | 横浜道場 特別編　ワールドカフェ再び  | 特別編 | [告知][08_tkokuch] | [ふりかえり][08_tdetail]
 
+[21_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/4835
+[21_detail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[20_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/4834
+[20_detail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [19_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/4513
 [19_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130709
 [18_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/3963
@@ -60,6 +68,12 @@
 [16_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130402
 [15_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/2911
 [15_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130305
+
+
+[17_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[17_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[16_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/4836
+[16_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 
 [15_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/3603
 [15_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
