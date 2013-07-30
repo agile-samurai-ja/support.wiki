@@ -10,7 +10,7 @@ PARTAKE を参照の事。
 (第二回) <http://partake.in/events/ab98e5ea-e6b3-4ee4-9838-c98974478de3>
 → [[まとめ|ReadingAgileSamuraiInHDE20130709]]  
 (第三回) <http://partake.in/events/1ccdb1bc-4f06-436e-b7f9-b35508c4a135>
-→ [[まとめ|Readingagilesamuraiinhde20130713]]
+→ [[まとめ|Readingagilesamuraiinhde20130713]]  
 (第四回) <http://partake.in/events/a015b370-ba42-4764-923d-4a1ffa5a5aa4>
 
 本読書会のゴール
