@@ -32,6 +32,8 @@
 ## 開催実績
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
 
+[過去記録(第1部)](ReadingAgileSamuraiInActSystems201205-201307)
+
 ## FAQ
 Q. 社外の人でも参加できますか？
 
