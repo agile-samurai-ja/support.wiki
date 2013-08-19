@@ -41,7 +41,7 @@
   19   | 2013/10/1(火) 20:00〜 | 横浜道場　特別編 「ファシリテーション(仮)」 | 特別編 | [告知][17_tkokuch] | [ふりかえり][17_tdetail]
   18  | 2013/9/17(火) 20:00〜 | アジャイルサムライ読書会最終回(仮)　横浜道場　「継続的インテグレーション：リリースに備える」  | 輪読＆ディスカッション | [告知][21_kokuch] | [ふりかえり][21_detail]
   17   | 2013/9/3(火) 20:00〜 | 横浜道場　特別編 「現場で役立つ（かもしれない）ビジネスモデル・キャンバスのワークショップ」 | 特別編 | [告知][16_tkokuch] | [ふりかえり][16_tdetail]
-  16   | 2013/8/27(火) 20:00〜 | 横浜道場　特別編 「タイトル未定」 | 特別編 | [告知][18_tkokuch] | [ふりかえり][18_tdetail]
+  16   | 2013/8/27(火) 20:00〜 | 横浜道場　特別編 「Challenge our Product Development's Assumption Change! ~ adapt PDAC to PDCA ~」 | 特別編 | [告知][18_tkokuch] | [ふりかえり][18_tdetail]
   15  | 2013/8/20(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「テスト駆動開発」  | 輪読＆ディスカッション | [告知][20_kokuch] | [ふりかえり][20_detail]
   14   | 2013/7/23(火) 20:00〜 | 横浜道場　特別編 「ざっくりわかる DevOps ～ ビジネスよ！これがおれたちの力だ！」 | 特別編 | [告知][14_tkokuch] | [ふりかえり][14_tdetail]
   13  | 2013/7/9(火) 20:00〜 | アジャイルサムライ読書会　横浜道場　「リファクタリング：技術的負債の返済」  | 輪読＆ディスカッション | [告知][19_kokuch] | [ふりかえり][19_detail]
@@ -75,7 +75,7 @@
 [15_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130305
 
 
-[18_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[18_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/5061
 [18_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [17_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [17_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
