@@ -13,6 +13,8 @@ PARTAKE を参照の事。
 → [[まとめ|Readingagilesamuraiinhde20130713]]  
 (第四回) <http://partake.in/events/a015b370-ba42-4764-923d-4a1ffa5a5aa4>
 → [[まとめ|Readingagilesamuraiinhde20130730]]  
+(第六回) <http://partake.in/events/12e0fffb-25e9-4d66-b56c-b19c6083dadb>
+→ [[まとめ|Readingagilesamuraiinhde20130820]]  
 
 本読書会のゴール
 --------------------------------------
