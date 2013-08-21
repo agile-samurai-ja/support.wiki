@@ -26,7 +26,7 @@
 
 ## 開催予定
 
-* [第1回 2013年08月15日(木) 12:05〜12:55 第1章](ReadingAgileSamuraiInActSystems20130815)
+* [第1回 2013年08月22日(木) 12:05〜12:55 第1章](ReadingAgileSamuraiInActSystems20130815)
 * [第2回 2013年09月05日(木) 12:05〜12:55 第2章](ReadingAgileSamuraiInActSystems20130905)
 
 ## 開催実績
