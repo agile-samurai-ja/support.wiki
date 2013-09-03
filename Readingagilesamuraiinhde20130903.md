@@ -51,3 +51,5 @@
 ### リストを磨き上げる (P.122)
 * ユーザーストーリーリストの成果物としては、ToDoリストをまとめたもの（シンプル）
 
+* Pivotal Tracker
+http://www.pivotaltracker.com/
