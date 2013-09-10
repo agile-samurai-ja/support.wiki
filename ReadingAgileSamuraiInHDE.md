@@ -16,7 +16,7 @@ PARTAKE を参照の事。
 (第六回) <http://partake.in/events/12e0fffb-25e9-4d66-b56c-b19c6083dadb>
 → [[まとめ|Readingagilesamuraiinhde20130820]]  
 (第七回) <http://partake.in/events/da835761-4828-4bca-a00c-880f80f8408d>
-→ [[まとめ|Readingagilesamuraiinhde20130903]]
+→ [[まとめ|Readingagilesamuraiinhde20130903]]  
 (第八回) <http://partake.in/events/79533a53-4bab-45a5-a1bb-2e92e56ec4f3>
 → [[まとめ|Readingagilesamuraiinhde20130910]]
 
