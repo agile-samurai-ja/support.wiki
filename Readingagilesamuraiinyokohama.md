@@ -80,7 +80,7 @@
 [17_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [17_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [16_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/4836
-[16_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[16_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130903
 
 [15_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/3603
 [15_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
