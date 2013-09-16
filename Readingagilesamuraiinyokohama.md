@@ -40,7 +40,7 @@
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------|-----
   21   | 2013/12/x(火) 20:00〜 | 横浜道場　特別編 「忘年会＆LT大会(仮)」 | 特別編 | [告知][20_tkokuch] | [ふりかえり][20_tdetail]
   20   | 2013/11/5(火) 20:00〜 | 横浜道場　特別編 「KPT(仮)」 | 特別編 | [告知][19_tkokuch] | [ふりかえり][19_tdetail]
-  19   | 2013/10/1(火) 20:00〜 | 横浜道場　特別編 「ファシリテーション(仮)」 | 特別編 | [告知][17_tkokuch] | [ふりかえり][17_tdetail]
+  19   | 2013/10/1(火) 20:00〜 | 横浜道場　特別編 「まつじゅんの現場で使えるコーチングとファシリテーション」 | 特別編 | [告知][17_tkokuch] | [ふりかえり][17_tdetail]
   18  | 2013/9/17(火) 20:00〜 | アジャイルサムライ読書会最終回(仮)　横浜道場　「継続的インテグレーション：リリースに備える」  | 輪読＆ディスカッション | [告知][21_kokuch] | [ふりかえり][21_detail]
   17   | 2013/9/3(火) 20:00〜 | 横浜道場　特別編 「現場で役立つ（かもしれない）ビジネスモデル・キャンバスのワークショップ」 | 特別編 | [告知][16_tkokuch] | [ふりかえり][16_tdetail]
   16   | 2013/8/27(火) 20:00〜 | 横浜道場　特別編 「Challenge our Product Development's Assumption Change! ~ adapt PDAC to PDCA ~」 | 特別編 | [告知][18_tkokuch] | [ふりかえり][18_tdetail]
@@ -80,7 +80,7 @@
 [20_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [19_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [19_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
-[17_tkokuch]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[17_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/5948
 [17_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [18_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/5061
 [18_tdetail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130827
