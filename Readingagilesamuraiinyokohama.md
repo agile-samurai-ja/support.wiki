@@ -62,7 +62,7 @@
   1   | 2013/1/22(火) 20:00〜 | 横浜道場 特別編　ワールドカフェ再び  | 特別編 | [告知][08_tkokuch] | [ふりかえり][08_tdetail]
 
 [21_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/4835
-[21_detail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
+[21_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130917
 [20_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/4834
 [20_detail]: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinyokohama20130820
 [19_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/4513
