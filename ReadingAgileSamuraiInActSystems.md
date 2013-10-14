@@ -27,8 +27,8 @@
 ## 開催予定
 
 * [第5回 2013年10月17日(木) 12:05〜12:55 第5章](ReadingAgileSamuraiInActSystems20131017)
-* [第6回 2013年11月07日(木) 12:05〜12:55 第5章](ReadingAgileSamuraiInActSystems20131107)
-* [第7回 2013年11月21日(木) 12:05〜12:55 第5章](ReadingAgileSamuraiInActSystems20131121)
+* [第6回 2013年11月07日(木) 12:05〜12:55 第6章](ReadingAgileSamuraiInActSystems20131107)
+* [第7回 2013年11月21日(木) 12:05〜12:55 第7章](ReadingAgileSamuraiInActSystems20131121)
 
 ## 開催実績
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
