@@ -50,8 +50,11 @@
 ### 2014年
   No. | 開催日時                | タイトル                                                     | 種類               | 告知              | ふりかえり 
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------|-----
+  2  | 2014/4/x(火) 20:00〜 | アジャイルサムライ横浜道場　「アジャイルチームのご紹介」  | 通常会 | [告知][23_kokuch] | [ふりかえり][23_detail]
   1  | 2014/3/4(火) 20:00〜 | アジャイルサムライ横浜道場　「ざっくりわかるアジャイル開発」  | 通常会 | [告知][22_kokuch] | [ふりかえり][22_detail]
 
+[23_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/9587
+[23_detail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 [22_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/9018
 [22_detail]: https://github.com/agile-samurai-ja/support/wiki/Not-Found!!
 
