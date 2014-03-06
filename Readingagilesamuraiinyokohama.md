@@ -36,6 +36,7 @@
 
 ### 【Facebook/Twitter】
 * https://www.facebook.com/groups/yokohamadojo/
+** 資料の公開や、ふりかえり情報、ディスカッション用
 * https://twitter.com/yokohama_dojo
 
 #### タイムスケジュール
