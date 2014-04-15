@@ -26,12 +26,14 @@
 
 ## 開催予定
 
-* [第12回 2014年02月20日(木) 12:05〜12:55 第12章](ReadingAgileSamuraiInActSystems20140220)
-* [第13回 2014年03月06日(木) 12:05〜12:55 第13章](ReadingAgileSamuraiInActSystems20140306)
+* [第15回 2014年04月27日(木) 12:05〜12:55 第15章](ReadingAgileSamuraiInActSystems20140427)
 
 ## 開催実績
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
 
+* [第14回 2014年03月27日(木) 12:05〜12:55 第14章](ReadingAgileSamuraiInActSystems20140327)
+* [第13回 2014年03月06日(木) 12:05〜12:55 第13章](ReadingAgileSamuraiInActSystems20140306)
+* [第12回 2014年02月20日(木) 12:05〜12:55 第12章](ReadingAgileSamuraiInActSystems20140220)
 * [第11回 2014年02月06日(木) 12:05〜12:55 第11章](ReadingAgileSamuraiInActSystems20140206)
 * [第10回 2014年01月23日(木) 12:05〜12:55 第10章](ReadingAgileSamuraiInActSystems20140123)
 * [第9回 2014年01月09日(木) 12:05〜12:55 第9章](ReadingAgileSamuraiInActSystems20140109)
