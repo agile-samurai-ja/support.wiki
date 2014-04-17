@@ -26,11 +26,13 @@
 
 ## 開催予定
 
-* [第15回 2014年04月27日(木) 12:05〜12:55 第15章](ReadingAgileSamuraiInActSystems20140427)
+アジャイルサムライ読書会は終了しました。   
+また近いうちに別の機会でお会いしましょう！！
 
 ## 開催実績
 凡例： `ReadingAgileSamuraiInActSystemsYYYYMMDD` のように開催ページを切る。
 
+* [第15回 2014年04月17日(木) 12:05〜12:55 第15章](ReadingAgileSamuraiInActSystems20140417)
 * [第14回 2014年03月27日(木) 12:05〜12:55 第14章](ReadingAgileSamuraiInActSystems20140327)
 * [第13回 2014年03月06日(木) 12:05〜12:55 第13章](ReadingAgileSamuraiInActSystems20140306)
 * [第12回 2014年02月20日(木) 12:05〜12:55 第12章](ReadingAgileSamuraiInActSystems20140220)
