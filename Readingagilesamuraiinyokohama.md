@@ -52,7 +52,7 @@
   No. | 開催日時                | タイトル                                                     | 種類               | 告知 
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------
   7  | 2014/8/12(火) 20:00〜 | アジャイルサムライ横浜道場　「ユーザーストーリーを集める」  | 通常会 | [告知][27_kokuch]
-  6  | 2014/7/22(火) 20:00〜 | アジャイルサムライ横浜道場　「チームビルディング(仮)」  | 特別編| [告知][21_tkokuch]
+  6  | 2014/7/22(火) 20:00〜 | アジャイルサムライ横浜道場　「エンジニアのための現場で使えるコミュニケーション 〜チーム作り〜」  | 特別編| [告知][21_tkokuch]
   5  | 2014/7/8(火) 20:00〜 | アジャイルサムライ横浜道場　「具現化させる」  | 通常会 | [告知][26_kokuch]
   4  | 2014/6/3(火) 20:00〜 | アジャイルサムライ横浜道場　「全体像を捉える」  | 通常会 | [告知][25_kokuch]
   3  | 2014/5/13(火) 20:00〜 | アジャイルサムライ横浜道場　「みんなをバスに乗せる」  | 通常会 | [告知][24_kokuch]
@@ -60,13 +60,13 @@
   1  | 2014/3/4(火) 20:00〜 | アジャイルサムライ横浜道場　「ざっくりわかるアジャイル開発」  | 通常会 | [告知][22_kokuch]
 
 [27_kokuch]: http://yokohama-dojo.doorkeeper.jp/
-[26_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[26_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/12145
 [25_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/11513
 [24_kokuch]: http://ow.ly/wLDiE
 [23_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/9587
 [22_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/9018
 
-[21_tkokuch]: http://yokohama-dojo.doorkeeper.jp/
+[21_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/12146
 
 ### 2013年
   No. | 開催日時                | タイトル                                                     | 種類               | 告知              | ふりかえり 
