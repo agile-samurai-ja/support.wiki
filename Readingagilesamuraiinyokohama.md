@@ -51,7 +51,11 @@
 ### 2014年
   No. | 開催日時                | タイトル                                                     | 種類               | 告知 
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------
-  10  | 2014/11/4(火) 20:00〜 | 未定  | 通常会？ | [告知][29_kokuch]
+  14  | 未定 | アジャイルサムライ横浜道場　忘年会  | 特別編 | [告知][25_tkokuch]
+  13  | 未定 | 未定  | 特別編 | [告知][24_tkokuch]
+  12  | 未定 | 未定  | 特別編 | [告知][23_tkokuch]
+  11  | 2014/12/9(火) 20:00〜 | アジャイルサムライ横浜道場　「イテレーションの運営:実現させる」  | 通常会 | [告知][30_kokuch]
+  10  | 2014/11/4(火) 20:00〜 | アジャイルサムライ横浜道場　「アジャイルな計画づくり:現実と向き合う」  | 通常会 | [告知][29_kokuch]
   9  | 2014/10/7(火) 20:00〜 | アジャイルサムライ横浜道場　「見積り:当てずっぽうの奥義」 | 通常会 | [告知][28_kokuch]
   8  | 2014/9/9(火) 20:00〜 | アジャイルサムライ横浜道場　「ユーザーストーリーを集める」 | 通常会 | [告知][27_kokuch]
   7  | 2014/8/12(火) 20:00〜 | アジャイルサムライ横浜道場　「インセプションデッキを作ってみよう」  | 特別編 | [告知][22_tkokuch]
@@ -62,6 +66,7 @@
   2  | 2014/4/8(火) 20:00〜 | アジャイルサムライ横浜道場　「アジャイルチームのご紹介」  | 通常会 | [告知][23_kokuch]
   1  | 2014/3/4(火) 20:00〜 | アジャイルサムライ横浜道場　「ざっくりわかるアジャイル開発」  | 通常会 | [告知][22_kokuch]
 
+[30_kokuch]: http://yokohama-dojo.doorkeeper.jp/
 [29_kokuch]: http://yokohama-dojo.doorkeeper.jp/
 [28_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/15220
 [27_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/14349
@@ -71,6 +76,7 @@
 [23_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/9587
 [22_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/9018
 
+[25_tkokuch]: http://yokohama-dojo.doorkeeper.jp/
 [24_tkokuch]: http://yokohama-dojo.doorkeeper.jp/
 [23_tkokuch]: http://yokohama-dojo.doorkeeper.jp/
 [22_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/13489
