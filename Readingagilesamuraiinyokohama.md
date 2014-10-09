@@ -77,7 +77,7 @@
 [22_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/9018
 
 [25_tkokuch]: http://yokohama-dojo.doorkeeper.jp/
-[24_tkokuch]: http://yokohama-dojo.doorkeeper.jp/
+[24_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/16230
 [23_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/15387
 [22_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/13489
 [21_tkokuch]: http://yokohama-dojo.doorkeeper.jp/events/12146
