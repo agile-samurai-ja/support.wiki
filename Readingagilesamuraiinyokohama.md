@@ -66,7 +66,7 @@
   1  | 2014/3/4(火) 20:00〜 | アジャイルサムライ横浜道場　「ざっくりわかるアジャイル開発」  | 通常会 | [告知][22_kokuch]
 
 [30_kokuch]: http://yokohama-dojo.doorkeeper.jp/
-[29_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[29_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/16233
 [28_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/15220
 [27_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/14349
 [26_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/12145
