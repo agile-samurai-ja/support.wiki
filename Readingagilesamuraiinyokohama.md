@@ -48,6 +48,27 @@
 
 ### 【開催内容】
 
+### 2015年
+  No. | 開催日時                | タイトル                                                     | 種類               | 告知 
+ -----|-----------------------|-------------------------------------------------------------|--------------------|------------------
+  7  | 未定 | アジャイルサムライ横浜道場　「継続的インテグレーション:リリースに備える」  | 通常会 | [告知][36_kokuch]
+  6  | 未定 | アジャイルサムライ横浜道場　「テスト駆動開発」  | 通常会 | [告知][35_kokuch]
+  5  | 未定 | アジャイルサムライ横浜道場　「リファクタリング:技術的負債の返済」  | 通常会 | [告知][34_kokuch]
+  4  | 未定 | アジャイルサムライ横浜道場　「ユニットテスト:動くことがわかる」  | 通常会 | [告知][33_kokuch]
+  3  | 未定 | アジャイルサムライ横浜道場　「現場の状況を目に見えるようにする」  | 通常会 | [告知][32_kokuch]
+  2  | 未定 | アジャイルサムライ横浜道場　「アジャイルな意思疎通の作戦」  | 通常会 | [告知][31_kokuch]
+  1  | 未定 | アジャイルサムライ横浜道場　「イテレーション運営：実現させる」  | 通常会 | [告知][30_kokuch]
+
+[36_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[35_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[34_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[33_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[32_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[31_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[30_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[30_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+
+
 ### 2014年
   No. | 開催日時                | タイトル                                                     | 種類               | 告知 
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------
@@ -65,7 +86,6 @@
   2  | 2014/4/8(火) 20:00〜 | アジャイルサムライ横浜道場　「アジャイルチームのご紹介」  | 通常会 | [告知][23_kokuch]
   1  | 2014/3/4(火) 20:00〜 | アジャイルサムライ横浜道場　「ざっくりわかるアジャイル開発」  | 通常会 | [告知][22_kokuch]
 
-[30_kokuch]: http://yokohama-dojo.doorkeeper.jp/
 [29_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/16233
 [28_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/15220
 [27_kokuch]: http://yokohama-dojo.doorkeeper.jp/events/14349
