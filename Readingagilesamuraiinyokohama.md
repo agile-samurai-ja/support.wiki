@@ -4,14 +4,15 @@
 
 <img src="https://lh6.googleusercontent.com/-NYykXw-EhJg/UVQHaOX5_II/AAAAAAAAAMw/fDOOMNYbgpw/w633-h641-p-o-k/dojo_logo1.jpg" width="400" />  
 
-## 2014年度も継続決定！！
+## 2015年も継続決定！！
 
 2年間つづいた横浜道場での読書会ですが、2013年9月をもって、全て読み終わりました。
 2014年からは、名前も「アジャイルサムライ読書会　横浜道場」から、読書会の文字を取り
 「アジャイルサムライ　横浜道場」として生まれ変わります。
 
 ### News
-[Regional Scrum Gathering Tokyo 2014](http://bit.ly/sgt2014yokohama) 協賛コミュニティになりました。
+* 横浜道場スプリント(仮)を開始しました！
+* [Regional Scrum Gathering Tokyo 2014](http://bit.ly/sgt2014yokohama) 協賛コミュニティになりました。
 ２日目のワークショップセッションで、横浜道場も参加します
 
 ### 【開催趣旨】
