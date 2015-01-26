@@ -11,7 +11,7 @@
 「アジャイルサムライ　横浜道場」として生まれ変わります。
 
 ### News
-* 横浜道場スプリント(仮)を開始しました！---> 専用ページへ
+* 横浜道場スプリント(仮)を開始しました！---> [専用ページへ](https://github.com/agile-samurai-ja/support/wiki/%E6%A8%AA%E6%B5%9C%E9%81%93%E5%A0%B4%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88(%E4%BB%AE))
 * [Regional Scrum Gathering Tokyo 2014](http://bit.ly/sgt2014yokohama) 協賛コミュニティになりました。
 ２日目のワークショップセッションで、横浜道場も参加します
 
