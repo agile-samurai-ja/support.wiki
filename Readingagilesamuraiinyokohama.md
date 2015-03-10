@@ -56,7 +56,7 @@
   6  | 未定 | アジャイルサムライ横浜道場　「テスト駆動開発」  | 通常会 | [告知][35_kokuch]
   5  | 未定 | アジャイルサムライ横浜道場　「リファクタリング:技術的負債の返済」  | 通常会 | [告知][34_kokuch]
   4  | 未定 | アジャイルサムライ横浜道場　「ユニットテスト:動くことがわかる」  | 通常会 | [告知][33_kokuch]
-  3  | 未定 | アジャイルサムライ横浜道場　「現場の状況を目に見えるようにする」  | 通常会 | [告知][32_kokuch]
+  3  | 2015/05/12(火）20:00~ | アジャイルサムライ横浜道場　「現場の状況を目に見えるようにする」  | 通常会 | [告知][32_kokuch]
   2  | 2015/04/07(火) 20:00~ | アジャイルサムライ横浜道場　「アジャイルな意思疎通の作戦」  | 通常会 | [告知][31_kokuch]
   1  | 2015/03/10(火) 20:00~ | アジャイルサムライ横浜道場　「イテレーション運営：実現させる」  | 通常会 | [告知][30_kokuch]
 
@@ -66,8 +66,7 @@
 [33_kokuch]: http://yokohama-dojo.doorkeeper.jp/
 [32_kokuch]: http://yokohama-dojo.doorkeeper.jp/
 [31_kokuch]: http://yokohama-dojo.doorkeeper.jp/
-[30_kokuch]: http://yokohama-dojo.doorkeeper.jp/
-[30_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[30_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/20719
 
 
 ### 2014年
