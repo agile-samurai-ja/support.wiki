@@ -2,6 +2,8 @@
 
 ### 開催趣旨
 
+３年ぶりに帰ってきました、アジャイルサムライ読書会です。いろいろと活動する中で、やはり継続が一番有効であるとの再認識をいたしました。また、「今なら参加できます」との釣り文句に、急にやる気を出してやり始めるものであります。皆様の積極的な参加をお待ちしております。
+
 ***
 
 全国いろいろなところで行われている、アジャイルサムライ読書会です。<br>
@@ -40,67 +42,6 @@
 
  #agilesamurai #廣島道場  
   
-  
-### 開催予定  
-
-***
-
-第一回　2012/02/28　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
-　　　　ATND: http://atnd.org/events/25489<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120228<br>
-第二回　2012/03/13　19:30~　場所：タリーズコーヒー中央通り店　２階<br>
-　　　　ATND: http://atnd.org/events/25904<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120313<br>
-第三回　2012/03/27　19:30~　場所：タリーズコーヒー中央通り店　２階<br>
-　　　　ATND: http://atnd.org/events/26710<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120327<br>
-第四回　2012/04/10　19:30~　場所：タリーズコーヒー中央通り店　２階<br>
-　　　　ATND: http://atnd.org/events/27121<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120410<br>
-
-第五回　2012/04/24　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
-　　　　ATND: http://atnd.org/events/27835<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120424<br>
-
-第六回　2012/05/15　19:30~　場所：タリーズコーヒー中央通り店　２階　　※所用で一週間伸びました<br>
-　　　　ATND: http://atnd.org/events/28254<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120515<br>
-
-第七回　2012/05/29　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
-　　　　ATND: http://atnd.org/events/29122<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120529<br>
-
-第八回　2012/06/19　19:30~　場所：タリーズコーヒー中央通り店　３階（会場予約の都合で３週間後になりました）<br>
-　　　　ATND: http://atnd.org/events/29663　台風の影響で中止となりました。<br>
-
-第八回(繰)2012/07/03　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
-　　　　ATND: http://atnd.org/events/30222<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120703<br>
-
-第九回　2012/07/17　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
-　　　　ATND: http://atnd.org/events/30640<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120717<br>
-
-第十回　2012/08/07　19:30~　場所：タリーズコーヒー中央通り店　３階（会場予約の都合で３週間後になりました）<br>
-　　　　ATND: http://atnd.org/events/30939<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120807<br>
-
-第十一回　2012/08/28　19:30~　場所：タリーズコーヒー中央通り店　３階（会場予約の都合で３週間後になりました）<br>
-　　　　ATND: http://atnd.org/events/31712<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120828<br>
-
-第十二回　2012/09/11　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
-　　　　ATND: http://atnd.org/events/31984<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120911<br>
-
-第十三回　2012/09/25　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
-　　　　ATND: http://atnd.org/events/31985<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120925<br>
-
-最 終 回　2012/10/16　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
-　　　　ATND: http://atnd.org/events/32630<br>
-　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20121016<br>
-
 ### 注意事項  
 
 ***
@@ -108,4 +49,54 @@
 ・使用する書籍は 「アジャイルサムライ――達人開発者への道」オーム社<br>
 ・あらかじめ各自にて書籍を購入してください、書店で販売されています。<br>
 　アマゾンで購入→　http://amzn.to/xuTENP<br>
-　電子版の書籍は→　http://estore.ohmsha.co.jp/titles/978427406856P<br>
+　電子版の書籍は→　http://estore.ohmsha.co.jp/titles/978427406856P<br>  
+
+### 開催記録（予定）  
+
+***
+
+最 終 回　2012/10/16　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
+　　　　ATND: http://atnd.org/events/32630<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20121016<br>
+第十三回　2012/09/25　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
+　　　　ATND: http://atnd.org/events/31985<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120925<br>
+第十二回　2012/09/11　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
+　　　　ATND: http://atnd.org/events/31984<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120911<br>
+第十一回　2012/08/28　19:30~　場所：タリーズコーヒー中央通り店　３階（会場予約の都合で３週間後になりました）<br>
+　　　　ATND: http://atnd.org/events/31712<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120828<br>
+第十回　2012/08/07　19:30~　場所：タリーズコーヒー中央通り店　３階（会場予約の都合で３週間後になりました）<br>
+　　　　ATND: http://atnd.org/events/30939<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120807<br>
+第九回　2012/07/17　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
+　　　　ATND: http://atnd.org/events/30640<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120717<br>
+第八回(繰)2012/07/03　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
+　　　　ATND: http://atnd.org/events/30222<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120703<br>
+第八回　2012/06/19　19:30~　場所：タリーズコーヒー中央通り店　３階（会場予約の都合で３週間後になりました）<br>
+　　　　ATND: http://atnd.org/events/29663　台風の影響で中止となりました。<br>
+第七回　2012/05/29　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
+　　　　ATND: http://atnd.org/events/29122<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120529<br>
+第六回　2012/05/15　19:30~　場所：タリーズコーヒー中央通り店　２階　　※所用で一週間伸びました<br>
+　　　　ATND: http://atnd.org/events/28254<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120515<br>
+第五回　2012/04/24　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
+　　　　ATND: http://atnd.org/events/27835<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120424<br>
+第四回　2012/04/10　19:30~　場所：タリーズコーヒー中央通り店　２階<br>
+　　　　ATND: http://atnd.org/events/27121<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120410<br>
+第三回　2012/03/27　19:30~　場所：タリーズコーヒー中央通り店　２階<br>
+　　　　ATND: http://atnd.org/events/26710<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120327<br>
+第二回　2012/03/13　19:30~　場所：タリーズコーヒー中央通り店　２階<br>
+　　　　ATND: http://atnd.org/events/25904<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120313<br>
+第一回　2012/02/28　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
+　　　　ATND: http://atnd.org/events/25489<br>
+　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120228<br>
+
