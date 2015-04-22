@@ -53,9 +53,9 @@
 ### 開催記録（予定）  
 
 
-第一回　2015/05/20　19:00~　場所：コワーキングスペース シェークハンズ
-       doorkeeper:
-       開催記録：
+第一回　2015/05/20　19:00~　場所：コワーキングスペース シェークハンズ<br>
+       doorkeeper：http://<br>
+       開 催 記 録：http://<br>
 
 ***
 
@@ -107,4 +107,3 @@
 第一回　2012/02/28　19:30~　場所：タリーズコーヒー中央通り店　３階<br>
 　　　　ATND: http://atnd.org/events/25489<br>
 　　　　記録: https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20120228<br>
-
