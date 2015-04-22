@@ -54,8 +54,8 @@
 
 
 第一回　2015/05/20　19:00~　場所：コワーキングスペース シェークハンズ<br>
-       doorkeeper：http://<br>
-       開 催 記 録：http://<br>
+　　　　doorkeeper：http://<br>
+　　　　開 催 記 録：http://<br>
 
 ***
 
