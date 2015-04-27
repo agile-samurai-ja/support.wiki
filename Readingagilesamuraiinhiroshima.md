@@ -59,7 +59,7 @@
 　　　　第1部「アジャイル」入門<br>
 　　　　　　第1章「ざっくりわかるアジャイル開発」<br>
 　　　　　　第2章「アジャイルチームのご紹介」<br>
-　　　　doorkeeper：http://<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/24114<br>
 　　　　開 催 記 録：http://<br>
 
 ***
