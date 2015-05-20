@@ -61,7 +61,7 @@
 　　　　　　第1章「ざっくりわかるアジャイル開発」<br>
 　　　　　　第2章「アジャイルチームのご紹介」<br>
 　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/24114<br>
-　　　　開 催 記 録：http://<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150520<br>
 
 第二回　2015/06/03　19:00~21:00　場所：未定<br>
 　　　　第2部 アジャイルな方向づけ<br>
