@@ -59,20 +59,22 @@
 第一回　2015/05/20　19:00~21:00　場所：コワーキングスペース シェークハンズ<br>
 　　　　第1部「アジャイル」入門<br>
 　　　　　　第1章「ざっくりわかるアジャイル開発」<br>
-　　　　　　第2章「アジャイルチームのご紹介」<br>
 　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/24114<br>
 　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150520<br>
 
 第二回　2015/06/03　19:00~21:00　場所：未定<br>
-　　　　第2部 アジャイルな方向づけ<br>
-　　　　　　第3章「みんなをバスに乗せる」<br>
-　　　　　　第4章「全体像を捉える」<br>
-　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/<br>
+　　　　第1部「アジャイル」入門<br>
+　　　　　　第2章「アジャイルチームのご紹介」<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/26228<br>
 　　　　開 催 記 録：http://<br>
 
 第三回　2015/06/17　19:00~21:00　場所：未定<br>
+　　　　第2部 アジャイルな方向づけ<br>
+　　　　　　第3章「みんなをバスに乗せる」<br>
 
 第四回　2015/07/01　19:00~21:00　場所：未定<br>
+　　　　第2部 アジャイルな方向づけ<br>
+　　　　　　第4章「全体像を捉える」<br>
 
 第五回　2015/07/15　19:00~21:00　場所：未定<br>
 
