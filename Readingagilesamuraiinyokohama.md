@@ -68,8 +68,8 @@
 [36_kokuch]: http://yokohama-dojo.doorkeeper.jp/
 [35_kokuch]: http://yokohama-dojo.doorkeeper.jp/
 [34_kokuch]: http://yokohama-dojo.doorkeeper.jp/
-[33_kokuch]: http://yokohama-dojo.doorkeeper.jp/
-[32_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[33_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/26643
+[32_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/22957
 [31_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/20720
 [30_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/20719
 
