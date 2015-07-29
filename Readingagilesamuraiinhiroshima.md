@@ -68,21 +68,29 @@
 　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/26228<br>
 　　　　開 催 記 録：http://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150603<br>
 
-第三回　2015/06/17　19:00~21:00　場所：未定<br>
+第三回　2015/06/17　19:00~21:00　場所：ムーヴィング　オン<br>
 　　　　第2部 アジャイルな方向づけ<br>
 　　　　　　第3章「みんなをバスに乗せる」<br>
 　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/<br>
 　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150617<br>
 
-第四回　2015/07/01　19:00~21:00　場所：未定<br>
+第四回　2015/07/01　19:00~21:00　場所：ムーヴィング　オン<br>
 　　　　第2部 アジャイルな方向づけ<br>
 　　　　　　第4章「全体像を捉える」<br>
-　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/27144<br>
 　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150701<br>
 
-第五回　2015/07/15　19:00~21:00　場所：未定<br>
+第五回　2015/07/15　19:00~21:00　場所：ムーヴィング　オン<br>
+　　　　第2部 アジャイルな方向づけ<br>
+　　　　　　第5章　具現化させる<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/28350<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150715<br>
 
-第六回　2015/07/29　19:00~21:00　場所：未定<br>
+第六回　2015/07/29　19:00~21:00　場所：ムーヴィング　オン<br>
+　　　　第3部　アジャイルな計画づくり<br>
+　　　　　　第6章　ユーザーストーリーを集める<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/28916<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150729<br>
 
 第七回　2015/08/12　19:00~21:00　場所：未定<br>
 
