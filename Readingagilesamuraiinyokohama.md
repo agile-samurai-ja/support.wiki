@@ -54,7 +54,7 @@
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------
   8  | 未定 | アジャイルサムライ横浜道場　「継続的インテグレーション:リリースに備える」  | 通常会 | [告知][36_kokuch]
   7  | 未定 | タイトル未定(前後する可能性あり)  | 特別会 | [告知][27_tkokuch]
-  6  | 未定 | アジャイルサムライ横浜道場　「テスト駆動開発」  | 通常会 | [告知][35_kokuch]
+  6  | 2015/09/09(**水**）20:00~ | アジャイルサムライ横浜道場　「テスト駆動開発」  | 通常会 | [告知][35_kokuch]
   5  | 2015/08/04(火）20:00~ | アジャイルサムライ横浜道場　「リファクタリング:技術的負債の返済」  | 通常会 | [告知][34_kokuch]
   4  | 2015/07/07(火）20:00~ | アジャイルサムライ横浜道場　「ユニットテスト:動くことがわかる」  | 通常会 | [告知][33_kokuch]
   3  | 2015/06/09(火）20:00~ | アジャイルサムライ横浜道場　「現場の状況を目に見えるようにする」  | 通常会 | [告知][32_kokuch]
@@ -66,7 +66,7 @@
 [26_tkokuch]: https://yokohama-dojo.doorkeeper.jp/events/22912
 
 [36_kokuch]: http://yokohama-dojo.doorkeeper.jp/
-[35_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[35_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/29615
 [34_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/28120
 [33_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/26643
 [32_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/22957
