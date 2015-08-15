@@ -92,9 +92,13 @@
 　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/28916<br>
 　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150729<br>
 
-第七回　2015/08/12　19:00~21:00　場所：未定<br>
+第七回　2015/08/19　19:00~21:00　場所：未定<br>
+　　　　第3部　アジャイルな計画づくり<br>
+　　　　　　第7章　見積り:当てずっぽうの奥義<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/30000<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150819<br>
 
-第八回　2015/08/26　19:00~21:00　場所：未定<br>
+第八回　2015/09/16　19:00~21:00　場所：未定<br>
 
 第九回　2015/09/09　19:00~21:00　場所：未定<br>
 
