@@ -105,6 +105,10 @@
 　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150916<br>
 
 第九回　2015/09/30　19:00~21:00　場所：ムーヴィング　オン<br>
+　　　　第4部　アジャイルなプロジェクト運営<br>
+　　　　　　第9章　イテレーションの運営:実現させる<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/32085<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20150930<br>
 
 第十回　2015/10/14　19:00~21:00　場所：ムーヴィング　オン<br>
 
