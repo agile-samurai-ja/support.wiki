@@ -116,8 +116,11 @@
 　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/32085<br>
 　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20151014<br>
 
-
-第11回　2015/10/28　19:00~21:00　場所：ムーヴィング　オン<br>
+第11回　2015/10/21　19:00~21:00　場所：ムーヴィング　オン<br>
+　　　　第4部　アジャイルなプロジェクト運営<br>
+　　　　　　第11章　アジャイルな意思疎通の確認<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/33539<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20151021<br>
 
 第12回　2015/xx/xx　19:00~21:00　場所：ムーヴィング　オン<br>
 
