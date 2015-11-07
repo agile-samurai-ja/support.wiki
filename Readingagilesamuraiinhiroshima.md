@@ -129,6 +129,10 @@
 　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20151104<br>
 
 第13回　2015/11/18　19:00~21:00　場所：ムーヴィング　オン<br>
+　　　　第5部　アジャイルなプログラミング<br>
+　　　　　　第13章　リファクタリング：技術的負債の返済<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/34360<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20151118<br>
 
 第14回　2015/12/02　19:00~21:00　場所：ムーヴィング　オン<br>
 
