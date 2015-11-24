@@ -135,6 +135,10 @@
 　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20151118<br>
 
 第14回　2015/12/02　19:00~21:00　場所：ムーヴィング　オン<br>
+　　　　第5部　アジャイルなプログラミング<br>
+　　　　　　第14章　テスト駆動開発<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/35170<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20151202<br>
 
 第15回　2015/12/16　19:00~21:00　場所：ムーヴィング　オン<br>
 
