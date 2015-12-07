@@ -53,7 +53,7 @@
   No. | 開催日時                | タイトル                                                     | 種類               | 告知 
  -----|-----------------------|-------------------------------------------------------------|--------------------|------------------
   10  | 2015/12/08(火）19:00~ | アジャイルサムライ横浜道場　「忘年会！！スプリントレビュー」  | 特別会 | [告知][28_tkokuch]
-  9  | 2015/11 | アジャイルサムライ横浜道場　「継続的インテグレーション:リリースに備える」  | 通常会 | [告知][36_kokuch]
+  9  | 2015/11/10(火) | アジャイルサムライ横浜道場　「継続的インテグレーション:リリースに備える」  | 通常会 | [告知][36_kokuch]
   8  | 2015/10/06(火）20:00~ | アジャイルサムライ横浜道場「TDD (再)入門 - 初めての人と挫折した人へ」  | 特別会 | [告知][27_tkokuch]
   7  | 2015/09/09(**水**）20:00~ | アジャイルサムライ横浜道場　「テスト駆動開発」  | 通常会 | [告知][35_kokuch]
   6  | 2015/08/04(火）20:00~ | アジャイルサムライ横浜道場　「リファクタリング:技術的負債の返済」  | 通常会 | [告知][34_kokuch]
@@ -63,11 +63,11 @@
   2  | 2015/04/07(火) 20:00~ | アジャイルサムライ横浜道場　「アジャイルな意思疎通の作戦」  | 通常会 | [告知][31_kokuch]
   1  | 2015/03/10(火) 20:00~ | アジャイルサムライ横浜道場　「イテレーション運営：実現させる」  | 通常会 | [告知][30_kokuch]
 
-[28_tkokuch]: http://yokohama-dojo.doorkeeper.jp/
+[28_tkokuch]: https://yokohama-dojo.doorkeeper.jp/events/31146
 [27_tkokuch]: https://yokohama-dojo.doorkeeper.jp/events/31147
 [26_tkokuch]: https://yokohama-dojo.doorkeeper.jp/events/22912
 
-[36_kokuch]: http://yokohama-dojo.doorkeeper.jp/
+[36_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/31524
 [35_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/29615
 [34_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/28120
 [33_kokuch]: https://yokohama-dojo.doorkeeper.jp/events/26643
