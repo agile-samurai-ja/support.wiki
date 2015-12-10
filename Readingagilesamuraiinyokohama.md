@@ -4,13 +4,13 @@
 
 <img src="https://lh6.googleusercontent.com/-NYykXw-EhJg/UVQHaOX5_II/AAAAAAAAAMw/fDOOMNYbgpw/w633-h641-p-o-k/dojo_logo1.jpg" width="400" />  
 
-## 2015年も継続決定！！
+## 休眠決定！！
 
-2年間つづいた横浜道場での読書会ですが、2013年9月をもって、全て読み終わりました。
-2014年からは、名前も「アジャイルサムライ読書会　横浜道場」から、読書会の文字を取り
-「アジャイルサムライ　横浜道場」として生まれ変わります。
+4年間つづいた横浜道場での読書会ですが、2015年12月をもって、休眠することとなりました。
+参加していただいた皆様、今まで本当にありがとうございました。
 
 ### News
+* アジャイルサムライ横浜道場は、休眠状態に入りました(2015/12/08)
 * 横浜道場スプリント(仮)を開始しました！---> [専用ページへ](https://github.com/agile-samurai-ja/support/wiki/%E6%A8%AA%E6%B5%9C%E9%81%93%E5%A0%B4%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88(%E4%BB%AE))
 * [Regional Scrum Gathering Tokyo 2014](http://bit.ly/sgt2014yokohama) 協賛コミュニティになりました。
 ２日目のワークショップセッションで、横浜道場も参加します
