@@ -141,9 +141,17 @@
 　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20151202<br>
 
 第15回　2015/12/16　19:00~21:00　場所：ムーヴィング　オン<br>
+　　　　第5部　アジャイルなプログラミング<br>
+　　　　　　第15章　継続的インテグレーション：リリースに備える<br>
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/36038<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20151216<br>
 
 全部で15回の予定です！！
 
+最終回　2015/12/26　16:00~17:50　場所：シェークハンズ<br>
+　　　　全体に関して、ふりかえり「さらなる発見、不明な点、異なる思いのところ」
+　　　　doorkeeper：https://sukusuku-scrum-hiroshima.doorkeeper.jp/events/36686<br>
+　　　　開 催 記 録：https://github.com/agile-samurai-ja/support/wiki/Readingagilesamuraiinhiroshima20151226<br>
 ***
 
 ### ここから上は、第二弾！！
