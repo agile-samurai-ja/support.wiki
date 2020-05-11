@@ -140,13 +140,11 @@ PHP歴5年?位のレガシープログラマー
 アジャイル全般となると今の自分には若干広範囲なのかも知れませんが、一人で学ぶよりも良い機会と思い参加希望しました！
 
 
-### 重岡 正（Tadashi Shigeoka） a.k.a **bakorer**
+### @shige
 
-![bakorer](http://livedoor.2.blogimg.jp/bakorer/imgs/9/3/93155328.jpg)
-
-* [Blog - バコラー日記](http://blog.livedoor.jp/bakorer/)
-* [Twitter @bakorer](http://twitter.com/bakorer)
-* [FaceBook](http://www.facebook.com/bakorer)
+* Blog - [CodeNote \| コードノート（codenote\.net）](https://codenote.net/)
+* Twitter - [@codenote_net](https://twitter.com/codenote_net)
+* [FaceBook](https://www.facebook.com/tadashi.shigeoka/)
 
 今年の3月に熊本から上京してきたプログラマ1年生<br>
 業務ではPHP、プライベートではPythonを触っています。アジャイル、、、この機会に勉強したいと思っています。
